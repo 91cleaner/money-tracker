@@ -1,10 +1,32 @@
 {
-"updated": "2026-11-28",
+"updated": "2026-11-29",
 "country": "kr",
 "source": "열린국회정보 open.assembly.go.kr 국회의원 발의법률안(22대) + 과학기술정보통신부 보도자료(공공데이터포털)",
 "source_url": "https://open.assembly.go.kr/portal/data/service/selectAPIServicePage.do/OOWY4R001216HX11439",
 "note": "항목별 src에 출처 표시. kind 없음=법안, kind=press=보도자료. 법안명·발의일·소관위원회·원문 링크만. 섹터 태그는 법안명 키워드 기준, 영향 단정 아님. 투자 조언 아님.",
 "items": [
+{
+"id": "msit:e5622cbc7eca",
+"kind": "press",
+"t": "우리나라 `25년 연구개발 투자(정부+민간) 총 139조 원",
+"d": "2026-11-29",
+"dept": "과학기술정보분석과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188021",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": []
+},
+{
+"id": "msit:ccc6b238c410",
+"kind": "press",
+"t": "인공지능 경쟁력의 기반, 2026 소프트웨어 주간 개최",
+"d": "2026-11-29",
+"dept": "소프트웨어정책과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188020",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": [
+"tech_ai"
+]
+},
 {
 "id": "msit:8ad156319a24",
 "kind": "press",
@@ -6043,30 +6065,6 @@
 "cmte": "보건복지위원회",
 "res": null,
 "u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_20DE18E7793C4C0E86A3EACF34B1A5&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_C19884AC35534678AF400346056B87",
-"no": "2222886",
-"t": "방위사업법 일부개정법률안",
-"d": "2026-11-17",
-"by": "박선원의원 등 11인",
-"cmte": "국방위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_C19884AC35534678AF400346056B87&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_12EB7C57DCC24E17A3AB54543B1529",
-"no": "2222885",
-"t": "정당법 일부개정법률안",
-"d": "2026-11-17",
-"by": "정희용의원 등 11인",
-"cmte": "행정안전위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_12EB7C57DCC24E17A3AB54543B1529&ageFrom=22&ageTo=22",
 "src": "국회 의안(열린국회정보)",
 "tags": []
 }
