@@ -1,10 +1,52 @@
 {
-"updated": "2026-11-30",
+"updated": "2026-12-01",
 "country": "kr",
 "source": "열린국회정보 open.assembly.go.kr 국회의원 발의법률안(22대) + 과학기술정보통신부 보도자료(공공데이터포털)",
 "source_url": "https://open.assembly.go.kr/portal/data/service/selectAPIServicePage.do/OOWY4R001216HX11439",
 "note": "항목별 src에 출처 표시. kind 없음=법안, kind=press=보도자료. 법안명·발의일·소관위원회·원문 링크만. 섹터 태그는 법안명 키워드 기준, 영향 단정 아님. 투자 조언 아님.",
 "items": [
+{
+"id": "msit:931403bcb904",
+"kind": "press",
+"t": "통신비 부담 완화와 대포폰 예방, 더 속도 낸다!",
+"d": "2026-12-01",
+"dept": "통신이용제도과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188027",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": []
+},
+{
+"id": "msit:283930b9d7d8",
+"kind": "press",
+"t": "정보보호 최정예 인재, 민·관이 함께 키우고 성장을 뒷받침한다",
+"d": "2026-12-01",
+"dept": "정보보호산업과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188029",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": []
+},
+{
+"id": "msit:0ae3f5739607",
+"kind": "press",
+"t": "올겨울, 과학관이 전하는 따뜻한 인사 “Science Greetings!”",
+"d": "2026-12-01",
+"dept": "국립과천과학관 과학문화전략과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188030",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": []
+},
+{
+"id": "msit:8a19265581c9",
+"kind": "press",
+"t": "인공지능 시대, 단순한 지식 전달을 넘어 혁신으로··· 미래 과학자를 길러내는 과학교사 30명 선정",
+"d": "2026-12-01",
+"dept": "과학기술 안전기반팀",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188028",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": [
+"tech_ai"
+]
+},
 {
 "id": "PRC_A28C1DE2A0D84F249A64C6928097E5",
 "no": "2223410",
@@ -648,6 +690,28 @@
 "tags": [
 "housing"
 ]
+},
+{
+"id": "msit:fc60f83e3b20",
+"kind": "press",
+"t": "인공지능의 핵심, 소프트웨어 대도약을 견인한 소프트웨어 산업 유공자 포상 수여",
+"d": "2026-11-30",
+"dept": "소프트웨어산업과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188025",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": [
+"tech_ai"
+]
+},
+{
+"id": "msit:7f93ac5ff2d0",
+"kind": "press",
+"t": "공공기관 39곳, 내년 자체 연구개발에 1조 8,899억 원 투자 권고",
+"d": "2026-11-30",
+"dept": "연구개발투자기획과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188026",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": []
 },
 {
 "id": "msit:e5622cbc7eca",
@@ -5999,80 +6063,6 @@
 "cmte": "재정경제기획위원회",
 "res": null,
 "u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B9F01E45C4D84596BDAE4FAAB4DFD5&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_C5FA296CFB434BABAE15E54B23EDE1",
-"no": "2222942",
-"t": "서남권산업투자공사 설립 및 운영에 관한 법률안",
-"d": "2026-11-18",
-"by": "조인철의원 등 10인",
-"cmte": "산업통상자원중소벤처기업위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_C5FA296CFB434BABAE15E54B23EDE1&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_60E142B7D8474EC19F0D7F846ED863",
-"no": "2222941",
-"t": "지방세특례제한법 일부개정법률안",
-"d": "2026-11-18",
-"by": "윤건영의원 등 10인",
-"cmte": "행정안전위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_60E142B7D8474EC19F0D7F846ED863&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_19EC6E2948804EE7B232305785112F",
-"no": "2222940",
-"t": "의료법 일부개정법률안",
-"d": "2026-11-18",
-"by": "이만희의원 등 11인",
-"cmte": "보건복지위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_19EC6E2948804EE7B232305785112F&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_1FCEAC99BAC446289A40B8EDC109DF",
-"no": "2222939",
-"t": "건축법 일부개정법률안",
-"d": "2026-11-18",
-"by": "김용민의원 등 10인",
-"cmte": "국토교통위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_1FCEAC99BAC446289A40B8EDC109DF&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": [
-"housing"
-]
-},
-{
-"id": "PRC_6DEE999101AB43679C41F3C9AFE2F3",
-"no": "2222938",
-"t": "국민영양관리법 일부개정법률안",
-"d": "2026-11-18",
-"by": "김상훈의원 등 11인",
-"cmte": "보건복지위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_6DEE999101AB43679C41F3C9AFE2F3&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_2ED3490302F7435D97917A6730C38F",
-"no": "2222937",
-"t": "응급의료에 관한 법률 일부개정법률안",
-"d": "2026-11-18",
-"by": "김상훈의원 등 12인",
-"cmte": "보건복지위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_2ED3490302F7435D97917A6730C38F&ageFrom=22&ageTo=22",
 "src": "국회 의안(열린국회정보)",
 "tags": []
 }
