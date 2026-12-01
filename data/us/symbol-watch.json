@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "source": "SEC EDGAR company_tickers.json + data.sec.gov submissions + 8-K 표지(Trading Symbol)",
  "note": "자동으로 찾은 '확인 필요' 목록. 공시를 사람이 읽고 확인하기 전까지 화면 숫자는 바꾸지 않음.",
  "days": 45,
  "checked": 795,
- "covers_read": 685,
+ "covers_read": 676,
  "confirmed": [
   "SATS"
  ],
@@ -29,6 +29,14 @@
    "tk": "MGPI",
    "cik": 835011,
    "name": "MGP INGREDIENTS INC",
+   "kind": "SEC 티커 목록에서 이 티커의 회사가 바뀜",
+   "sec_ciks": [],
+   "url": "https://www.sec.gov/files/company_tickers.json"
+  },
+  {
+   "tk": "NWE",
+   "cik": 1993004,
+   "name": "NorthWestern Energy Group, Inc.",
    "kind": "SEC 티커 목록에서 이 티커의 회사가 바뀜",
    "sec_ciks": [],
    "url": "https://www.sec.gov/files/company_tickers.json"
