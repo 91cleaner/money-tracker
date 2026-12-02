@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-12-02",
  "source": "FEC OpenFEC API (committees, committee totals)",
  "source_url": "https://api.open.fec.gov/developers/",
  "note": "데이터상 회사명으로 시작하는 기업 연계 PAC(organization_type=C) 1개만 집계. 회사 자금이 아니라 임직원 자발 기부로 운영되는 PAC임. 개별 후보 미표시.",
@@ -12,10 +12,10 @@
    "committee_id": "C00227546",
    "committee_name": "MICROSOFT CORPORATION STAKEHOLDERS VOLUNTARY PAC - MSVPAC",
    "cycle": 2026,
-   "receipts_usd": 1422787.04,
-   "disbursements_usd": 1476848.86,
-   "to_federal_candidates_usd": 1306500.0,
-   "coverage_end": "2026-10-14",
+   "receipts_usd": 1496127.08,
+   "disbursements_usd": 1589144.53,
+   "to_federal_candidates_usd": 1354500.0,
+   "coverage_end": "2026-11-23",
    "source_url": "https://www.fec.gov/data/committee/C00227546/?cycle=2026"
   },
   "NVDA": {
@@ -23,10 +23,10 @@
    "committee_id": "C00960070",
    "committee_name": "NVIDIA CORPORATION EMPLOYEES FEDERAL POLITICAL ACTION COMMITTEE (NVPAC)",
    "cycle": 2026,
-   "receipts_usd": 263403.09,
-   "disbursements_usd": 5830.7,
+   "receipts_usd": 288221.4,
+   "disbursements_usd": 6311.03,
    "to_federal_candidates_usd": 0.0,
-   "coverage_end": "2026-09-30",
+   "coverage_end": "2026-11-23",
    "source_url": "https://www.fec.gov/data/committee/C00960070/?cycle=2026"
   },
   "AVGO": {
