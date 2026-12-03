@@ -3,7 +3,7 @@
  "source_url": "https://data.bis.org/topics/CBPOL",
  "api_url": "https://stats.bis.org/api/v1/data/WS_CBPOL/M.KR+JP+CN+TW+GB+US+XM/all?format=csv&startPeriod=2015-01",
  "note": "월말 기준 BIS 집계값. 각 중앙은행 발표 직후에는 반영이 늦을 수 있음.",
- "collected_at": "2026-11-12T23:48:53.117Z",
+ "collected_at": "2026-12-03T22:06:33.143Z",
  "series": {
   "KR": {
    "label": "한국은행 기준금리 (%)",
@@ -1064,20 +1064,20 @@
     {
      "date": "2026-10",
      "value": 1.25
+    },
+    {
+     "date": "2026-11",
+     "value": 1.25
     }
    ],
    "latest": {
-    "date": "2026-10",
+    "date": "2026-11",
     "value": 1.25
    }
   },
   "CN": {
    "label": "중국인민은행 정책금리 (%)",
    "points": [
-    {
-     "date": "2015-03",
-     "value": 5.35
-    },
     {
      "date": "2015-04",
      "value": 5.35
@@ -1633,20 +1633,20 @@
     {
      "date": "2026-10",
      "value": 3
+    },
+    {
+     "date": "2026-11",
+     "value": 3
     }
    ],
    "latest": {
-    "date": "2026-10",
+    "date": "2026-11",
     "value": 3
    }
   },
   "GB": {
    "label": "영란은행 기준금리 (%)",
    "points": [
-    {
-     "date": "2015-03",
-     "value": 0.5
-    },
     {
      "date": "2015-04",
      "value": 0.5
@@ -2202,20 +2202,20 @@
     {
      "date": "2026-10",
      "value": 3.75
+    },
+    {
+     "date": "2026-11",
+     "value": 4
     }
    ],
    "latest": {
-    "date": "2026-10",
-    "value": 3.75
+    "date": "2026-11",
+    "value": 4
    }
   },
   "US": {
    "label": "미국 연준 정책금리 (%)",
    "points": [
-    {
-     "date": "2015-03",
-     "value": 0.125
-    },
     {
      "date": "2015-04",
      "value": 0.125
@@ -2771,20 +2771,20 @@
     {
      "date": "2026-10",
      "value": 3.875
+    },
+    {
+     "date": "2026-11",
+     "value": 3.875
     }
    ],
    "latest": {
-    "date": "2026-10",
+    "date": "2026-11",
     "value": 3.875
    }
   },
   "XM": {
    "label": "유럽중앙은행 정책금리 (%)",
    "points": [
-    {
-     "date": "2015-03",
-     "value": 0.05
-    },
     {
      "date": "2015-04",
      "value": 0.05
@@ -3340,10 +3340,14 @@
     {
      "date": "2026-10",
      "value": 2.5
+    },
+    {
+     "date": "2026-11",
+     "value": 2.5
     }
    ],
    "latest": {
-    "date": "2026-10",
+    "date": "2026-11",
     "value": 2.5
    }
   }

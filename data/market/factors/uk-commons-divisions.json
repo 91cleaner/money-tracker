@@ -2,9 +2,36 @@
  "source": "UK Parliament · Commons Votes API",
  "source_url": "https://commonsvotes-api.parliament.uk/swagger/ui/index",
  "note": "하원 표결(division) 제목·날짜·찬반 수와 원문 링크. 의원별 표는 원문 링크에서 확인(다음 단계에서 저장 예정). 매일 누적.",
- "collected_at": "2026-12-02T18:13:14.562Z",
- "count": 247,
+ "collected_at": "2026-12-03T22:06:43.252Z",
+ "count": 250,
  "divisions": [
+  {
+   "id": 2517,
+   "date": "2026-12-03",
+   "number": 155,
+   "title": "Energy Independence Bill: Second Reading",
+   "ayes": 250,
+   "noes": 84,
+   "url": "https://votes.parliament.uk/votes/commons/division/2517"
+  },
+  {
+   "id": 2516,
+   "date": "2026-12-03",
+   "number": 154,
+   "title": "Energy Independence Bill: Reasoned Amendment to Second Reading",
+   "ayes": 81,
+   "noes": 256,
+   "url": "https://votes.parliament.uk/votes/commons/division/2516"
+  },
+  {
+   "id": 2515,
+   "date": "2026-12-02",
+   "number": 153,
+   "title": "Opposition day: Maternity services",
+   "ayes": 62,
+   "noes": 285,
+   "url": "https://votes.parliament.uk/votes/commons/division/2515"
+  },
   {
    "id": 2514,
    "date": "2026-12-02",
