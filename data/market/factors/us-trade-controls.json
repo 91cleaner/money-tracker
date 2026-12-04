@@ -2,11 +2,33 @@
  "source": "Federal Register API (BIS, USTR)",
  "source_url": "https://www.federalregister.gov/developers/documentation/api/v1",
  "note": "공식 고시 제목·날짜·원문 링크만 저장. china/entity_list/tariff 표시는 제목·요약의 단어로 자동 분류한 것이라 원문 확인 필요.",
- "collected_at": "2026-12-03T22:06:32.696Z",
+ "collected_at": "2026-12-04T11:31:52.081Z",
  "count": 400,
  "china_count": 68,
  "entity_list_count": 15,
  "documents": [
+  {
+   "id": "2026-24588",
+   "date": "2026-12-04",
+   "type": "Notice",
+   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
+   "title": "Order Renewing Temporary Denial of Export Privileges; Siberian Airlines d/b/a S7 Airlines, 633104, Russia, Novosibirskaya obl., g. Ob. prospekt Mozzherina, d. 10 ofis 201",
+   "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24588/order-renewing-temporary-denial-of-export-privileges-siberian-airlines-dba-s7-airlines-633104-russia",
+   "china": false,
+   "entity_list": false,
+   "tariff": false
+  },
+  {
+   "id": "2026-24600",
+   "date": "2026-12-04",
+   "type": "Notice",
+   "agency": "USTR (관세·무역)",
+   "title": "Technical Corrections to the Harmonized Tariff Schedule of the United States",
+   "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24600/technical-corrections-to-the-harmonized-tariff-schedule-of-the-united-states",
+   "china": false,
+   "entity_list": false,
+   "tariff": true
+  },
   {
    "id": "2026-24542",
    "date": "2026-12-03",
@@ -3374,17 +3396,6 @@
    "tariff": false
   },
   {
-   "id": "2024-25983",
-   "date": "2024-11-08",
-   "type": "Notice",
-   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
-   "title": "Rossiya Airlines, Pilotov St 18-4, St. Petersburg, Russia, 196210; Order Renewing Temporary Denial of Export Privileges",
-   "url": "https://www.federalregister.gov/documents/2024/11/08/2024-25983/rossiya-airlines-pilotov-st-18-4-st-petersburg-russia-196210-order-renewing-temporary-denial-of",
-   "china": false,
-   "entity_list": false,
-   "tariff": false
-  },
-  {
    "id": "2024-25111",
    "date": "2024-10-29",
    "type": "Notice",
@@ -4395,17 +4406,6 @@
    "china": false,
    "entity_list": false,
    "tariff": false
-  },
-  {
-   "id": "2022-19445",
-   "date": "2022-09-08",
-   "type": "Notice",
-   "agency": "USTR (관세·무역)",
-   "title": "2022 Tariff Rate Quota Quantity Limitations Under the U.S.-Australia Free Trade Agreement",
-   "url": "https://www.federalregister.gov/documents/2022/09/08/2022-19445/2022-tariff-rate-quota-quantity-limitations-under-the-us-australia-free-trade-agreement",
-   "china": false,
-   "entity_list": false,
-   "tariff": true
   }
  ]
 }
