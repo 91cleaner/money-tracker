@@ -1,7 +1,16 @@
 {
-"updated": "2026-12-01",
+"updated": "2026-12-02",
 "note": "하원 PTR(의원 주식 거래 신고) 기준 최신 20건(trades.json 요약). 거래일→신고일 최대 45일 차이 가능. 투자 조언 아님.",
 "trades": [
+{
+"tk": "KO",
+"who": "Debbie Dingell",
+"ty": "S",
+"amt": "$15,001 - $50,000",
+"d": "2026-11-23",
+"fd": "2026-12-02",
+"doc": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf"
+},
 {
 "tk": "ACN",
 "who": "William R. Keating",
@@ -169,15 +178,6 @@
 "who": "William R. Keating",
 "ty": "S",
 "amt": "$15,001 - $50,000",
-"d": "2026-11-06",
-"fd": "2026-12-01",
-"doc": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-},
-{
-"tk": "LIN",
-"who": "William R. Keating",
-"ty": "S",
-"amt": "$1,001 - $15,000",
 "d": "2026-11-06",
 "fd": "2026-12-01",
 "doc": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
