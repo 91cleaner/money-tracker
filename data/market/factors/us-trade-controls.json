@@ -2,11 +2,33 @@
  "source": "Federal Register API (BIS, USTR)",
  "source_url": "https://www.federalregister.gov/developers/documentation/api/v1",
  "note": "공식 고시 제목·날짜·원문 링크만 저장. china/entity_list/tariff 표시는 제목·요약의 단어로 자동 분류한 것이라 원문 확인 필요.",
- "collected_at": "2026-12-04T11:31:52.081Z",
+ "collected_at": "2026-12-06T03:55:17.267Z",
  "count": 400,
  "china_count": 68,
  "entity_list_count": 15,
  "documents": [
+  {
+   "id": "2026-24712",
+   "date": "2026-12-07",
+   "type": "Notice",
+   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
+   "title": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
+   "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
+   "china": false,
+   "entity_list": false,
+   "tariff": true
+  },
+  {
+   "id": "2026-24774",
+   "date": "2026-12-07",
+   "type": "Notice",
+   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
+   "title": "Nordwind Airlines, Leningradskaya Str., Building 25, Office 27.28, Khimki City, 141402, Russia; Order Renewing Temporary Denial of Export Privileges",
+   "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order",
+   "china": false,
+   "entity_list": false,
+   "tariff": false
+  },
   {
    "id": "2026-24588",
    "date": "2026-12-04",
@@ -3369,28 +3391,6 @@
    "agency": "Commerce · Bureau of Industry and Security (수출통제)",
    "title": "Regulations and Procedures Technical Advisory Committee; Notice of Partially Closed Meeting",
    "url": "https://www.federalregister.gov/documents/2024/11/21/2024-27368/regulations-and-procedures-technical-advisory-committee-notice-of-partially-closed-meeting",
-   "china": false,
-   "entity_list": false,
-   "tariff": false
-  },
-  {
-   "id": "2024-26883",
-   "date": "2024-11-19",
-   "type": "Proposed Rule",
-   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
-   "title": "Export Administration Regulations: Revisions to Space-Related Export Controls, Including Addition of License Exception Commercial Space Activities (CSA); Extension of Comment Period",
-   "url": "https://www.federalregister.gov/documents/2024/11/19/2024-26883/export-administration-regulations-revisions-to-space-related-export-controls-including-addition-of",
-   "china": false,
-   "entity_list": false,
-   "tariff": false
-  },
-  {
-   "id": "2024-26886",
-   "date": "2024-11-19",
-   "type": "Rule",
-   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
-   "title": "Export Administration Regulations: Revisions to Space-Related Export Controls; Extension of Comment Period",
-   "url": "https://www.federalregister.gov/documents/2024/11/19/2024-26886/export-administration-regulations-revisions-to-space-related-export-controls-extension-of-comment",
    "china": false,
    "entity_list": false,
    "tariff": false
