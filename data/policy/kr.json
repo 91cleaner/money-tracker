@@ -1,10 +1,34 @@
 {
-"updated": "2026-12-06",
+"updated": "2026-12-07",
 "country": "kr",
 "source": "열린국회정보 open.assembly.go.kr 국회의원 발의법률안(22대) + 과학기술정보통신부 보도자료(공공데이터포털)",
 "source_url": "https://open.assembly.go.kr/portal/data/service/selectAPIServicePage.do/OOWY4R001216HX11439",
 "note": "항목별 src에 출처 표시. kind 없음=법안, kind=press=보도자료. 법안명·발의일·소관위원회·원문 링크만. 섹터 태그는 법안명 키워드 기준, 영향 단정 아님. 투자 조언 아님.",
 "items": [
+{
+"id": "msit:b44dafe553fc",
+"kind": "press",
+"t": "정부 기술 창업기업, 인공지능으로 공공 현장 바꾼다",
+"d": "2026-12-07",
+"dept": "인공지능전환지원과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188054",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": [
+"tech_ai"
+]
+},
+{
+"id": "msit:811727b7a947",
+"kind": "press",
+"t": "류제명 제2차관, 폴란드 하원 인공지능 및 알고리즘 투명성 상설소위원회 의원단 면담",
+"d": "2026-12-07",
+"dept": "구주아프리카협력담당관",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188048",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": [
+"tech_ai"
+]
+},
 {
 "id": "msit:47ede9fed3b0",
 "kind": "press",
@@ -6050,30 +6074,6 @@
 "cmte": "문화체육관광위원회",
 "res": null,
 "u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_25BFDE0F3A4D498D9C07C8C84B76EB&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_78C9FFABDF4E4669B4F74B4C0C5DFB",
-"no": "2223134",
-"t": "자격기본법 일부개정법률안",
-"d": "2026-11-23",
-"by": "배현진의원 등 10인",
-"cmte": "교육위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_78C9FFABDF4E4669B4F74B4C0C5DFB&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_4E85201894E041B3A9EAAC087BE10D",
-"no": "2223133",
-"t": "마약류 관리에 관한 법률 일부개정법률안",
-"d": "2026-11-23",
-"by": "백종헌의원 등 12인",
-"cmte": "보건복지위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_4E85201894E041B3A9EAAC087BE10D&ageFrom=22&ageTo=22",
 "src": "국회 의안(열린국회정보)",
 "tags": []
 }
