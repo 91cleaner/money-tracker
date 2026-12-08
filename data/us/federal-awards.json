@@ -1,22 +1,16 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-08",
  "source": "USAspending.gov API v2 spending_by_category (contracts A-D)",
  "basis": "obligations",
  "source_url": "https://api.usaspending.gov/",
  "period": [
   "2024-10-01",
-  "2026-12-01"
+  "2026-12-08"
  ],
  "note": "Amounts are obligations (obligated dollars) in the period, for recipients whose name exactly matches the company (plus listed subsidiaries/former names), each queried by its exact USAspending recipient_id. Total, agency and state values share the same filter and period. Other subsidiaries may be missing; check the source. 금액은 기간 내 의무액 기준.",
  "checked": 250,
- "matched": 68,
- "errors": [
-  "FDX",
-  "FTNT",
-  "GD",
-  "GIL",
-  "HOG"
- ],
+ "matched": 70,
+ "errors": [],
  "companies": {
   "MSFT": {
    "query": "MICROSOFT",
@@ -29,12 +23,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 1108121672.86,
+   "total_usd": 1148340407.22,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 837735046.39
+     "usd": 877953780.75
     },
     {
      "name": "Department of Agriculture",
@@ -61,27 +55,27 @@
     {
      "code": "DC",
      "name": "District Of Columbia",
-     "usd": 228089396.73
-    },
-    {
-     "code": "WA",
-     "name": "Washington",
-     "usd": 173752506.56
+     "usd": 238698505.55
     },
     {
      "code": "MD",
      "name": "Maryland",
-     "usd": 163864736.06
+     "usd": 175521820.94
+    },
+    {
+     "code": "WA",
+     "name": "Washington",
+     "usd": 170105988.85
     },
     {
      "code": "VA",
      "name": "Virginia",
-     "usd": 137639409.66
+     "usd": 143834126.32
     },
     {
      "code": "CA",
      "name": "California",
-     "usd": 131633852.39
+     "usd": 134468800.61
     }
    ],
    "source_url": "https://www.usaspending.gov/search/?hash=&keyword=MICROSOFT"
@@ -161,12 +155,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 2676646261.44,
+   "total_usd": 2675401053.9,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 863636421.5
+     "usd": 816868300.28
     },
     {
      "name": "Department of Veterans Affairs",
@@ -176,7 +170,7 @@
     {
      "name": "General Services Administration",
      "code": "GSA",
-     "usd": 361106841.54
+     "usd": 363717714.02
     },
     {
      "name": "Social Security Administration",
@@ -193,22 +187,22 @@
     {
      "code": "MD",
      "name": "Maryland",
-     "usd": 1321557883.2
+     "usd": 1261525996.28
     },
     {
      "code": "DC",
      "name": "District Of Columbia",
-     "usd": 785624883.83
+     "usd": 788345297.63
     },
     {
      "code": "NY",
      "name": "New York",
-     "usd": 219344318.45
+     "usd": 219992895.47
     },
     {
      "code": "VA",
      "name": "Virginia",
-     "usd": 139781096.92
+     "usd": 147636648.46
     },
     {
      "code": "CA",
@@ -263,22 +257,22 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 309307495.58,
+   "total_usd": 310801445.6,
    "top_agencies": [
     {
      "name": "Department of Veterans Affairs",
      "code": "VA",
-     "usd": 223237143.03
+     "usd": 223101879.66
     },
     {
      "name": "Department of Health and Human Services",
      "code": "HHS",
-     "usd": 45476224.63
+     "usd": 45471440.98
     },
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 38264395.31
+     "usd": 39898392.35
     },
     {
      "name": "Department of Justice",
@@ -295,12 +289,12 @@
     {
      "code": "IL",
      "name": "Illinois",
-     "usd": 218981926.66
+     "usd": 219651969.17
     },
     {
      "code": "CA",
      "name": "California",
-     "usd": 19612157.03
+     "usd": 20265055.25
     },
     {
      "code": "MA",
@@ -330,17 +324,17 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 53476225.85,
+   "total_usd": 54514553.48,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 30626602.14
+     "usd": 31653384.77
     },
     {
      "name": "Department of Veterans Affairs",
      "code": "VA",
-     "usd": 22620596.5
+     "usd": 22632141.5
     },
     {
      "name": "Department of Health and Human Services",
@@ -352,7 +346,7 @@
     {
      "code": "MA",
      "name": "Massachusetts",
-     "usd": 43788583.84
+     "usd": 44783741.97
     },
     {
      "code": "CA",
@@ -389,12 +383,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": true,
-   "total_usd": 3455949197.75,
+   "total_usd": 3327269211.37,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 2472757916.14
+     "usd": 2341666911.76
     },
     {
      "name": "Department of Homeland Security",
@@ -414,14 +408,14 @@
     {
      "name": "Department of State",
      "code": "DOS",
-     "usd": 124208542.81
+     "usd": 126619560.81
     }
    ],
    "top_states": [
     {
      "code": "CA",
      "name": "California",
-     "usd": 2355671127.64
+     "usd": 2213769356.42
     },
     {
      "code": "VA",
@@ -431,12 +425,12 @@
     {
      "code": "DC",
      "name": "District Of Columbia",
-     "usd": 270182016.99
+     "usd": 288472176.99
     },
     {
      "code": "CO",
      "name": "Colorado",
-     "usd": 259459245.31
+     "usd": 252368363.51
     },
     {
      "code": "FL",
@@ -460,29 +454,29 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 31805819.69,
+   "total_usd": 34776340.55,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 31619929.69
+     "usd": 34501890.55
     },
     {
      "name": "Department of Homeland Security",
      "code": "DHS",
-     "usd": 185890.0
+     "usd": 274450.0
     }
    ],
    "top_states": [
     {
      "code": "OH",
      "name": "Ohio",
-     "usd": 18039510.79
+     "usd": 19709996.47
     },
     {
      "code": "CA",
      "name": "California",
-     "usd": 13514558.66
+     "usd": 14814593.84
     },
     {
      "code": "OK",
@@ -574,12 +568,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 121533974.7,
+   "total_usd": 130861373.19,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 72445711.0
+     "usd": 81798729.19
     },
     {
      "name": "Department of Transportation",
@@ -589,7 +583,7 @@
     {
      "name": "Department of Veterans Affairs",
      "code": "VA",
-     "usd": 3113842.71
+     "usd": 3088223.01
     },
     {
      "name": "Department of State",
@@ -604,14 +598,14 @@
    ],
    "top_states": [
     {
-     "code": "NC",
-     "name": "North Carolina",
-     "usd": 32406114.25
-    },
-    {
      "code": "CA",
      "name": "California",
-     "usd": 26959762.28
+     "usd": 34796244.41
+    },
+    {
+     "code": "NC",
+     "name": "North Carolina",
+     "usd": 32274349.25
     },
     {
      "code": "WI",
@@ -645,12 +639,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 16333691.67,
+   "total_usd": 17242546.36,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 16118473.74
+     "usd": 17027328.43
     },
     {
      "name": "Department of the Interior",
@@ -682,12 +676,12 @@
     {
      "code": "VA",
      "name": "Virginia",
-     "usd": 1264744.51
+     "usd": 1960862.94
     },
     {
      "code": "CA",
      "name": "California",
-     "usd": 418709.22
+     "usd": 534370.76
     },
     {
      "code": "OK",
@@ -712,17 +706,17 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 82900373.02,
+   "total_usd": 86366959.28,
    "top_agencies": [
     {
      "name": "Department of Veterans Affairs",
      "code": "VA",
-     "usd": 58053471.2
+     "usd": 58229895.44
     },
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 17780550.57
+     "usd": 21070712.59
     },
     {
      "name": "Department of Health and Human Services",
@@ -744,7 +738,7 @@
     {
      "code": "OH",
      "name": "Ohio",
-     "usd": 32789813.52
+     "usd": 35303179.38
     },
     {
      "code": "MO",
@@ -794,7 +788,7 @@
    "query": "BOEING",
    "recipient_names": [
     "BOEING AEROSPACE OPERATIONS, INC.",
-    "BOEING DISTRIBUTION SERVICES DEFENSE LLC",
+    "BOEING DISTRIBUTION SERVICES X, INC.",
     "BOEING DISTRIBUTION, INC.",
     "BOEING SIKORSKY AIRCRAFT SUPPORT, LLC",
     "THE BOEING COMPANY"
@@ -813,17 +807,17 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": true,
-   "total_usd": 55958062857.52,
+   "total_usd": 52507548881.77,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 52758646913.48
+     "usd": 49139996677.79
     },
     {
      "name": "National Aeronautics and Space Administration",
      "code": "NASA",
-     "usd": 3186998442.96
+     "usd": 3355064442.96
     },
     {
      "name": "General Services Administration",
@@ -845,27 +839,27 @@
     {
      "code": "MO",
      "name": "Missouri",
-     "usd": 13989094426.82
+     "usd": 14576204365.96
     },
     {
      "code": "WA",
      "name": "Washington",
-     "usd": 13943018967.33
+     "usd": 13885993324.65
     },
     {
-     "code": "AZ",
-     "name": "Arizona",
-     "usd": 6450658703.51
-    },
-    {
-     "code": "PA",
-     "name": "Pennsylvania",
-     "usd": 5699431077.08
+     "code": "OK",
+     "name": "Oklahoma",
+     "usd": 4477640728.82
     },
     {
      "code": "CA",
      "name": "California",
-     "usd": 4156977227.19
+     "usd": 4332944210.49
+    },
+    {
+     "code": "AZ",
+     "name": "Arizona",
+     "usd": 3562969652.91
     }
    ],
    "source_url": "https://www.usaspending.gov/search/?hash=&keyword=BOEING"
@@ -1176,12 +1170,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 46276643.75,
+   "total_usd": 48448374.87,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 46276643.75
+     "usd": 48448374.87
     },
     {
      "name": "Department of Homeland Security",
@@ -1198,12 +1192,12 @@
     {
      "code": "NC",
      "name": "North Carolina",
-     "usd": 44238274.28
+     "usd": 45857696.28
     },
     {
      "code": "IL",
      "name": "Illinois",
-     "usd": 512985.79
+     "usd": 522837.91
     },
     {
      "code": "NM",
@@ -1314,17 +1308,17 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 6338406665.85,
+   "total_usd": 5556263453.92,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 6067476795.68
+     "usd": 5284893884.05
     },
     {
      "name": "Department of Homeland Security",
      "code": "DHS",
-     "usd": 148860900.91
+     "usd": 149300600.61
     },
     {
      "name": "National Aeronautics and Space Administration",
@@ -1346,27 +1340,27 @@
     {
      "code": "MA",
      "name": "Massachusetts",
-     "usd": 4187504916.69
+     "usd": 3453910426.08
     },
     {
      "code": "OH",
      "name": "Ohio",
-     "usd": 1738360811.17
+     "usd": 1772725749.53
     },
     {
      "code": "KS",
      "name": "Kansas",
-     "usd": 193472838.57
+     "usd": 192907853.32
     },
     {
      "code": "AL",
      "name": "Alabama",
-     "usd": 169931667.62
+     "usd": 84952855.8
     },
     {
      "code": "KY",
      "name": "Kentucky",
-     "usd": 18190040.1
+     "usd": 18275045.9
     }
    ],
    "source_url": "https://www.usaspending.gov/search/?hash=&keyword=GENERAL%20ELECTRIC"
@@ -1450,12 +1444,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 492845871.76,
+   "total_usd": 472714904.19,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 487441954.56
+     "usd": 467310986.99
     },
     {
      "name": "Department of Homeland Security",
@@ -1477,27 +1471,27 @@
     {
      "code": "CA",
      "name": "California",
-     "usd": 434479434.03
+     "usd": 404573280.68
     },
     {
      "code": "MI",
      "name": "Michigan",
-     "usd": 21798034.21
+     "usd": 24712081.9
     },
     {
      "code": "OH",
      "name": "Ohio",
-     "usd": 8254017.57
+     "usd": 12588916.67
     },
     {
      "code": "FL",
      "name": "Florida",
-     "usd": 7794790.1
+     "usd": 8580381.9
     },
     {
      "code": "NY",
      "name": "New York",
-     "usd": 5716383.62
+     "usd": 6035476.32
     }
    ],
    "source_url": "https://www.usaspending.gov/search/?hash=&keyword=PARKER-HANNIFIN"
@@ -1635,12 +1629,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 3070288926.64,
+   "total_usd": 2331411533.66,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 2796841188.44
+     "usd": 2057188103.61
     },
     {
      "name": "General Services Administration",
@@ -1660,24 +1654,24 @@
     {
      "name": "Department of Veterans Affairs",
      "code": "VA",
-     "usd": 10610376.32
+     "usd": 10818225.17
     }
    ],
    "top_states": [
     {
      "code": "AZ",
      "name": "Arizona",
-     "usd": 2057670911.88
+     "usd": 1417112730.16
     },
     {
      "code": "FL",
      "name": "Florida",
-     "usd": 349123285.57
+     "usd": 245226782.56
     },
     {
      "code": "CA",
      "name": "California",
-     "usd": 155046233.49
+     "usd": 153961259.73
     },
     {
      "code": "MD",
@@ -1687,7 +1681,7 @@
     {
      "code": "IN",
      "name": "Indiana",
-     "usd": 106243337.26
+     "usd": 108226502.05
     }
    ],
    "source_url": "https://www.usaspending.gov/search/?hash=&keyword=HONEYWELL%20INTERNATIONAL"
@@ -1708,12 +1702,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 11095827.52,
+   "total_usd": 11212394.26,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 7312616.44
+     "usd": 7429183.18
     },
     {
      "name": "National Aeronautics and Space Administration",
@@ -1740,7 +1734,7 @@
     {
      "code": "MA",
      "name": "Massachusetts",
-     "usd": 5347379.92
+     "usd": 5435424.92
     },
     {
      "code": "IL",
@@ -1755,7 +1749,7 @@
     {
      "code": "OK",
      "name": "Oklahoma",
-     "usd": 593360.0
+     "usd": 608070.0
     },
     {
      "code": "GA",
@@ -1775,24 +1769,24 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 12084647.62,
+   "total_usd": 11650226.18,
    "top_agencies": [
     {
      "name": "National Aeronautics and Space Administration",
      "code": "NASA",
-     "usd": 8437998.46
+     "usd": 8587998.46
     },
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 3646649.16
+     "usd": 3062227.72
     }
    ],
    "top_states": [
     {
      "code": "CT",
      "name": "Connecticut",
-     "usd": 4744462.76
+     "usd": 4860541.32
     },
     {
      "code": "FL",
@@ -1802,12 +1796,12 @@
     {
      "code": "TX",
      "name": "Texas",
-     "usd": 1730534.22
+     "usd": 1880534.22
     },
     {
      "code": "KY",
      "name": "Kentucky",
-     "usd": 944867.0
+     "usd": 244367.0
     },
     {
      "code": "OH",
@@ -1856,22 +1850,22 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 26837917364.94,
+   "total_usd": 27958863364.15,
    "top_agencies": [
     {
      "name": "Department of Veterans Affairs",
      "code": "VA",
-     "usd": 26077674245.89
+     "usd": 27198262686.86
     },
     {
      "name": "Department of Justice",
      "code": "DOJ",
-     "usd": 441115807.65
+     "usd": 441665531.67
     },
     {
      "name": "Department of Health and Human Services",
      "code": "HHS",
-     "usd": 295297817.35
+     "usd": 295105651.57
     },
     {
      "name": "Department of Homeland Security",
@@ -1888,7 +1882,7 @@
     {
      "code": "TX",
      "name": "Texas",
-     "usd": 26640117082.99
+     "usd": 27761057404.31
     },
     {
      "code": "OK",
@@ -1923,12 +1917,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 41077379.48,
+   "total_usd": 41106402.63,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 30884202.35
+     "usd": 30913225.5
     },
     {
      "name": "National Aeronautics and Space Administration",
@@ -1950,7 +1944,7 @@
     {
      "code": "MA",
      "name": "Massachusetts",
-     "usd": 37548781.99
+     "usd": 37577805.14
     },
     {
      "code": "NC",
@@ -1988,17 +1982,17 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 5983244219.45,
+   "total_usd": 7670923721.45,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 3884033140.53
+     "usd": 5571682642.53
     },
     {
      "name": "National Aeronautics and Space Administration",
      "code": "NASA",
-     "usd": 2079990525.01
+     "usd": 2080020525.01
     },
     {
      "name": "Department of State",
@@ -2020,22 +2014,22 @@
     {
      "code": "CA",
      "name": "California",
-     "usd": 4287530966.13
+     "usd": 5926423488.13
     },
     {
      "code": "FL",
      "name": "Florida",
-     "usd": 1193117567.0
+     "usd": 1193147567.0
+    },
+    {
+     "code": "TX",
+     "name": "Texas",
+     "usd": 288747009.99
     },
     {
      "code": "MD",
      "name": "Maryland",
      "usd": 253904243.17
-    },
-    {
-     "code": "TX",
-     "name": "Texas",
-     "usd": 239990029.99
     },
     {
      "code": "OH",
@@ -2124,12 +2118,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 3292667.28,
+   "total_usd": 4147217.28,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 3217913.28
+     "usd": 4072463.28
     },
     {
      "name": "Department of Transportation",
@@ -2141,7 +2135,7 @@
     {
      "code": "MA",
      "name": "Massachusetts",
-     "usd": 3174707.28
+     "usd": 4029257.28
     },
     {
      "code": "CA",
@@ -2345,7 +2339,7 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 22994664.23,
+   "total_usd": 24736498.67,
    "top_agencies": [
     {
      "name": "Department of the Interior",
@@ -2355,7 +2349,7 @@
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 6650071.42
+     "usd": 8391905.86
     },
     {
      "name": "Department of Agriculture",
@@ -2377,7 +2371,7 @@
     {
      "code": "NC",
      "name": "North Carolina",
-     "usd": 12784910.42
+     "usd": 14393837.18
     },
     {
      "code": "MS",
@@ -2387,7 +2381,7 @@
     {
      "code": "TX",
      "name": "Texas",
-     "usd": 1079570.59
+     "usd": 1148509.5
     },
     {
      "code": "UT",
@@ -2402,6 +2396,118 @@
    ],
    "source_url": "https://www.usaspending.gov/search/?hash=&keyword=DEERE%20%26"
   },
+  "FDX": {
+   "query": "FEDEX",
+   "recipient_names": [
+    "FEDEX CORP"
+   ],
+   "recipient_ueis": [
+    "D8YCU3XSC4V5"
+   ],
+   "basis": "obligations",
+   "includes_subsidiaries": false,
+   "total_usd": 2284.6,
+   "top_agencies": [
+    {
+     "name": "Department of the Interior",
+     "code": "DOI",
+     "usd": 2284.6
+    }
+   ],
+   "top_states": [
+    {
+     "code": "TN",
+     "name": "Tennessee",
+     "usd": 2284.6
+    }
+   ],
+   "source_url": "https://www.usaspending.gov/search/?hash=&keyword=FEDEX"
+  },
+  "GD": {
+   "query": "GENERAL DYNAMICS",
+   "recipient_names": [
+    "GENERAL DYNAMICS EUROPEAN LAND SYSTEMS-BRIDGE SYSTEMS GMBH",
+    "GENERAL DYNAMICS GLOBAL FORCE, LLC",
+    "GENERAL DYNAMICS INFORMATION TECHNOLOGY INC.",
+    "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+    "GENERAL DYNAMICS LAND SYSTEMS - CANADA CORPORATION",
+    "GENERAL DYNAMICS LAND SYSTEMS CUSTOMER SERVICE & SUPPORT COMPANY",
+    "GENERAL DYNAMICS LAND SYSTEMS INC.",
+    "GENERAL DYNAMICS MISSION SYSTEMS, INC.",
+    "GENERAL DYNAMICS ONE SOURCE LLC",
+    "GENERAL DYNAMICS ORDNANCE & TACTICAL SYSTEMS, INC."
+   ],
+   "recipient_ueis": [
+    "D6BENLPTJ8H6",
+    "D8CMPLV4GKR5",
+    "D93YKLC3MK67",
+    "E422A91WKZ57",
+    "FNEJKBCACXL1",
+    "H2TPPTLN7D18",
+    "HAWKSQF848W7",
+    "JHY6AZA6H191",
+    "JNBSGM6C8487",
+    "L2C6U4RAY734"
+   ],
+   "basis": "obligations",
+   "includes_subsidiaries": true,
+   "total_usd": 21275138412.27,
+   "top_agencies": [
+    {
+     "name": "Department of Defense",
+     "code": "DOD",
+     "usd": 13632708892.09
+    },
+    {
+     "name": "General Services Administration",
+     "code": "GSA",
+     "usd": 1944099152.06
+    },
+    {
+     "name": "Department of Health and Human Services",
+     "code": "HHS",
+     "usd": 1911085694.28
+    },
+    {
+     "name": "Department of Homeland Security",
+     "code": "DHS",
+     "usd": 946873074.34
+    },
+    {
+     "name": "Department of State",
+     "code": "DOS",
+     "usd": 793922210.88
+    }
+   ],
+   "top_states": [
+    {
+     "code": "VA",
+     "name": "Virginia",
+     "usd": 6642417310.09
+    },
+    {
+     "code": "MI",
+     "name": "Michigan",
+     "usd": 3423639764.03
+    },
+    {
+     "code": "MA",
+     "name": "Massachusetts",
+     "usd": 1722705213.4
+    },
+    {
+     "code": "MD",
+     "name": "Maryland",
+     "usd": 1604168027.86
+    },
+    {
+     "code": "PA",
+     "name": "Pennsylvania",
+     "usd": 1521207333.05
+    }
+   ],
+   "source_url": "https://www.usaspending.gov/search/?hash=&keyword=GENERAL%20DYNAMICS"
+  },
   "MDT": {
    "query": "MEDTRONIC",
    "recipient_names": [
@@ -2414,17 +2520,17 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 31242525.52,
+   "total_usd": 31595308.76,
    "top_agencies": [
     {
      "name": "Department of Veterans Affairs",
      "code": "VA",
-     "usd": 24569402.46
+     "usd": 24783125.7
     },
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 6679355.66
+     "usd": 6818415.66
     },
     {
      "name": "Department of Health and Human Services",
@@ -2436,12 +2542,12 @@
     {
      "code": "MN",
      "name": "Minnesota",
-     "usd": 19460557.27
+     "usd": 19525510.49
     },
     {
      "code": "TX",
      "name": "Texas",
-     "usd": 3613044.91
+     "usd": 3854475.88
     },
     {
      "code": "CA",
@@ -2451,12 +2557,12 @@
     {
      "code": "OK",
      "name": "Oklahoma",
-     "usd": 826611.19
+     "usd": 888735.24
     },
     {
      "code": "UT",
      "name": "Utah",
-     "usd": 532440.0
+     "usd": 516715.0
     }
    ],
    "source_url": "https://www.usaspending.gov/search/?hash=&keyword=MEDTRONIC"
@@ -2543,17 +2649,17 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 418644583.17,
+   "total_usd": 420107206.04,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 180890593.78
+     "usd": 182555593.78
     },
     {
      "name": "Department of Veterans Affairs",
      "code": "VA",
-     "usd": 180641579.9
+     "usd": 180450814.06
     },
     {
      "name": "Department of the Treasury",
@@ -2568,19 +2674,19 @@
     {
      "name": "Department of Agriculture",
      "code": "USDA",
-     "usd": 4673803.44
+     "usd": 4600561.62
     }
    ],
    "top_states": [
     {
      "code": "KY",
      "name": "Kentucky",
-     "usd": 228430001.32
+     "usd": 228462731.3
     },
     {
      "code": "IL",
      "name": "Illinois",
-     "usd": 53103991.83
+     "usd": 53138991.83
     },
     {
      "code": "FL",
@@ -2595,7 +2701,7 @@
     {
      "code": "TN",
      "name": "Tennessee",
-     "usd": 8920326.13
+     "usd": 8793796.4
     }
    ],
    "source_url": "https://www.usaspending.gov/search/?hash=&keyword=UNITED%20PARCEL%20SERVICE"
@@ -2677,12 +2783,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 9208638.21,
+   "total_usd": 10110669.41,
    "top_agencies": [
     {
      "name": "Department of Justice",
      "code": "DOJ",
-     "usd": 7854306.18
+     "usd": 8782559.18
     },
     {
      "name": "Department of Defense",
@@ -2709,7 +2815,7 @@
     {
      "code": "OH",
      "name": "Ohio",
-     "usd": 8534006.42
+     "usd": 9462259.42
     },
     {
      "code": "OK",
@@ -2755,12 +2861,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 482942892.52,
+   "total_usd": 264361687.87,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 473411499.04
+     "usd": 254832930.4
     },
     {
      "name": "Department of Homeland Security",
@@ -2780,19 +2886,19 @@
     {
      "name": "Department of Justice",
      "code": "DOJ",
-     "usd": 240713.08
+     "usd": 238077.07
     }
    ],
    "top_states": [
     {
      "code": "IN",
      "name": "Indiana",
-     "usd": 417573591.36
+     "usd": 209118817.16
     },
     {
      "code": "TN",
      "name": "Tennessee",
-     "usd": 49919949.28
+     "usd": 42001710.84
     },
     {
      "code": "MD",
@@ -2802,7 +2908,7 @@
     {
      "code": "PA",
      "name": "Pennsylvania",
-     "usd": 4313851.36
+     "usd": 2106077.82
     },
     {
      "code": "CO",
@@ -2920,17 +3026,17 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": true,
-   "total_usd": 125232579961.58,
+   "total_usd": 122488150166.65,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 123651787018.14
+     "usd": 120838233992.3
     },
     {
      "name": "National Aeronautics and Space Administration",
      "code": "NASA",
-     "usd": 1333791270.5
+     "usd": 1402713435.41
     },
     {
      "name": "Department of Commerce",
@@ -2940,7 +3046,7 @@
     {
      "name": "Department of Homeland Security",
      "code": "DHS",
-     "usd": 41456439.16
+     "usd": 41657505.16
     },
     {
      "name": "Department of the Interior",
@@ -2952,27 +3058,27 @@
     {
      "code": "TX",
      "name": "Texas",
-     "usd": 72111531038.54
+     "usd": 69773906979.19
     },
     {
      "code": "FL",
      "name": "Florida",
-     "usd": 14932910737.65
+     "usd": 14598190765.63
     },
     {
      "code": "VA",
      "name": "Virginia",
-     "usd": 7920036226.25
+     "usd": 7919876433.22
     },
     {
      "code": "CO",
      "name": "Colorado",
-     "usd": 5831984979.05
+     "usd": 5965006738.09
     },
     {
      "code": "NJ",
      "name": "New Jersey",
-     "usd": 5775177433.48
+     "usd": 5789674091.43
     }
    ],
    "source_url": "https://www.usaspending.gov/search/?hash=&keyword=LOCKHEED%20MARTIN"
@@ -3066,8 +3172,13 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 69999.99,
+   "total_usd": 151820.99,
    "top_agencies": [
+    {
+     "name": "Department of Defense",
+     "code": "DOD",
+     "usd": 81821.0
+    },
     {
      "name": "Department of Agriculture",
      "code": "USDA",
@@ -3075,6 +3186,11 @@
     }
    ],
    "top_states": [
+    {
+     "code": "MD",
+     "name": "Maryland",
+     "usd": 81821.0
+    },
     {
      "code": "MA",
      "name": "Massachusetts",
@@ -3098,12 +3214,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 1271884603.61,
+   "total_usd": 1159614428.92,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 1270643611.61
+     "usd": 1158373436.92
     },
     {
      "name": "Department of Transportation",
@@ -3125,12 +3241,12 @@
     {
      "code": "CA",
      "name": "California",
-     "usd": 1483558301.43
+     "usd": 1246679541.98
     },
     {
      "code": "OH",
      "name": "Ohio",
-     "usd": 26450013.75
+     "usd": 33752367.0
     },
     {
      "code": "FL",
@@ -3288,12 +3404,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 111584792.99,
+   "total_usd": 112211246.64,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 37413180.45
+     "usd": 37837973.1
     },
     {
      "name": "Department of State",
@@ -3303,7 +3419,7 @@
     {
      "name": "Department of Health and Human Services",
      "code": "HHS",
-     "usd": 9265237.47
+     "usd": 9394741.47
     },
     {
      "name": "Department of Commerce",
@@ -3320,22 +3436,22 @@
     {
      "code": "CT",
      "name": "Connecticut",
-     "usd": 36373936.52
+     "usd": 35529264.17
     },
     {
      "code": "DC",
      "name": "District Of Columbia",
-     "usd": 31500201.65
+     "usd": 31619817.65
     },
     {
      "code": "MD",
      "name": "Maryland",
-     "usd": 14775445.33
+     "usd": 14856116.33
     },
     {
      "code": "VA",
      "name": "Virginia",
-     "usd": 9755837.88
+     "usd": 11026676.88
     },
     {
      "code": "AL",
@@ -3365,22 +3481,22 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 3640376434.54,
+   "total_usd": 3411056288.1,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 3017459898.87
+     "usd": 2759366240.43
     },
     {
      "name": "Department of Transportation",
      "code": "DOT",
-     "usd": 242920729.22
+     "usd": 270864669.22
     },
     {
      "name": "National Aeronautics and Space Administration",
      "code": "NASA",
-     "usd": 188614255.83
+     "usd": 189314868.83
     },
     {
      "name": "Department of Commerce",
@@ -3390,34 +3506,34 @@
     {
      "name": "Department of Homeland Security",
      "code": "DHS",
-     "usd": 53785770.28
+     "usd": 53914729.28
     }
    ],
    "top_states": [
     {
      "code": "NY",
      "name": "New York",
-     "usd": 1451357908.26
+     "usd": 1220981526.01
     },
     {
      "code": "FL",
      "name": "Florida",
-     "usd": 764192196.71
+     "usd": 708562470.29
     },
     {
      "code": "CO",
      "name": "Colorado",
-     "usd": 542844140.44
+     "usd": 560617192.18
     },
     {
      "code": "NJ",
      "name": "New Jersey",
-     "usd": 377975132.24
+     "usd": 422849204.52
     },
     {
      "code": "IN",
      "name": "Indiana",
-     "usd": 202381355.52
+     "usd": 202791355.52
     }
    ],
    "source_url": "https://www.usaspending.gov/search/?hash=&keyword=L3HARRIS%20TECHNOLOGIES"
@@ -3432,19 +3548,19 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 1187429459.63,
+   "total_usd": 1270619750.43,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 1187429459.63
+     "usd": 1270619750.43
     }
    ],
    "top_states": [
     {
      "code": "OH",
      "name": "Ohio",
-     "usd": 1187429459.63
+     "usd": 1270619750.43
     }
    ],
    "source_url": "https://www.usaspending.gov/search/?hash=&keyword=MARATHON%20PETROLEUM"
@@ -3459,12 +3575,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 1349193.72,
+   "total_usd": 2239496.51,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 1431897.87
+     "usd": 2322200.66
     },
     {
      "name": "Department of Health and Human Services",
@@ -3476,7 +3592,7 @@
     {
      "code": "NY",
      "name": "New York",
-     "usd": 3962886.61
+     "usd": 4853189.4
     }
    ],
    "source_url": "https://www.usaspending.gov/search/?hash=&keyword=PFIZER"
@@ -3491,12 +3607,12 @@
    ],
    "basis": "obligations",
    "includes_subsidiaries": false,
-   "total_usd": 17178.0,
+   "total_usd": 20202.0,
    "top_agencies": [
     {
      "name": "Department of Defense",
      "code": "DOD",
-     "usd": 17178.0
+     "usd": 20202.0
     },
     {
      "name": "Department of Commerce",
@@ -3509,6 +3625,11 @@
      "code": "VA",
      "name": "Virginia",
      "usd": 17178.0
+    },
+    {
+     "code": "MA",
+     "name": "Massachusetts",
+     "usd": 3024.0
     },
     {
      "code": "AK",
