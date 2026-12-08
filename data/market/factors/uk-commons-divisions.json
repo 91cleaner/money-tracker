@@ -2,9 +2,27 @@
  "source": "UK Parliament · Commons Votes API",
  "source_url": "https://commonsvotes-api.parliament.uk/swagger/ui/index",
  "note": "하원 표결(division) 제목·날짜·찬반 수와 원문 링크. 의원별 표는 원문 링크에서 확인(다음 단계에서 저장 예정). 매일 누적.",
- "collected_at": "2026-12-03T22:06:43.252Z",
- "count": 250,
+ "collected_at": "2026-12-08T08:11:35.626Z",
+ "count": 252,
  "divisions": [
+  {
+   "id": 2519,
+   "date": "2026-12-07",
+   "number": 157,
+   "title": "European Partnership Bill: Second Reading",
+   "ayes": 397,
+   "noes": 116,
+   "url": "https://votes.parliament.uk/votes/commons/division/2519"
+  },
+  {
+   "id": 2518,
+   "date": "2026-12-07",
+   "number": 156,
+   "title": "European Partnership Bill Second Reading - Reasoned Amendment",
+   "ayes": 116,
+   "noes": 400,
+   "url": "https://votes.parliament.uk/votes/commons/division/2518"
+  },
   {
    "id": 2517,
    "date": "2026-12-03",

@@ -2,11 +2,33 @@
  "source": "Federal Register API (BIS, USTR)",
  "source_url": "https://www.federalregister.gov/developers/documentation/api/v1",
  "note": "공식 고시 제목·날짜·원문 링크만 저장. china/entity_list/tariff 표시는 제목·요약의 단어로 자동 분류한 것이라 원문 확인 필요.",
- "collected_at": "2026-12-06T03:55:17.267Z",
+ "collected_at": "2026-12-08T08:11:01.458Z",
  "count": 400,
  "china_count": 68,
  "entity_list_count": 15,
  "documents": [
+  {
+   "id": "2026-24821",
+   "date": "2026-12-08",
+   "type": "Notice",
+   "agency": "USTR (관세·무역)",
+   "title": "Request for Comments and Notice of a Public Hearing Regarding the 2027 Special 301 Review",
+   "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24821/request-for-comments-and-notice-of-a-public-hearing-regarding-the-2027-special-301-review",
+   "china": false,
+   "entity_list": false,
+   "tariff": false
+  },
+  {
+   "id": "2026-24863",
+   "date": "2026-12-08",
+   "type": "Notice",
+   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
+   "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
+   "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
+   "china": false,
+   "entity_list": false,
+   "tariff": true
+  },
   {
    "id": "2026-24712",
    "date": "2026-12-07",
@@ -3385,17 +3407,6 @@
    "tariff": false
   },
   {
-   "id": "2024-27368",
-   "date": "2024-11-21",
-   "type": "Notice",
-   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
-   "title": "Regulations and Procedures Technical Advisory Committee; Notice of Partially Closed Meeting",
-   "url": "https://www.federalregister.gov/documents/2024/11/21/2024-27368/regulations-and-procedures-technical-advisory-committee-notice-of-partially-closed-meeting",
-   "china": false,
-   "entity_list": false,
-   "tariff": false
-  },
-  {
    "id": "2024-25111",
    "date": "2024-10-29",
    "type": "Notice",
@@ -4395,17 +4406,6 @@
    "china": false,
    "entity_list": false,
    "tariff": true
-  },
-  {
-   "id": "2022-19896",
-   "date": "2022-09-15",
-   "type": "Notice",
-   "agency": "USTR (관세·무역)",
-   "title": "Request for Comments on Significant Foreign Trade Barriers for the 2023 National Trade Estimate Report",
-   "url": "https://www.federalregister.gov/documents/2022/09/15/2022-19896/request-for-comments-on-significant-foreign-trade-barriers-for-the-2023-national-trade-estimate",
-   "china": false,
-   "entity_list": false,
-   "tariff": false
   }
  ]
 }
