@@ -1,6 +1,6 @@
 {
- "date": "2026-12-07",
- "generated_at": "2026-12-07T21:02Z",
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T19:48Z",
  "site": "https://91cleaner.github.io/money-tracker/cards.html",
  "scoring": "score = base(0-100) * freshness; see scripts/build_briefing.py",
  "top": [
@@ -8,31 +8,31 @@
    "id": "insider",
    "kind": "insider",
    "icon": "●",
-   "score": 85.0,
+   "score": 100.0,
    "layout": "list",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "badge_ko": "내부자 워치",
    "badge_en": "INSIDER WATCH",
    "title_ko": "회사 높은 사람들이 이번 주 판 자기 회사 주식, 큰 순서로 5개",
    "title_en": "Company bigwigs' own-stock sales this week: top 5 ",
-   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-04까지 7일",
-   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-04",
+   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-07까지 7일",
+   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-07",
    "rows": [
     {
      "label_ko": "Arista Networks, Inc. · 이사",
      "label_en": "Arista Networks, Inc. · director",
-     "value_ko": "~$59.9M",
-     "value_en": "~$59.9M",
+     "value_ko": "~$325.5M",
+     "value_en": "~$325.5M",
      "tone": "red",
-     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000316/0001596532-26-000316-index.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm"
     },
     {
-     "label_ko": "애플 · 회사 내부자",
-     "label_en": "Apple Inc. · COO",
-     "value_ko": "~$38.8M",
-     "value_en": "~$38.8M",
+     "label_ko": "Arista Networks, Inc. · 큰 주주",
+     "label_en": "Arista Networks, Inc. · 10% owner",
+     "value_ko": "~$59.5M",
+     "value_en": "~$59.5M",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/0001140361-26-046128-index.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000321/0001596532-26-000321-index.htm"
     },
     {
      "label_ko": "Life Time Group Holdings, Inc. · 이사",
@@ -64,62 +64,62 @@
    "source_ko": "출처: 미 증권위원회(SEC) 임원 거래 기록 (Form 4)",
    "source_en": "Source: SEC insider-trade records (Form 4)",
    "source_url": "https://www.sec.gov/edgar/search/",
-   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $195.6M어치 팔았다는 기록 · 머니트래커",
-   "share_en": "5 company insiders' own-stock sales this week add up to about $195.6M on record · Money Tracker"
+   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $481.9M어치 팔았다는 기록 · 머니트래커",
+   "share_en": "5 company insiders' own-stock sales this week add up to about $481.9M on record · Money Tracker"
   },
   {
    "id": "movers",
    "kind": "movers",
    "icon": "●",
-   "score": 85.0,
+   "score": 100.0,
    "layout": "list",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "badge_ko": "큰 움직임",
    "badge_en": "BIG MOVERS",
    "title_ko": "어제 가장 크게 움직인 회사들",
    "title_en": "Companies that moved most at the last close",
-   "sub_ko": "2026-12-03 → 2026-12-04 마감 가격 비교 (우리가 지켜보는 회사 중)",
-   "sub_en": "Closing price 2026-12-03 → 2026-12-04 (among companies we track)",
+   "sub_ko": "2026-12-04 → 2026-12-07 마감 가격 비교 (우리가 지켜보는 회사 중)",
+   "sub_en": "Closing price 2026-12-04 → 2026-12-07 (among companies we track)",
    "rows": [
     {
-     "label_ko": "AtriCure, Inc.",
-     "label_en": "AtriCure, Inc.",
-     "value_ko": "+23.9%",
-     "value_en": "+23.9%",
+     "label_ko": "Full House Resorts Inc",
+     "label_en": "Full House Resorts Inc",
+     "value_ko": "-15.4%",
+     "value_en": "-15.4%",
+     "tone": "red",
+     "mark": "▼"
+    },
+    {
+     "label_ko": "Sandisk Corp",
+     "label_en": "Sandisk Corp",
+     "value_ko": "-11.4%",
+     "value_en": "-11.4%",
+     "tone": "red",
+     "mark": "▼"
+    },
+    {
+     "label_ko": "테슬라",
+     "label_en": "Tesla, Inc.",
+     "value_ko": "-10.4%",
+     "value_en": "-10.4%",
+     "tone": "red",
+     "mark": "▼"
+    },
+    {
+     "label_ko": "SailPoint, Inc.",
+     "label_en": "SailPoint, Inc.",
+     "value_ko": "-10.3%",
+     "value_en": "-10.3%",
+     "tone": "red",
+     "mark": "▼"
+    },
+    {
+     "label_ko": "Merit Medical Systems Inc",
+     "label_en": "Merit Medical Systems Inc",
+     "value_ko": "+10.0%",
+     "value_en": "+10.0%",
      "tone": "green",
      "mark": "▲"
-    },
-    {
-     "label_ko": "EchoStar CORP",
-     "label_en": "EchoStar CORP",
-     "value_ko": "-13.2%",
-     "value_en": "-13.2%",
-     "tone": "red",
-     "mark": "▼"
-    },
-    {
-     "label_ko": "CoreWeave, Inc.",
-     "label_en": "CoreWeave, Inc.",
-     "value_ko": "-12.2%",
-     "value_en": "-12.2%",
-     "tone": "red",
-     "mark": "▼"
-    },
-    {
-     "label_ko": "IREN Ltd",
-     "label_en": "IREN Ltd",
-     "value_ko": "-11.2%",
-     "value_en": "-11.2%",
-     "tone": "red",
-     "mark": "▼"
-    },
-    {
-     "label_ko": "Celestica Inc",
-     "label_en": "Celestica Inc",
-     "value_ko": "-10.9%",
-     "value_en": "-10.9%",
-     "tone": "red",
-     "mark": "▼"
     }
    ],
    "note_ko": "무슨 일이 있었는지만 보여줘요. 이유는 말하지 않아요. 투자 조언 아님.",
@@ -127,62 +127,62 @@
    "source_ko": "출처: 일별 마감 가격 기록",
    "source_en": "Source: daily closing prices",
    "source_url": "https://91cleaner.github.io/money-tracker/us.html",
-   "share_ko": "2026-12-04 마감 기준 가장 크게 움직인 회사: AtriCure, Inc. +23.9% · 머니트래커",
-   "share_en": "Biggest mover at the 2026-12-04 close: AtriCure, Inc. +23.9% · Money Tracker"
+   "share_ko": "2026-12-07 마감 기준 가장 크게 움직인 회사: Full House Resorts Inc -15.4% · 머니트래커",
+   "share_en": "Biggest mover at the 2026-12-07 close: Full House Resorts Inc -15.4% · Money Tracker"
   },
   {
    "id": "filings",
    "kind": "filings",
    "icon": "●",
-   "score": 68.0,
+   "score": 80.0,
    "layout": "list",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "badge_ko": "새 공시",
    "badge_en": "NEW FILINGS",
-   "title_ko": "2026-12-04 회사들이 낸 '큰 소식' 신고서 14건",
-   "title_en": "14 'big news' notices companies filed on 2026-12-04",
+   "title_ko": "2026-12-07 회사들이 낸 '큰 소식' 신고서 19건",
+   "title_en": "19 'big news' notices companies filed on 2026-12-07",
    "sub_ko": "큰 일이 생기면 바로 내는 서류 (8-K) 중 일부 · 우리가 지켜보는 회사",
    "sub_en": "Some of the notices companies file right after big events (8-K) · companies we track",
    "rows": [
     {
-     "label_ko": "Aci Worldwide, Inc.",
-     "label_en": "Aci Worldwide, Inc.",
+     "label_ko": "Accenture plc",
+     "label_en": "Accenture plc",
      "value_ko": "임원·이사가 바뀜",
      "value_en": "officer / director change",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/935036/000119312526488351/d578540d8k.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/acn-20261206.htm"
     },
     {
-     "label_ko": "American Tower Corp",
-     "label_en": "American Tower Corp",
+     "label_ko": "Allegion plc",
+     "label_en": "Allegion plc",
      "value_ko": "임원·이사가 바뀜",
      "value_en": "officer / director change",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/amt-20261203.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1579241/000110465926135275/tm2631097d1_8k.htm"
     },
     {
-     "label_ko": "Air Products & Chemicals, Inc.",
-     "label_en": "Air Products & Chemicals, Inc.",
+     "label_ko": "Alexandria Real Estate Equities, Inc.",
+     "label_en": "Alexandria Real Estate Equities, Inc.",
      "value_ko": "임원·이사가 바뀜",
      "value_en": "officer / director change",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/2969/000119312526487753/d200108d8k.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1035443/000110465926135039/tm2631124d1_8k.htm"
     },
     {
-     "label_ko": "Atmos Energy Corp",
-     "label_en": "Atmos Energy Corp",
+     "label_ko": "Cboe Global Markets, Inc.",
+     "label_en": "Cboe Global Markets, Inc.",
      "value_ko": "임원·이사가 바뀜",
      "value_en": "officer / director change",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/731802/000119312526488536/d92212d8k.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1374310/000110465926135249/tm2631253d1_8k.htm"
     },
     {
-     "label_ko": "Bristol Myers Squibb Co",
-     "label_en": "Bristol Myers Squibb Co",
+     "label_ko": "CF Industries Holdings, Inc.",
+     "label_en": "CF Industries Holdings, Inc.",
      "value_ko": "임원·이사가 바뀜",
      "value_en": "officer / director change",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/14272/000114036126047053/ef20087088_8k.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1324404/000110465926135206/tm2631375d1_8k.htm"
     }
    ],
    "note_ko": "낸 목록 그대로예요. 해석은 없어요. 투자 조언 아님.",
@@ -190,14 +190,64 @@
    "source_ko": "출처: 미 증권위원회(SEC) 8-K(회사 중요 사건 공시) 신고서",
    "source_en": "Source: SEC 8-K notices (EDGAR)",
    "source_url": "https://www.sec.gov/edgar/search/",
-   "share_ko": "2026-12-04 회사들이 낸 '큰 소식' 신고서 14건 · 머니트래커",
-   "share_en": "14 'big news' notices companies filed on 2026-12-04 · Money Tracker"
+   "share_ko": "2026-12-07 회사들이 낸 '큰 소식' 신고서 19건 · 머니트래커",
+   "share_en": "19 'big news' notices companies filed on 2026-12-07 · Money Tracker"
+  },
+  {
+   "id": "late",
+   "kind": "late",
+   "icon": "●",
+   "score": 40.3,
+   "layout": "list",
+   "date": "2026-12-04",
+   "badge_ko": "늦은 신고 클럽",
+   "badge_en": "LATE CLUB",
+   "title_ko": "미국 국회의원 주식 숙제 늦게 낸 사람들",
+   "title_en": "US lawmakers who handed in their stock homework late",
+   "sub_ko": "주식 숙제 제출 기한 (45일) · 우리는 월세 하루만 늦어도 연락 오는데 ",
+   "sub_en": "Stock-homework deadline (45 days) · We get a call if rent is 1 day late ",
+   "rows": [
+    {
+     "mark": "1.",
+     "label_ko": "Greg Steube 의원 · PNFP",
+     "label_en": "Rep. Greg Steube · PNFP",
+     "value_ko": "36일 걸림",
+     "value_en": "36 days",
+     "tone": "amber",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf"
+    },
+    {
+     "mark": "2.",
+     "label_ko": "William R. Keating 의원 · Accenture plc",
+     "label_en": "Rep. William R. Keating · Accenture plc",
+     "value_ko": "25일 걸림",
+     "value_en": "25 days",
+     "tone": "yellow",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
+    {
+     "mark": "3.",
+     "label_ko": "William R. Keating 의원 · 알파벳(구글)",
+     "label_en": "Rep. William R. Keating · Alphabet Inc.",
+     "value_ko": "25일 걸림",
+     "value_en": "25 days",
+     "tone": "yellow",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    }
+   ],
+   "note_ko": "기록일 뿐 잘못의 증거가 아니에요. 투자 조언 아님.",
+   "note_en": "A record, not proof of wrongdoing. Not investment advice.",
+   "source_ko": "출처: 미 하원 사무처 주식 거래 신고서 (PTR) · 거래일→제출일",
+   "source_en": "Source: House Clerk stock-trade reports (PTR) · trade → filing",
+   "source_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+   "share_ko": "미국 국회의원 주식 숙제 늦게 낸 1위: Greg Steube 의원 36일 / 우리는 월세 하루만 늦어도 연락 오는데  · 머니트래커",
+   "share_en": "US lawmaker stock homework, latest hand-in #1: Rep. Greg Steube, 36 days / we get a call if rent is 1 day late  · Money Tracker"
   },
   {
    "id": "president-2026-24499",
    "kind": "president",
    "icon": "",
-   "score": 41.2,
+   "score": 30.0,
    "layout": "versus",
    "date": "2026-12-02",
    "badge_ko": "대통령 조치",
@@ -248,53 +298,6 @@
    "source_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
    "share_ko": "지난번 비슷한 조치 때 같은 기간엔 미국 항공우주·방산 ETF -66.5%, 록히드마틴 -5.6% 움직임이 있었어요 (원인 아님) · 머니트래커",
    "share_en": "Last similar move, same period: ITA -66.5%, Lockheed Martin Corp -5.6% (not a cause) · Money Tracker"
-  },
-  {
-   "id": "latemove",
-   "kind": "latemove",
-   "icon": "●",
-   "score": 20.0,
-   "layout": "list",
-   "date": "2026-11-23",
-   "badge_ko": "늦은 신고 + 큰 변동",
-   "badge_en": "LATE + BIG MOVE",
-   "title_ko": "45일 넘게 걸린 신고, 그 사이 주가는?",
-   "title_en": "Filed after 45 days: what did the price do meanwhile?",
-   "sub_ko": "하원 신고 중 45일 초과 · 거래일 종가 대비 최근 종가 변동(수정종가)",
-   "sub_en": "House filings past 45 days · latest close vs trade-date close (adjusted)",
-   "rows": [
-    {
-     "mark": "●",
-     "label": "Hageman ABNB",
-     "value_ko": "272일 · 산 뒤 +43.6%",
-     "value_en": "272d · +43.6% since buy",
-     "tone": "green",
-     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
-    },
-    {
-     "mark": "●",
-     "label": "Hageman NOW",
-     "value_ko": "313일 · 판 뒤 -37.3%",
-     "value_en": "313d · -37.3% since sale",
-     "tone": "red",
-     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
-    },
-    {
-     "mark": "●",
-     "label": "Hageman WDAY",
-     "value_ko": "272일 · 판 뒤 +33.2%",
-     "value_en": "272d · +33.2% since sale",
-     "tone": "green",
-     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
-    }
-   ],
-   "note_ko": "같은 기간 비교일 뿐 이유를 말하지 않아요. 금액은 구간이라 손익은 계산하지 않아요. 투자 조언 아님.",
-   "note_en": "Same-period comparison only, not a reason. Amounts are ranges, so no profit is computed. Not investment advice.",
-   "source_ko": "출처: 하원 PTR(의원 주식 거래 신고) · 일별 수정종가 기준",
-   "source_en": "Source: House PTRs · daily adjusted closes",
-   "source_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
-   "share_ko": "45일 넘겨 신고된 거래 중 Harriet Hageman ABNB: 거래일 대비 +43.6% · 머니트래커",
-   "share_en": "Filed past 45 days: Harriet Hageman ABNB, +43.6% since the trade date · Money Tracker"
   }
  ],
  "cards": {
@@ -302,9 +305,9 @@
    "id": "late",
    "kind": "late",
    "icon": "●",
-   "score": 16.0,
+   "score": 40.3,
    "layout": "list",
-   "date": "2026-12-01",
+   "date": "2026-12-04",
    "badge_ko": "늦은 신고 클럽",
    "badge_en": "LATE CLUB",
    "title_ko": "미국 국회의원 주식 숙제 늦게 낸 사람들",
@@ -314,6 +317,15 @@
    "rows": [
     {
      "mark": "1.",
+     "label_ko": "Greg Steube 의원 · PNFP",
+     "label_en": "Rep. Greg Steube · PNFP",
+     "value_ko": "36일 걸림",
+     "value_en": "36 days",
+     "tone": "amber",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf"
+    },
+    {
+     "mark": "2.",
      "label_ko": "William R. Keating 의원 · Accenture plc",
      "label_en": "Rep. William R. Keating · Accenture plc",
      "value_ko": "25일 걸림",
@@ -322,18 +334,9 @@
      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
     },
     {
-     "mark": "2.",
+     "mark": "3.",
      "label_ko": "William R. Keating 의원 · 알파벳(구글)",
      "label_en": "Rep. William R. Keating · Alphabet Inc.",
-     "value_ko": "25일 걸림",
-     "value_en": "25 days",
-     "tone": "yellow",
-     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-    },
-    {
-     "mark": "3.",
-     "label_ko": "William R. Keating 의원 · 아마존",
-     "label_en": "Rep. William R. Keating · Amazon Com Inc",
      "value_ko": "25일 걸림",
      "value_en": "25 days",
      "tone": "yellow",
@@ -345,61 +348,14 @@
    "source_ko": "출처: 미 하원 사무처 주식 거래 신고서 (PTR) · 거래일→제출일",
    "source_en": "Source: House Clerk stock-trade reports (PTR) · trade → filing",
    "source_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
-   "share_ko": "미국 국회의원 주식 숙제 늦게 낸 1위: William R. Keating 의원 25일 / 우리는 월세 하루만 늦어도 연락 오는데  · 머니트래커",
-   "share_en": "US lawmaker stock homework, latest hand-in #1: Rep. William R. Keating, 25 days / we get a call if rent is 1 day late  · Money Tracker"
-  },
-  "latemove": {
-   "id": "latemove",
-   "kind": "latemove",
-   "icon": "●",
-   "score": 20.0,
-   "layout": "list",
-   "date": "2026-11-23",
-   "badge_ko": "늦은 신고 + 큰 변동",
-   "badge_en": "LATE + BIG MOVE",
-   "title_ko": "45일 넘게 걸린 신고, 그 사이 주가는?",
-   "title_en": "Filed after 45 days: what did the price do meanwhile?",
-   "sub_ko": "하원 신고 중 45일 초과 · 거래일 종가 대비 최근 종가 변동(수정종가)",
-   "sub_en": "House filings past 45 days · latest close vs trade-date close (adjusted)",
-   "rows": [
-    {
-     "mark": "●",
-     "label": "Hageman ABNB",
-     "value_ko": "272일 · 산 뒤 +43.6%",
-     "value_en": "272d · +43.6% since buy",
-     "tone": "green",
-     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
-    },
-    {
-     "mark": "●",
-     "label": "Hageman NOW",
-     "value_ko": "313일 · 판 뒤 -37.3%",
-     "value_en": "313d · -37.3% since sale",
-     "tone": "red",
-     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
-    },
-    {
-     "mark": "●",
-     "label": "Hageman WDAY",
-     "value_ko": "272일 · 판 뒤 +33.2%",
-     "value_en": "272d · +33.2% since sale",
-     "tone": "green",
-     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
-    }
-   ],
-   "note_ko": "같은 기간 비교일 뿐 이유를 말하지 않아요. 금액은 구간이라 손익은 계산하지 않아요. 투자 조언 아님.",
-   "note_en": "Same-period comparison only, not a reason. Amounts are ranges, so no profit is computed. Not investment advice.",
-   "source_ko": "출처: 하원 PTR(의원 주식 거래 신고) · 일별 수정종가 기준",
-   "source_en": "Source: House PTRs · daily adjusted closes",
-   "source_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
-   "share_ko": "45일 넘겨 신고된 거래 중 Harriet Hageman ABNB: 거래일 대비 +43.6% · 머니트래커",
-   "share_en": "Filed past 45 days: Harriet Hageman ABNB, +43.6% since the trade date · Money Tracker"
+   "share_ko": "미국 국회의원 주식 숙제 늦게 낸 1위: Greg Steube 의원 36일 / 우리는 월세 하루만 늦어도 연락 오는데  · 머니트래커",
+   "share_en": "US lawmaker stock homework, latest hand-in #1: Rep. Greg Steube, 36 days / we get a call if rent is 1 day late  · Money Tracker"
   },
   "president": {
    "id": "president-2026-24499",
    "kind": "president",
    "icon": "",
-   "score": 41.2,
+   "score": 30.0,
    "layout": "versus",
    "date": "2026-12-02",
    "badge_ko": "대통령 조치",
@@ -455,31 +411,31 @@
    "id": "insider",
    "kind": "insider",
    "icon": "●",
-   "score": 85.0,
+   "score": 100.0,
    "layout": "list",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "badge_ko": "내부자 워치",
    "badge_en": "INSIDER WATCH",
    "title_ko": "회사 높은 사람들이 이번 주 판 자기 회사 주식, 큰 순서로 5개",
    "title_en": "Company bigwigs' own-stock sales this week: top 5 ",
-   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-04까지 7일",
-   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-04",
+   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-07까지 7일",
+   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-07",
    "rows": [
     {
      "label_ko": "Arista Networks, Inc. · 이사",
      "label_en": "Arista Networks, Inc. · director",
-     "value_ko": "~$59.9M",
-     "value_en": "~$59.9M",
+     "value_ko": "~$325.5M",
+     "value_en": "~$325.5M",
      "tone": "red",
-     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000316/0001596532-26-000316-index.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm"
     },
     {
-     "label_ko": "애플 · 회사 내부자",
-     "label_en": "Apple Inc. · COO",
-     "value_ko": "~$38.8M",
-     "value_en": "~$38.8M",
+     "label_ko": "Arista Networks, Inc. · 큰 주주",
+     "label_en": "Arista Networks, Inc. · 10% owner",
+     "value_ko": "~$59.5M",
+     "value_en": "~$59.5M",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/0001140361-26-046128-index.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000321/0001596532-26-000321-index.htm"
     },
     {
      "label_ko": "Life Time Group Holdings, Inc. · 이사",
@@ -511,8 +467,8 @@
    "source_ko": "출처: 미 증권위원회(SEC) 임원 거래 기록 (Form 4)",
    "source_en": "Source: SEC insider-trade records (Form 4)",
    "source_url": "https://www.sec.gov/edgar/search/",
-   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $195.6M어치 팔았다는 기록 · 머니트래커",
-   "share_en": "5 company insiders' own-stock sales this week add up to about $195.6M on record · Money Tracker"
+   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $481.9M어치 팔았다는 기록 · 머니트래커",
+   "share_en": "5 company insiders' own-stock sales this week add up to about $481.9M on record · Money Tracker"
   },
   "debt": {
    "id": "debt",
@@ -520,38 +476,38 @@
    "icon": "●",
    "score": 21.0,
    "layout": "big",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "badge_ko": "국가 채무",
    "badge_en": "NATIONAL DEBT",
    "title_ko": "미국 정부가 지금까지 진 빚 (총 채무)",
    "title_en": "How much the US government owes (total public debt)",
    "big": {
-    "value": "$40,809,295,870,885",
+    "value": "$40,807,695,225,550",
     "short_ko": "$40.81조",
     "short_en": "$40.81 trillion"
    },
-   "sub_ko": "2026-12-03 기준",
-   "sub_en": "As of 2026-12-03",
+   "sub_ko": "2026-12-04 기준",
+   "sub_en": "As of 2026-12-04",
    "rows": [
     {
      "label_ko": "1년 전 같은 날엔",
      "label_en": "Same day last year",
-     "value_ko": "$38.40조",
-     "value_en": "$38.40 T",
+     "value_ko": "$38.39조",
+     "value_en": "$38.39 T",
      "tone": "white"
     },
     {
      "label_ko": "1년 사이 불어난 빚",
      "label_en": "Debt added in one year",
-     "value_ko": "+$2.41조",
-     "value_en": "+$2.41 T",
+     "value_ko": "+$2.42조",
+     "value_en": "+$2.42 T",
      "tone": "red"
     },
     {
      "label_ko": "1초마다 늘어난 빚 (최근 30일 평균)",
      "label_en": "Added every second (30-day avg)",
-     "value_ko": "+$101,039",
-     "value_en": "+$101,039",
+     "value_ko": "+$99,331",
+     "value_en": "+$99,331",
      "tone": "amber"
     }
    ],
@@ -560,8 +516,8 @@
    "source_ko": "출처: 미 재무부 재정 데이터 (FiscalData)",
    "source_en": "Source: U.S. Treasury FiscalData",
    "source_url": "https://fiscaldata.treasury.gov/",
-   "share_ko": "미국 정부가 지금까지 진 빚 $40.81조 (2026-12-03 기준) · 머니트래커",
-   "share_en": "How much the US government owes: $40.81 trillion (as of 2026-12-03) · Money Tracker"
+   "share_ko": "미국 정부가 지금까지 진 빚 $40.81조 (2026-12-04 기준) · 머니트래커",
+   "share_en": "How much the US government owes: $40.81 trillion (as of 2026-12-04) · Money Tracker"
   }
  }
 }
