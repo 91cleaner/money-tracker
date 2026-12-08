@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-08",
  "source": "Lobbying Disclosure Act filings (lda.gov API v1)",
  "source_url": "https://lda.gov/api/",
  "note": "데이터상 의뢰인 이름이 회사명으로 시작하는 공시만 합산. 외부 로비회사 보고는 수입(income), 자체 로비는 지출(expenses). 법안 번호는 활동 설명에서 자동 추출(회기 미표기) — 원문 확인 필요. 로비스트 개인 이름 미저장.",
@@ -1640,7 +1640,7 @@
   },
   "TDG": {
    "query": "TRANSDIGM",
-   "filings": 16,
+   "filings": 17,
    "total_usd": 1320000.0,
    "by_quarter": {
     "2025-Q1": 110000.0,
@@ -1662,6 +1662,10 @@
     [
      "Labor Issues/Antitrust/Workplace",
      4
+    ],
+    [
+     "Aviation/Airlines/Airports",
+     1
     ]
    ],
    "bills_mentioned": [],
@@ -4399,7 +4403,7 @@
   },
   "HOOD": {
    "query": "ROBINHOOD MARKETS",
-   "filings": 22,
+   "filings": 23,
    "total_usd": 3720000.0,
    "by_quarter": {
     "2025-2A": 60000.0,
@@ -4409,12 +4413,13 @@
     "2025-Q4": 520000.0,
     "2026-Q1": 550000.0,
     "2026-Q2": 550000.0,
-    "2026-Q3": 530000.0
+    "2026-Q3": 530000.0,
+    "2026-RR": 0.0
    },
    "top_issues": [
     [
      "Financial Institutions/Investments/Securities",
-     22
+     23
     ]
    ],
    "bills_mentioned": [],
@@ -6288,7 +6293,7 @@
   },
   "GEV": {
    "query": "GE VERNOVA",
-   "filings": 36,
+   "filings": 37,
    "total_usd": 3600000.0,
    "by_quarter": {
     "2025-Q1": 420000.0,
@@ -6299,7 +6304,8 @@
     "2025-RR": 0.0,
     "2026-Q1": 830000.0,
     "2026-Q2": 540000.0,
-    "2026-Q3": 640000.0
+    "2026-Q3": 640000.0,
+    "2026-RR": 0.0
    },
    "top_issues": [
     [
