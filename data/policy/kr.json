@@ -1,10 +1,98 @@
 {
-"updated": "2026-12-07",
+"updated": "2026-12-08",
 "country": "kr",
 "source": "열린국회정보 open.assembly.go.kr 국회의원 발의법률안(22대) + 과학기술정보통신부 보도자료(공공데이터포털)",
 "source_url": "https://open.assembly.go.kr/portal/data/service/selectAPIServicePage.do/OOWY4R001216HX11439",
 "note": "항목별 src에 출처 표시. kind 없음=법안, kind=press=보도자료. 법안명·발의일·소관위원회·원문 링크만. 섹터 태그는 법안명 키워드 기준, 영향 단정 아님. 투자 조언 아님.",
 "items": [
+{
+"id": "msit:7d482c56d9ee",
+"kind": "press",
+"t": "과기정통부, 엔비디아와 함께 차세대 지능형 기지국 혁신 선도",
+"d": "2026-12-08",
+"dept": "혁신네트워크팀",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188060",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": []
+},
+{
+"id": "msit:23b6ab345c79",
+"kind": "press",
+"t": "K-문샷 인공지능 신약 임무,  핵심기술·연구역량 결집 본격화",
+"d": "2026-12-08",
+"dept": "첨단바이오기술과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188061",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": [
+"tech_ai"
+]
+},
+{
+"id": "msit:7e3600ee63af",
+"kind": "press",
+"t": "과기정통부, ‘2026 디지털 이노페스타’ 개최… 정보통신기술 유공자 포상 및 인공지능·디지털  새싹 기업 성과 공유",
+"d": "2026-12-08",
+"dept": "정보통신산업기반과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188052",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": [
+"tech_ai"
+]
+},
+{
+"id": "msit:dff1b466aef3",
+"kind": "press",
+"t": "구혁채 제1차관, 정상외교 성과 점검을 위한 과학기술·정보통신 해외주재관 간담회 개최",
+"d": "2026-12-08",
+"dept": "국제 협력 총괄 담당관",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188057",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": [
+"tech_ai"
+]
+},
+{
+"id": "msit:3999c8feee84",
+"kind": "press",
+"t": "중고 단말 매입 세액 공제 길 열려...구입비 부담 완화 기대",
+"d": "2026-12-08",
+"dept": "통신이용제도과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188058",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": []
+},
+{
+"id": "msit:50cd2f99273a",
+"kind": "press",
+"t": "인공지능을 현실로 만드는 6세대 이동통신, 한국 통신산업 다시 뛴다! 과기정통부, 「6G Vision Fest 2026」 개최",
+"d": "2026-12-08",
+"dept": "혁신네트워크팀",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188055",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": [
+"tech_ai"
+]
+},
+{
+"id": "msit:90fb538602b9",
+"kind": "press",
+"t": "미래 산업 경쟁력의 핵심 기반,소재 연구개발 연구단 성과공유회 개최",
+"d": "2026-12-08",
+"dept": "원천기술과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188053",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": []
+},
+{
+"id": "msit:92a0d0aaa92e",
+"kind": "press",
+"t": "국립과천과학관, 12월 11일 올해 마지막 야간 개관 - 별빛과 과학이 어우러지는 ｢STARRY NIGHT, 특별한 겨울밤｣ -",
+"d": "2026-12-08",
+"dept": "국립과천과학관 과학문화전략과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188062",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": []
+},
 {
 "id": "msit:b44dafe553fc",
 "kind": "press",
@@ -5984,102 +6072,6 @@
 "cmte": "문화체육관광위원회",
 "res": null,
 "u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_73D6149C19604D678F8B27107230CD&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_469118E37EA24DCB8A1B2BAEB58EF2",
-"no": "2223180",
-"t": "감사원법 일부개정법률안",
-"d": "2026-11-24",
-"by": "김준환의원 등 11인",
-"cmte": "법제사법위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_469118E37EA24DCB8A1B2BAEB58EF2&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_6623A5288B2E4B8CBA6DB6267CB77A",
-"no": "2223179",
-"t": "국토의 계획 및 이용에 관한 법률 일부개정법률안",
-"d": "2026-11-24",
-"by": "한준호의원 등 17인",
-"cmte": "국토교통위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_6623A5288B2E4B8CBA6DB6267CB77A&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_0A04CFAE88364640A8B52B0885D522",
-"no": "2223178",
-"t": "화학물질관리법 일부개정법률안",
-"d": "2026-11-24",
-"by": "어기구의원 등 11인",
-"cmte": "기후에너지환경노동위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_0A04CFAE88364640A8B52B0885D522&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_19357B21B48E468D82AEF200567C40",
-"no": "2223177",
-"t": "언론중재 및 피해구제 등에 관한 법률 일부개정법률안",
-"d": "2026-11-24",
-"by": "최민희의원 등 10인",
-"cmte": "문화체육관광위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_19357B21B48E468D82AEF200567C40&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_8DF9264F55C34C788C1F35C710169C",
-"no": "2223176",
-"t": "국가전략콘텐츠자산의 지정 및 육성 등에 관한 특별법안",
-"d": "2026-11-24",
-"by": "김성회의원 등 12인",
-"cmte": "문화체육관광위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_8DF9264F55C34C788C1F35C710169C&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_FBD568ABB6594AB99849E62C1F6AE2",
-"no": "2223175",
-"t": "전통시장 및 상점가 육성을 위한 특별법 일부개정법률안",
-"d": "2026-11-24",
-"by": "오세희의원 등 12인",
-"cmte": "산업통상자원중소벤처기업위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_FBD568ABB6594AB99849E62C1F6AE2&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_DE47D0EBC57D4BDC9DD776BC635F36",
-"no": "2223174",
-"t": "게임콘텐츠산업의 국가전략적 육성에 관한 특별법안",
-"d": "2026-11-24",
-"by": "김성회의원 등 11인",
-"cmte": "문화체육관광위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_DE47D0EBC57D4BDC9DD776BC635F36&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_BF0755827361413687ED19279B9245",
-"no": "2223173",
-"t": "게임산업진흥에 관한 법률 일부개정법률안",
-"d": "2026-11-24",
-"by": "김성회의원 등 11인",
-"cmte": "문화체육관광위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_BF0755827361413687ED19279B9245&ageFrom=22&ageTo=22",
 "src": "국회 의안(열린국회정보)",
 "tags": []
 }
