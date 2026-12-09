@@ -1,10 +1,38 @@
 {
-"updated": "2026-12-08",
+"updated": "2026-12-09",
 "country": "jp",
 "source": "e-Gov パブリックコメント RSS + 首相官邸 新着情報 RSS",
 "source_url": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
 "note": "항목별 src에 출처. 제목 키워드 태그(영향 단정 아님). 투자 조언 아님.",
 "items": [
+{
+"id": "kantei:e9dbc8cce14a",
+"kind": "news",
+"t": "高市総理は北朝鮮からの弾道ミサイルの可能性があるものの発射に関する指示を行いました",
+"d": "2026-12-10",
+"u": "https://www.kantei.go.jp/jp/105/discourse/20261209shiji.html",
+"dept": "首相官邸",
+"src": "首相官邸 新着情報",
+"cat": "総理の発表",
+"tags": [],
+"lk": "일본 총리 발표",
+"le": "Statement by the Japanese PM"
+},
+{
+"id": "kantei:cc93944017e3",
+"kind": "news",
+"t": "高市総理は福島第一原子力発電所の廃炉作業チームに対する総理感謝状授与式に出席しました",
+"d": "2026-12-10",
+"u": "https://www.kantei.go.jp/jp/105/actions/202612/09kanshajou.html",
+"dept": "首相官邸",
+"src": "首相官邸 新着情報",
+"cat": "総理の一日",
+"tags": [
+"energy"
+],
+"lk": "일본 총리의 하루 일정 소식",
+"le": "Japan PM's daily activities"
+},
 {
 "id": "kantei:a56916b30fac",
 "kind": "news",
@@ -56,6 +84,58 @@
 "tags": [],
 "lk": "일본 관방장관(정부 대변인) 기자회견",
 "le": "Japan Chief Cabinet Secretary press conference"
+},
+{
+"id": "egov:225026074",
+"kind": "pubcomment",
+"t": "「自己資本比率規制（第１の柱・第３の柱）に関する告示」等の一部改正（案）の公表について",
+"d": "2026-12-08",
+"u": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=225026074&Mode=0",
+"dept": "金融庁",
+"src": "e-Gov パブリックコメント(意見募集)",
+"tags": [
+"finance"
+],
+"lk": "일본 금융청(금융 감독 기관)의 의견 모집 공고(새 규칙 초안에 국민 의견을 받아요)",
+"le": "Financial Services Agency: public comment request on a draft rule"
+},
+{
+"id": "egov:495260291",
+"kind": "pubcomment",
+"t": "介護保険法施行規則等の一部を改正する省令案に関する御意見の募集について",
+"d": "2026-12-08",
+"u": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260291&Mode=0",
+"dept": "厚生労働省",
+"src": "e-Gov パブリックコメント(意見募集)",
+"tags": [],
+"lk": "일본 후생노동성(보건·노동 담당 부처)의 의견 모집 공고(새 규칙 초안에 국민 의견을 받아요)",
+"le": "Ministry of Health, Labour and Welfare: public comment request on a draft rule"
+},
+{
+"id": "egov:495260292",
+"kind": "pubcomment",
+"t": "厚生労働大臣が定める介護支援専門員等に係る研修の基準及び介護保険法施行令第三十七条の十五第二項に規定する厚生労働大臣が定める基準の一部を改正する告示案に関する御意見の募集について",
+"d": "2026-12-08",
+"u": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260292&Mode=0",
+"dept": "厚生労働省",
+"src": "e-Gov パブリックコメント(意見募集)",
+"tags": [],
+"lk": "일본 후생노동성(보건·노동 담당 부처)의 의견 모집 공고(새 규칙 초안에 국민 의견을 받아요)",
+"le": "Ministry of Health, Labour and Welfare: public comment request on a draft rule"
+},
+{
+"id": "egov:145210804",
+"kind": "pubcomment",
+"t": "放送システム委員会報告（案）に対する意見募集\n－「放送システムに関する技術的条件」のうち「マイクロ波帯を使用する放送事業用無線局（STL/TTL/TSL）の高度化のための技術的条件」－",
+"d": "2026-12-08",
+"u": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210804&Mode=0",
+"dept": "総務省",
+"src": "e-Gov パブリックコメント(意見募集)",
+"tags": [
+"tech_ai"
+],
+"lk": "일본 총무성(행정·통신 담당 부처)의 의견 모집 공고(새 규칙 초안에 국민 의견을 받아요)",
+"le": "Ministry of Internal Affairs and Communications: public comment request on a draft rule"
 },
 {
 "id": "egov:235080089",
