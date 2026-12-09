@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-04",
+"updated": "2026-12-07",
 "note": "하원 PTR(의원 주식 거래 신고) 기준 최신 20건(trades.json 요약). 거래일→신고일 최대 45일 차이 가능. 투자 조언 아님.",
 "trades": [
+{
+"tk": "TBLA",
+"who": "Daniel Goldman",
+"ty": "S",
+"amt": "$1,001 - $15,000",
+"d": "2026-11-16",
+"fd": "2026-12-07",
+"doc": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf"
+},
+{
+"tk": "CVX",
+"who": "Carol Devine Miller",
+"ty": "S",
+"amt": "$15,001 - $50,000",
+"d": "2026-11-02",
+"fd": "2026-12-07",
+"doc": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf"
+},
+{
+"tk": "EOG",
+"who": "Carol Devine Miller",
+"ty": "S",
+"amt": "$1,001 - $15,000",
+"d": "2026-11-02",
+"fd": "2026-12-07",
+"doc": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf"
+},
+{
+"tk": "SPGI",
+"who": "Carol Devine Miller",
+"ty": "P",
+"amt": "$15,001 - $50,000",
+"d": "2026-11-02",
+"fd": "2026-12-07",
+"doc": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf"
+},
 {
 "tk": "PG",
 "who": "Lloyd Doggett",
@@ -142,42 +178,6 @@
 "who": "William R. Keating",
 "ty": "S",
 "amt": "$15,001 - $50,000",
-"d": "2026-11-06",
-"fd": "2026-12-01",
-"doc": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-},
-{
-"tk": "AMZN",
-"who": "William R. Keating",
-"ty": "S",
-"amt": "$15,001 - $50,000",
-"d": "2026-11-06",
-"fd": "2026-12-01",
-"doc": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-},
-{
-"tk": "AMH",
-"who": "William R. Keating",
-"ty": "S",
-"amt": "$1,001 - $15,000",
-"d": "2026-11-06",
-"fd": "2026-12-01",
-"doc": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-},
-{
-"tk": "ARMK",
-"who": "William R. Keating",
-"ty": "S",
-"amt": "$1,001 - $15,000",
-"d": "2026-11-06",
-"fd": "2026-12-01",
-"doc": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-},
-{
-"tk": "APHKX",
-"who": "William R. Keating",
-"ty": "P",
-"amt": "$50,001 - $100,000",
 "d": "2026-11-06",
 "fd": "2026-12-01",
 "doc": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
