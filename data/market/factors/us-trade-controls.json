@@ -2,11 +2,22 @@
  "source": "Federal Register API (BIS, USTR)",
  "source_url": "https://www.federalregister.gov/developers/documentation/api/v1",
  "note": "공식 고시 제목·날짜·원문 링크만 저장. china/entity_list/tariff 표시는 제목·요약의 단어로 자동 분류한 것이라 원문 확인 필요.",
- "collected_at": "2026-12-08T08:11:01.458Z",
+ "collected_at": "2026-12-10T11:16:23.216Z",
  "count": 400,
  "china_count": 68,
  "entity_list_count": 15,
  "documents": [
+  {
+   "id": "2026-25027",
+   "date": "2026-12-10",
+   "type": "Rule",
+   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
+   "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+   "china": false,
+   "entity_list": false,
+   "tariff": false
+  },
   {
    "id": "2026-24821",
    "date": "2026-12-08",
@@ -3391,17 +3402,6 @@
    "agency": "Commerce · Bureau of Industry and Security (수출통제)",
    "title": "Implementation of Additional Controls on Pakistan",
    "url": "https://www.federalregister.gov/documents/2024/11/29/C1-2024-27648/implementation-of-additional-controls-on-pakistan",
-   "china": false,
-   "entity_list": false,
-   "tariff": false
-  },
-  {
-   "id": "2024-27648",
-   "date": "2024-11-26",
-   "type": "Rule",
-   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
-   "title": "Implementation of Additional Controls on Pakistan",
-   "url": "https://www.federalregister.gov/documents/2024/11/26/2024-27648/implementation-of-additional-controls-on-pakistan",
    "china": false,
    "entity_list": false,
    "tariff": false

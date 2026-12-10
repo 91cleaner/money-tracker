@@ -2,9 +2,9 @@
  "source": "U.S. FDA · openFDA Drugs@FDA API",
  "source_url": "https://open.fda.gov/apis/drug/drugsfda/",
  "note": "최근 약 13개월 신규 허가(ORIG·AP). novel=true는 신규 분자(제출 분류 TYPE 1). 기업·주가 영향은 단정하지 않음. openFDA는 FDA 공식 웹사이트와 지연·차이가 있을 수 있음.",
- "collected_at": "2026-12-09T07:40:33.557Z",
- "since": "2025-11-04",
- "count": 275,
+ "collected_at": "2026-12-10T11:16:27.251Z",
+ "since": "2025-11-05",
+ "count": 271,
  "novel_count": 30,
  "items": [
   {
@@ -2976,6 +2976,20 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220308"
   },
   {
+   "application": "ANDA217408",
+   "sponsor": "AJANTA PHARMA LTD",
+   "brand": [
+    "METHAZOLAMIDE"
+   ],
+   "ingredients": [
+    "METHAZOLAMIDE"
+   ],
+   "date": "2026-02-09",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217408"
+  },
+  {
    "application": "ANDA217679",
    "sponsor": "MANKIND PHARMA",
    "brand": [
@@ -3821,76 +3835,6 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211120"
-  },
-  {
-   "application": "ANDA216143",
-   "sponsor": "RHODES PHARMS",
-   "brand": [
-    "MARAVIROC"
-   ],
-   "ingredients": [
-    "MARAVIROC"
-   ],
-   "date": "2025-11-04",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216143"
-  },
-  {
-   "application": "ANDA216527",
-   "sponsor": "SHANDONG",
-   "brand": [
-    "ISOFLURANE"
-   ],
-   "ingredients": [
-    "ISOFLURANE"
-   ],
-   "date": "2025-11-04",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216527"
-  },
-  {
-   "application": "ANDA218543",
-   "sponsor": "MSN",
-   "brand": [
-    "MIRABEGRON"
-   ],
-   "ingredients": [
-    "MIRABEGRON"
-   ],
-   "date": "2025-11-04",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218543"
-  },
-  {
-   "application": "ANDA219046",
-   "sponsor": "RISING",
-   "brand": [
-    "SULFASALAZINE"
-   ],
-   "ingredients": [
-    "SULFASALAZINE"
-   ],
-   "date": "2025-11-04",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219046"
-  },
-  {
-   "application": "ANDA219539",
-   "sponsor": "MSN",
-   "brand": [
-    "IRBESARTAN"
-   ],
-   "ingredients": [
-    "IRBESARTAN"
-   ],
-   "date": "2025-11-04",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219539"
   }
  ]
 }
