@@ -1,32 +1,31 @@
 {
- "start": "2026-11-28",
- "end": "2026-12-04",
+ "start": "2026-12-05",
+ "end": "2026-12-11",
  "fallback": false,
- "generated": "2026-12-04",
- "trades": 67,
- "members": 3,
+ "generated": "2026-12-11",
+ "trades": 24,
+ "members": 5,
  "summary": {
   "R": {
-   "m": 1,
-   "n": 3,
-   "b": 1,
-   "s": 2,
+   "m": 3,
+   "n": 22,
+   "b": 18,
+   "s": 4,
    "top": [
-    "HD",
-    "LRCX",
-    "PG"
+    "NVDA",
+    "AMZN",
+    "MSFT",
+    "META"
    ]
   },
   "D": {
    "m": 2,
-   "n": 64,
-   "b": 2,
-   "s": 62,
+   "n": 2,
+   "b": 1,
+   "s": 1,
    "top": [
-    "Alphabet Note",
-    "Bank of America",
-    "KO",
-    "Abbvie Note MAT"
+    "T-Bill",
+    "TBLA"
    ]
   }
  },
@@ -34,428 +33,184 @@
  "problems": [],
  "rows": [
   {
-   "name": "William Keating",
-   "party": "D",
-   "district": "MA-9",
+   "name": "Maria Salazar",
+   "party": "R",
+   "district": "FL-27",
    "trades": [
     {
-     "a": "Abbvie Note MAT",
-     "s": "SELL",
-     "amt": "$15K-$50K",
-     "d": "11/06"
+     "a": "BEP",
+     "s": "BUY",
+     "amt": "$1K-$15K",
+     "d": "11/30"
     },
     {
-     "a": "ACN",
+     "a": "GLW",
      "s": "SELL",
      "amt": "$1K-$15K",
-     "d": "11/06"
+     "d": "11/30"
     },
     {
-     "a": "Alphabet Note",
-     "s": "SELL",
+     "a": "META",
+     "s": "BUY",
      "amt": "$1K-$15K",
-     "d": "11/06"
+     "d": "11/30"
     },
     {
-     "a": "Alphabet Note",
-     "s": "SELL",
+     "a": "NVDA",
+     "s": "BUY",
      "amt": "$1K-$15K",
-     "d": "11/06"
+     "d": "11/30"
     },
     {
-     "a": "GOOGL",
-     "s": "SELL",
-     "amt": "$15K-$50K",
-     "d": "11/06"
+     "a": "MRVL",
+     "s": "BUY",
+     "amt": "$1K-$15K",
+     "d": "11/11"
+    },
+    {
+     "a": "NVDA",
+     "s": "BUY",
+     "amt": "$1K-$15K",
+     "d": "11/10"
+    },
+    {
+     "a": "MMM",
+     "s": "BUY",
+     "amt": "$1K-$15K",
+     "d": "11/05"
     },
     {
      "a": "AMZN",
-     "s": "SELL",
-     "amt": "$15K-$50K",
-     "d": "11/06"
-    },
-    {
-     "a": "AMH",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "ARMK",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "APHKX",
      "s": "BUY",
-     "amt": "$50K-$100K",
-     "d": "11/06"
-    },
-    {
-     "a": "AZO",
-     "s": "SELL",
      "amt": "$1K-$15K",
-     "d": "11/06"
+     "d": "11/05"
     },
     {
-     "a": "Bank of America",
-     "s": "SELL",
+     "a": "AAPL",
+     "s": "BUY",
      "amt": "$1K-$15K",
-     "d": "11/06"
+     "d": "11/05"
     },
     {
-     "a": "Bank of America",
-     "s": "SELL",
-     "amt": "$15K-$50K",
-     "d": "11/06"
-    },
-    {
-     "a": "BJ",
-     "s": "SELL",
+     "a": "GEHC",
+     "s": "BUY",
      "amt": "$1K-$15K",
-     "d": "11/06"
+     "d": "11/05"
     },
     {
-     "a": "CACI",
-     "s": "SELL",
+     "a": "META",
+     "s": "BUY",
      "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "Capital One Finl",
-     "s": "SELL",
-     "amt": "$15K-$50K",
-     "d": "11/06"
-    },
-    {
-     "a": "CDW",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "Chubb INA HLDGS",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "Coca Cola Co Note",
-     "s": "SELL",
-     "amt": "$15K-$50K",
-     "d": "11/06"
-    },
-    {
-     "a": "CSGP",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "Elevance Health",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "FISV",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "General MTRS CO",
-     "s": "SELL",
-     "amt": "$15K-$50K",
-     "d": "11/06"
-    },
-    {
-     "a": "HCA INC 5.625000%",
-     "s": "SELL",
-     "amt": "$15K-$50K",
-     "d": "11/06"
-    },
-    {
-     "a": "ICE",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "INTU",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "ISRG",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "J",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "JP Morgan Chase",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "JPM",
-     "s": "SELL",
-     "amt": "$15K-$50K",
-     "d": "11/06"
-    },
-    {
-     "a": "JPMorgan Chase",
-     "s": "SELL",
-     "amt": "$15K-$50K",
-     "d": "11/06"
-    },
-    {
-     "a": "KKR",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "KLAC",
-     "s": "SELL",
-     "amt": "$15K-$50K",
-     "d": "11/06"
-    },
-    {
-     "a": "LIN",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "LOW",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "Lowes Cos Note",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "MA",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "MCK",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "MRK",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "Meta Platforms",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
+     "d": "11/05"
     },
     {
      "a": "MSFT",
+     "s": "BUY",
+     "amt": "$1K-$15K",
+     "d": "11/05"
+    },
+    {
+     "a": "PFE",
+     "s": "BUY",
+     "amt": "$1K-$15K",
+     "d": "11/05"
+    },
+    {
+     "a": "GWW",
+     "s": "BUY",
+     "amt": "$1K-$15K",
+     "d": "11/05"
+    }
+   ]
+  },
+  {
+   "name": "John McGuire",
+   "party": "R",
+   "district": "VA-5",
+   "trades": [
+    {
+     "a": "AMZN",
+     "s": "BUY",
+     "amt": "$1K-$15K",
+     "d": "11/20"
+    },
+    {
+     "a": "MSFT",
+     "s": "BUY",
+     "amt": "$1K-$15K",
+     "d": "11/20"
+    },
+    {
+     "a": "AVGO",
+     "s": "BUY",
+     "amt": "$1K-$15K",
+     "d": "11/12"
+    },
+    {
+     "a": "MU",
+     "s": "BUY",
+     "amt": "$1K-$15K",
+     "d": "11/12"
+    },
+    {
+     "a": "NVDA",
+     "s": "SELL",
+     "amt": "$1K-$15K",
+     "d": "11/12"
+    }
+   ]
+  },
+  {
+   "name": "Carol Miller",
+   "party": "R",
+   "district": "WV-1",
+   "trades": [
+    {
+     "a": "CVX",
      "s": "SELL",
      "amt": "$15K-$50K",
-     "d": "11/06"
+     "d": "11/02"
     },
     {
-     "a": "MCO",
+     "a": "EOG",
      "s": "SELL",
      "amt": "$1K-$15K",
-     "d": "11/06"
+     "d": "11/02"
     },
     {
-     "a": "Morgan Stanley Ser",
-     "s": "SELL",
+     "a": "SPGI",
+     "s": "BUY",
      "amt": "$15K-$50K",
-     "d": "11/06"
-    },
-    {
-     "a": "NOC",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "Northrop Grumman",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "Otis Worldwide",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "PANW",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "PEP",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "PNC",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "PG",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "QCOM",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "NOW",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "Simon PPTY Group",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "T Mobile USA Note",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "TMO",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "TJX",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "TDG",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "Union PAC Corp",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "URI",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "UNH",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "VRTX",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "VMWARE NOTE",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/06"
-    },
-    {
-     "a": "Wells Fargo & Co",
-     "s": "SELL",
-     "amt": "$15K-$50K",
-     "d": "11/06"
-    },
+     "d": "11/02"
+    }
+   ]
+  },
+  {
+   "name": "Steve Cohen",
+   "party": "D",
+   "district": "TN-9",
+   "trades": [
     {
      "a": "T-Bill",
      "s": "BUY",
-     "amt": "$1K-$15K",
-     "d": "11/14"
+     "amt": "$250K-$500K",
+     "d": "11/25"
     }
    ]
   },
   {
-   "name": "David Taylor",
-   "party": "R",
-   "district": "OH-2",
-   "trades": [
-    {
-     "a": "HD",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/24"
-    },
-    {
-     "a": "LRCX",
-     "s": "BUY",
-     "amt": "$1K-$15K",
-     "d": "11/24"
-    },
-    {
-     "a": "PG",
-     "s": "SELL",
-     "amt": "$1K-$15K",
-     "d": "11/24"
-    }
-   ]
-  },
-  {
-   "name": "Debbie Dingell",
+   "name": "Daniel Goldman",
    "party": "D",
-   "district": "MI-6",
+   "district": "NY-10",
    "trades": [
     {
-     "a": "KO",
+     "a": "TBLA",
      "s": "SELL",
-     "amt": "$15K-$50K",
-     "d": "11/23"
+     "amt": "$1K-$15K",
+     "d": "11/16"
     }
    ]
   }
  ],
- "image": "congress-trades-2026-12-04.png"
+ "image": "congress-trades-2026-12-11.png"
 }
