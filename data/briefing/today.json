@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-12T00:51Z",
+ "generated_at": "2026-12-12T23:24Z",
  "site": "https://91cleaner.github.io/money-tracker/cards.html",
  "scoring": "score = base(0-100) * freshness; see scripts/build_briefing.py",
  "top": [
@@ -10,20 +10,28 @@
    "icon": "●",
    "score": 100.0,
    "layout": "list",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "badge_ko": "내부자 워치",
    "badge_en": "INSIDER WATCH",
    "title_ko": "회사 높은 사람들이 이번 주 판 자기 회사 주식, 큰 순서로 5개",
    "title_en": "Company bigwigs' own-stock sales this week: top 5 ",
-   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-10까지 7일",
-   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-10",
+   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-11까지 7일",
+   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-11",
    "rows": [
+    {
+     "label_ko": "StandardAero, Inc. · 큰 주주",
+     "label_en": "StandardAero, Inc. · 10% owner",
+     "value_ko": "~$452.5M",
+     "value_en": "~$452.5M",
+     "tone": "red",
+     "url": "https://www.sec.gov/Archives/edgar/data/2025410/000149315226056429/0001493152-26-056429-index.htm"
+    },
     {
      "label_ko": "Arista Networks, Inc. · 이사",
      "label_en": "Arista Networks, Inc. · director",
-     "value_ko": "~$325.5M",
-     "value_en": "~$325.5M",
-     "tone": "red",
+     "value_ko": "~$265.6M",
+     "value_en": "~$265.6M",
+     "tone": "white",
      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm"
     },
     {
@@ -35,28 +43,20 @@
      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000321/0001596532-26-000321-index.htm"
     },
     {
+     "label_ko": "Workday, Inc. · 큰 주주",
+     "label_en": "Workday, Inc. · 10% owner",
+     "value_ko": "~$37.1M",
+     "value_en": "~$37.1M",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1327811/000093807126000073/0000938071-26-000073-index.htm"
+    },
+    {
      "label_ko": "Salesforce, Inc. · 이사",
      "label_en": "Salesforce, Inc. · director",
      "value_ko": "~$25.4M",
      "value_en": "~$25.4M",
      "tone": "white",
      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/0001108524-26-000264-index.htm"
-    },
-    {
-     "label_ko": "Workday, Inc. · 큰 주주",
-     "label_en": "Workday, Inc. · 10% owner",
-     "value_ko": "~$18.8M",
-     "value_en": "~$18.8M",
-     "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/1327811/000093807126000071/0000938071-26-000071-index.htm"
-    },
-    {
-     "label_ko": "Kroger Co · 사장",
-     "label_en": "Kroger Co · Executive Vice President",
-     "value_ko": "~$12.2M",
-     "value_en": "~$12.2M",
-     "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/56873/000169441826000010/0001694418-26-000010-index.htm"
     }
    ],
    "note_ko": "일부는 미리 예약해둔 판매 (10b5-1)예요. 판 이유는 알 수 없어요. 투자 조언 아님.",
@@ -64,8 +64,8 @@
    "source_ko": "출처: 미 증권위원회(SEC) 임원 거래 기록 (Form 4)",
    "source_en": "Source: SEC insider-trade records (Form 4)",
    "source_url": "https://www.sec.gov/edgar/search/",
-   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $441.4M어치 팔았다는 기록 · 머니트래커",
-   "share_en": "5 company insiders' own-stock sales this week add up to about $441.4M on record · Money Tracker"
+   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $840.1M어치 팔았다는 기록 · 머니트래커",
+   "share_en": "5 company insiders' own-stock sales this week add up to about $840.1M on record · Money Tracker"
   },
   {
    "id": "movers",
@@ -73,53 +73,53 @@
    "icon": "●",
    "score": 100.0,
    "layout": "list",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "badge_ko": "큰 움직임",
    "badge_en": "BIG MOVERS",
    "title_ko": "어제 가장 크게 움직인 회사들",
    "title_en": "Companies that moved most at the last close",
-   "sub_ko": "2026-12-09 → 2026-12-10 마감 가격 비교 (우리가 지켜보는 회사 중)",
-   "sub_en": "Closing price 2026-12-09 → 2026-12-10 (among companies we track)",
+   "sub_ko": "2026-12-10 → 2026-12-11 마감 가격 비교 (우리가 지켜보는 회사 중)",
+   "sub_en": "Closing price 2026-12-10 → 2026-12-11 (among companies we track)",
    "rows": [
     {
-     "label_ko": "Glass House Brands Inc.",
-     "label_en": "Glass House Brands Inc.",
-     "value_ko": "-14.8%",
-     "value_en": "-14.8%",
+     "label_ko": "Rh",
+     "label_en": "Rh",
+     "value_ko": "-22.6%",
+     "value_en": "-22.6%",
      "tone": "red",
      "mark": "▼"
     },
     {
-     "label_ko": "Ciena Corp",
-     "label_en": "Ciena Corp",
-     "value_ko": "-11.6%",
-     "value_en": "-11.6%",
+     "label_ko": "IREN Ltd",
+     "label_en": "IREN Ltd",
+     "value_ko": "-12.2%",
+     "value_en": "-12.2%",
      "tone": "red",
      "mark": "▼"
     },
     {
-     "label_ko": "Opendoor Technologies Inc.",
-     "label_en": "Opendoor Technologies Inc.",
-     "value_ko": "-11.5%",
-     "value_en": "-11.5%",
-     "tone": "red",
-     "mark": "▼"
+     "label_ko": "Genprex, Inc.",
+     "label_en": "Genprex, Inc.",
+     "value_ko": "+11.6%",
+     "value_en": "+11.6%",
+     "tone": "green",
+     "mark": "▲"
     },
     {
-     "label_ko": "Full House Resorts Inc",
-     "label_en": "Full House Resorts Inc",
-     "value_ko": "-11.3%",
-     "value_en": "-11.3%",
-     "tone": "red",
-     "mark": "▼"
+     "label_ko": "Alaska Air Group, Inc.",
+     "label_en": "Alaska Air Group, Inc.",
+     "value_ko": "+11.5%",
+     "value_en": "+11.5%",
+     "tone": "green",
+     "mark": "▲"
     },
     {
-     "label_ko": "Newell Brands Inc.",
-     "label_en": "Newell Brands Inc.",
-     "value_ko": "-10.3%",
-     "value_en": "-10.3%",
-     "tone": "red",
-     "mark": "▼"
+     "label_ko": "United Airlines Holdings, Inc.",
+     "label_en": "United Airlines Holdings, Inc.",
+     "value_ko": "+10.8%",
+     "value_en": "+10.8%",
+     "tone": "green",
+     "mark": "▲"
     }
    ],
    "note_ko": "무슨 일이 있었는지만 보여줘요. 이유는 말하지 않아요. 투자 조언 아님.",
@@ -127,8 +127,8 @@
    "source_ko": "출처: 일별 마감 가격 기록",
    "source_en": "Source: daily closing prices",
    "source_url": "https://91cleaner.github.io/money-tracker/us.html",
-   "share_ko": "2026-12-10 마감 기준 가장 크게 움직인 회사: Glass House Brands Inc. -14.8% · 머니트래커",
-   "share_en": "Biggest mover at the 2026-12-10 close: Glass House Brands Inc. -14.8% · Money Tracker"
+   "share_ko": "2026-12-11 마감 기준 가장 크게 움직인 회사: Rh -22.6% · 머니트래커",
+   "share_en": "Biggest mover at the 2026-12-11 close: Rh -22.6% · Money Tracker"
   },
   {
    "id": "filings",
@@ -136,53 +136,53 @@
    "icon": "●",
    "score": 80.0,
    "layout": "list",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "badge_ko": "새 공시",
    "badge_en": "NEW FILINGS",
-   "title_ko": "2026-12-10 회사들이 낸 '큰 소식' 신고서 12건",
-   "title_en": "12 'big news' notices companies filed on 2026-12-10",
+   "title_ko": "2026-12-11 회사들이 낸 '큰 소식' 신고서 17건",
+   "title_en": "17 'big news' notices companies filed on 2026-12-11",
    "sub_ko": "큰 일이 생기면 바로 내는 서류 (8-K) 중 일부 · 우리가 지켜보는 회사",
    "sub_en": "Some of the notices companies file right after big events (8-K) · companies we track",
    "rows": [
     {
-     "label_ko": "Alaska Air Group, Inc.",
-     "label_en": "Alaska Air Group, Inc.",
+     "label_ko": "Baldwin Insurance Group, Inc.",
+     "label_en": "Baldwin Insurance Group, Inc.",
      "value_ko": "임원·이사가 바뀜",
      "value_en": "officer / director change",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000052/alk-20261210.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1781755/000178175526000071/bwin-20261209.htm"
     },
     {
-     "label_ko": "BWX Technologies, Inc.",
-     "label_en": "BWX Technologies, Inc.",
+     "label_ko": "CDW Corp",
+     "label_en": "CDW Corp",
      "value_ko": "임원·이사가 바뀜",
      "value_en": "officer / director change",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/1486957/000110465926136103/tm2631570d1_8k.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1402057/000140205726000116/cdw-20261208.htm"
     },
     {
-     "label_ko": "Citigroup Inc",
-     "label_en": "Citigroup Inc",
+     "label_ko": "Constellation Energy Corp",
+     "label_en": "Constellation Energy Corp",
      "value_ko": "임원·이사가 바뀜",
      "value_en": "officer / director change",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926136290/c-20261209x8k.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/ceg-20261207.htm"
     },
     {
-     "label_ko": "Crh Public Ltd Co",
-     "label_en": "Crh Public Ltd Co",
+     "label_ko": "First Watch Restaurant Group, Inc.",
+     "label_en": "First Watch Restaurant Group, Inc.",
      "value_ko": "임원·이사가 바뀜",
      "value_en": "officer / director change",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/849395/000119312526492693/d121621d8k.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1789940/000178994026000106/fwrg-20261211.htm"
     },
     {
-     "label_ko": "Edison International",
-     "label_en": "Edison International",
+     "label_ko": "Hershey Co",
+     "label_en": "Hershey Co",
      "value_ko": "임원·이사가 바뀜",
      "value_en": "officer / director change",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000079/eix-20261204x8k.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/47111/000162828026078627/hsy-20261209.htm"
     }
    ],
    "note_ko": "낸 목록 그대로예요. 해석은 없어요. 투자 조언 아님.",
@@ -190,8 +190,8 @@
    "source_ko": "출처: 미 증권위원회(SEC) 8-K(회사 중요 사건 공시) 신고서",
    "source_en": "Source: SEC 8-K notices (EDGAR)",
    "source_url": "https://www.sec.gov/edgar/search/",
-   "share_ko": "2026-12-10 회사들이 낸 '큰 소식' 신고서 12건 · 머니트래커",
-   "share_en": "12 'big news' notices companies filed on 2026-12-10 · Money Tracker"
+   "share_ko": "2026-12-11 회사들이 낸 '큰 소식' 신고서 17건 · 머니트래커",
+   "share_en": "17 'big news' notices companies filed on 2026-12-11 · Money Tracker"
   },
   {
    "id": "late",
@@ -413,20 +413,28 @@
    "icon": "●",
    "score": 100.0,
    "layout": "list",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "badge_ko": "내부자 워치",
    "badge_en": "INSIDER WATCH",
    "title_ko": "회사 높은 사람들이 이번 주 판 자기 회사 주식, 큰 순서로 5개",
    "title_en": "Company bigwigs' own-stock sales this week: top 5 ",
-   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-10까지 7일",
-   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-10",
+   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-11까지 7일",
+   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-11",
    "rows": [
+    {
+     "label_ko": "StandardAero, Inc. · 큰 주주",
+     "label_en": "StandardAero, Inc. · 10% owner",
+     "value_ko": "~$452.5M",
+     "value_en": "~$452.5M",
+     "tone": "red",
+     "url": "https://www.sec.gov/Archives/edgar/data/2025410/000149315226056429/0001493152-26-056429-index.htm"
+    },
     {
      "label_ko": "Arista Networks, Inc. · 이사",
      "label_en": "Arista Networks, Inc. · director",
-     "value_ko": "~$325.5M",
-     "value_en": "~$325.5M",
-     "tone": "red",
+     "value_ko": "~$265.6M",
+     "value_en": "~$265.6M",
+     "tone": "white",
      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm"
     },
     {
@@ -438,28 +446,20 @@
      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000321/0001596532-26-000321-index.htm"
     },
     {
+     "label_ko": "Workday, Inc. · 큰 주주",
+     "label_en": "Workday, Inc. · 10% owner",
+     "value_ko": "~$37.1M",
+     "value_en": "~$37.1M",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1327811/000093807126000073/0000938071-26-000073-index.htm"
+    },
+    {
      "label_ko": "Salesforce, Inc. · 이사",
      "label_en": "Salesforce, Inc. · director",
      "value_ko": "~$25.4M",
      "value_en": "~$25.4M",
      "tone": "white",
      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/0001108524-26-000264-index.htm"
-    },
-    {
-     "label_ko": "Workday, Inc. · 큰 주주",
-     "label_en": "Workday, Inc. · 10% owner",
-     "value_ko": "~$18.8M",
-     "value_en": "~$18.8M",
-     "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/1327811/000093807126000071/0000938071-26-000071-index.htm"
-    },
-    {
-     "label_ko": "Kroger Co · 사장",
-     "label_en": "Kroger Co · Executive Vice President",
-     "value_ko": "~$12.2M",
-     "value_en": "~$12.2M",
-     "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/56873/000169441826000010/0001694418-26-000010-index.htm"
     }
    ],
    "note_ko": "일부는 미리 예약해둔 판매 (10b5-1)예요. 판 이유는 알 수 없어요. 투자 조언 아님.",
@@ -467,8 +467,8 @@
    "source_ko": "출처: 미 증권위원회(SEC) 임원 거래 기록 (Form 4)",
    "source_en": "Source: SEC insider-trade records (Form 4)",
    "source_url": "https://www.sec.gov/edgar/search/",
-   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $441.4M어치 팔았다는 기록 · 머니트래커",
-   "share_en": "5 company insiders' own-stock sales this week add up to about $441.4M on record · Money Tracker"
+   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $840.1M어치 팔았다는 기록 · 머니트래커",
+   "share_en": "5 company insiders' own-stock sales this week add up to about $840.1M on record · Money Tracker"
   },
   "debt": {
    "id": "debt",
