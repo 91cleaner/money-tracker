@@ -2,11 +2,44 @@
  "source": "Federal Register API (BIS, USTR)",
  "source_url": "https://www.federalregister.gov/developers/documentation/api/v1",
  "note": "공식 고시 제목·날짜·원문 링크만 저장. china/entity_list/tariff 표시는 제목·요약의 단어로 자동 분류한 것이라 원문 확인 필요.",
- "collected_at": "2026-12-12T12:19:31.789Z",
+ "collected_at": "2026-12-15T16:46:15.112Z",
  "count": 400,
- "china_count": 68,
- "entity_list_count": 15,
+ "china_count": 67,
+ "entity_list_count": 14,
  "documents": [
+  {
+   "id": "2026-25447",
+   "date": "2026-12-15",
+   "type": "Rule",
+   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
+   "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+   "china": false,
+   "entity_list": false,
+   "tariff": false
+  },
+  {
+   "id": "2026-25491",
+   "date": "2026-12-15",
+   "type": "Notice",
+   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
+   "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for UAS Under Proclamation 11055",
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25491/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-uas",
+   "china": false,
+   "entity_list": false,
+   "tariff": true
+  },
+  {
+   "id": "2026-25497",
+   "date": "2026-12-15",
+   "type": "Notice",
+   "agency": "USTR (관세·무역)",
+   "title": "Determination of Trade Surplus in Certain Sugar and Syrup Goods and Sugar-Containing Products of Chile, Morocco, Costa Rica, the Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Peru, Colombia, and Panama",
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25497/determination-of-trade-surplus-in-certain-sugar-and-syrup-goods-and-sugar-containing-products-of",
+   "china": false,
+   "entity_list": false,
+   "tariff": true
+  },
   {
    "id": "2026-25319",
    "date": "2026-12-14",
@@ -3385,28 +3418,6 @@
    "tariff": false
   },
   {
-   "id": "2024-28267",
-   "date": "2024-12-05",
-   "type": "Rule",
-   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
-   "title": "Additions and Modifications to the Entity List; Removals From the Validated End-User (VEU) Program",
-   "url": "https://www.federalregister.gov/documents/2024/12/05/2024-28267/additions-and-modifications-to-the-entity-list-removals-from-the-validated-end-user-veu-program",
-   "china": true,
-   "entity_list": true,
-   "tariff": false
-  },
-  {
-   "id": "2024-28270",
-   "date": "2024-12-05",
-   "type": "Rule",
-   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
-   "title": "Foreign-Produced Direct Product Rule Additions, and Refinements to Controls for Advanced Computing and Semiconductor Manufacturing Items",
-   "url": "https://www.federalregister.gov/documents/2024/12/05/2024-28270/foreign-produced-direct-product-rule-additions-and-refinements-to-controls-for-advanced-computing",
-   "china": false,
-   "entity_list": false,
-   "tariff": false
-  },
-  {
    "id": "2024-25111",
    "date": "2024-10-29",
    "type": "Notice",
@@ -4392,17 +4403,6 @@
    "agency": "USTR (관세·무역)",
    "title": "Technical Correction to the Harmonized Tariff Schedule of the United States",
    "url": "https://www.federalregister.gov/documents/2022/09/22/2022-20477/technical-correction-to-the-harmonized-tariff-schedule-of-the-united-states",
-   "china": false,
-   "entity_list": false,
-   "tariff": true
-  },
-  {
-   "id": "2022-20168",
-   "date": "2022-09-19",
-   "type": "Notice",
-   "agency": "USTR (관세·무역)",
-   "title": "Fiscal Year 2023 Tariff-Rate Quota Allocations for Refined and Specialty Sugar",
-   "url": "https://www.federalregister.gov/documents/2022/09/19/2022-20168/fiscal-year-2023-tariff-rate-quota-allocations-for-refined-and-specialty-sugar",
    "china": false,
    "entity_list": false,
    "tariff": true
