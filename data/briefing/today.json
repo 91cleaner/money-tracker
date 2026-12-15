@@ -1,6 +1,6 @@
 {
- "date": "2026-12-13",
- "generated_at": "2026-12-13T23:11Z",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T04:04Z",
  "site": "https://91cleaner.github.io/money-tracker/cards.html",
  "scoring": "score = base(0-100) * freshness; see scripts/build_briefing.py",
  "top": [
@@ -8,7 +8,7 @@
    "id": "insider",
    "kind": "insider",
    "icon": "●",
-   "score": 100.0,
+   "score": 70.0,
    "layout": "list",
    "date": "2026-12-11",
    "badge_ko": "내부자 워치",
@@ -71,7 +71,7 @@
    "id": "movers",
    "kind": "movers",
    "icon": "●",
-   "score": 100.0,
+   "score": 70.0,
    "layout": "list",
    "date": "2026-12-11",
    "badge_ko": "큰 움직임",
@@ -134,7 +134,7 @@
    "id": "filings",
    "kind": "filings",
    "icon": "●",
-   "score": 80.0,
+   "score": 56.0,
    "layout": "list",
    "date": "2026-12-11",
    "badge_ko": "새 공시",
@@ -192,56 +192,6 @@
    "source_url": "https://www.sec.gov/edgar/search/",
    "share_ko": "2026-12-11 회사들이 낸 '큰 소식' 신고서 17건 · 머니트래커",
    "share_en": "17 'big news' notices companies filed on 2026-12-11 · Money Tracker"
-  },
-  {
-   "id": "late",
-   "kind": "late",
-   "icon": "●",
-   "score": 29.0,
-   "layout": "list",
-   "date": "2026-12-08",
-   "badge_ko": "늦은 신고 클럽",
-   "badge_en": "LATE CLUB",
-   "title_ko": "미국 국회의원 주식 숙제 늦게 낸 사람들",
-   "title_en": "US lawmakers who handed in their stock homework late",
-   "sub_ko": "주식 숙제 제출 기한 (45일) · 우리는 월세 하루만 늦어도 연락 오는데 ",
-   "sub_en": "Stock-homework deadline (45 days) · We get a call if rent is 1 day late ",
-   "rows": [
-    {
-     "mark": "1.",
-     "label_ko": "Maria Elvira Salazar 의원 · 3M Co",
-     "label_en": "Rep. Maria Elvira Salazar · 3M Co",
-     "value_ko": "33일 걸림",
-     "value_en": "33 days",
-     "tone": "amber",
-     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
-    },
-    {
-     "mark": "2.",
-     "label_ko": "Maria Elvira Salazar 의원 · 아마존",
-     "label_en": "Rep. Maria Elvira Salazar · Amazon Com Inc",
-     "value_ko": "33일 걸림",
-     "value_en": "33 days",
-     "tone": "amber",
-     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
-    },
-    {
-     "mark": "3.",
-     "label_ko": "Maria Elvira Salazar 의원 · 애플",
-     "label_en": "Rep. Maria Elvira Salazar · Apple Inc.",
-     "value_ko": "33일 걸림",
-     "value_en": "33 days",
-     "tone": "amber",
-     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
-    }
-   ],
-   "note_ko": "기록일 뿐 잘못의 증거가 아니에요. 투자 조언 아님.",
-   "note_en": "A record, not proof of wrongdoing. Not investment advice.",
-   "source_ko": "출처: 미 하원 사무처 주식 거래 신고서 (PTR) · 거래일→제출일",
-   "source_en": "Source: House Clerk stock-trade reports (PTR) · trade → filing",
-   "source_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
-   "share_ko": "미국 국회의원 주식 숙제 늦게 낸 1위: Maria Elvira Salazar 의원 33일 / 우리는 월세 하루만 늦어도 연락 오는데  · 머니트래커",
-   "share_en": "US lawmaker stock homework, latest hand-in #1: Rep. Maria Elvira Salazar, 33 days / we get a call if rent is 1 day late  · Money Tracker"
   },
   {
    "id": "president-2026-24499",
@@ -305,7 +255,7 @@
    "id": "late",
    "kind": "late",
    "icon": "●",
-   "score": 29.0,
+   "score": 13.2,
    "layout": "list",
    "date": "2026-12-08",
    "badge_ko": "늦은 신고 클럽",
@@ -411,7 +361,7 @@
    "id": "insider",
    "kind": "insider",
    "icon": "●",
-   "score": 100.0,
+   "score": 70.0,
    "layout": "list",
    "date": "2026-12-11",
    "badge_ko": "내부자 워치",
@@ -474,20 +424,20 @@
    "id": "debt",
    "kind": "debt",
    "icon": "●",
-   "score": 25.5,
+   "score": 21.0,
    "layout": "big",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "badge_ko": "국가 채무",
    "badge_en": "NATIONAL DEBT",
    "title_ko": "미국 정부가 지금까지 진 빚 (총 채무)",
    "title_en": "How much the US government owes (total public debt)",
    "big": {
-    "value": "$40,806,765,587,446",
+    "value": "$40,808,018,192,973",
     "short_ko": "$40.81조",
     "short_en": "$40.81 trillion"
    },
-   "sub_ko": "2026-12-10 기준",
-   "sub_en": "As of 2026-12-10",
+   "sub_ko": "2026-12-11 기준",
+   "sub_en": "As of 2026-12-11",
    "rows": [
     {
      "label_ko": "1년 전 같은 날엔",
@@ -499,15 +449,15 @@
     {
      "label_ko": "1년 사이 불어난 빚",
      "label_en": "Debt added in one year",
-     "value_ko": "+$2.45조",
-     "value_en": "+$2.45 T",
+     "value_ko": "+$2.46조",
+     "value_en": "+$2.46 T",
      "tone": "red"
     },
     {
      "label_ko": "1초마다 늘어난 빚 (최근 30일 평균)",
      "label_en": "Added every second (30-day avg)",
-     "value_ko": "+$85,893",
-     "value_en": "+$85,893",
+     "value_ko": "+$79,626",
+     "value_en": "+$79,626",
      "tone": "amber"
     }
    ],
@@ -516,8 +466,8 @@
    "source_ko": "출처: 미 재무부 재정 데이터 (FiscalData)",
    "source_en": "Source: U.S. Treasury FiscalData",
    "source_url": "https://fiscaldata.treasury.gov/",
-   "share_ko": "미국 정부가 지금까지 진 빚 $40.81조 (2026-12-10 기준) · 머니트래커",
-   "share_en": "How much the US government owes: $40.81 trillion (as of 2026-12-10) · Money Tracker"
+   "share_ko": "미국 정부가 지금까지 진 빚 $40.81조 (2026-12-11 기준) · 머니트래커",
+   "share_en": "How much the US government owes: $40.81 trillion (as of 2026-12-11) · Money Tracker"
   }
  }
 }
