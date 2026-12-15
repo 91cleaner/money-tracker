@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-23",
- "since": "2023-11-23",
+ "updated": "2026-12-15",
+ "since": "2023-12-15",
  "source": "NHTSA Recalls API, openFDA enforcement reports (drug, device, food)",
  "source_url": "https://api.nhtsa.gov/ , https://open.fda.gov/apis/",
  "note": "Strict manufacturer / recalling-firm name match; recalls filed under subsidiaries or other names are not included. Date = NHTSA report received date or FDA report date. Facts only, not investment advice.",
@@ -118,12 +118,20 @@
   },
   "ABT": {
    "match_key": "ABBOTT LABORATORIES",
-   "n": 14,
+   "n": 15,
    "by_source": {
-    "openFDA device": 14
+    "openFDA device": 15
    },
-   "latest": "2025-12-24",
+   "latest": "2026-12-09",
    "items": [
+    {
+     "src": "openFDA device",
+     "id": "Z-0570-2027",
+     "date": "2026-12-09",
+     "what": "GLP Centrifuge Module For use with GLP systems Track, List Numbers 06Q03-01 and 06Q03-51",
+     "class": "Class II",
+     "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0570-2027%22"
+    },
     {
      "src": "openFDA device",
      "id": "Z-0961-2026",
@@ -211,17 +219,9 @@
      "what": "Alinity c Processing Module REF 03R67-01      The Alinity c Processing Module is a fully a",
      "class": "Class II",
      "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0681-2024%22"
-    },
-    {
-     "src": "openFDA device",
-     "id": "Z-0682-2024",
-     "date": "2024-01-17",
-     "what": "ARCHITECT c4000 Processing Module  REF:  02P24-01  02P24-02  02P24-40  01R24-56  01R25-56 ",
-     "class": "Class II",
-     "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0682-2024%22"
     }
    ],
-   "source_url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0961-2026%22"
+   "source_url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0570-2027%22"
   },
   "BSX": {
    "match_key": "BOSTON SCIENTIFIC",
@@ -229,8 +229,24 @@
    "by_source": {
     "openFDA device": 85
    },
-   "latest": "2026-09-09",
+   "latest": "2026-12-02",
    "items": [
+    {
+     "src": "openFDA device",
+     "id": "Z-0509-2027",
+     "date": "2026-12-02",
+     "what": "OptiCross 6 Coronary Imaging Catheter, Material Numbers/UPN: H7495181260, H7495181160, H74",
+     "class": "Class II",
+     "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0509-2027%22"
+    },
+    {
+     "src": "openFDA device",
+     "id": "Z-0510-2027",
+     "date": "2026-12-02",
+     "what": "OptiCross HD Coronary Imaging Catheter, Material Numbers/UPN: H74939352010, H74939352020, ",
+     "class": "Class II",
+     "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0510-2027%22"
+    },
     {
      "src": "openFDA device",
      "id": "Z-3081-2026",
@@ -310,25 +326,9 @@
      "what": "CRE Pro Wireguided 12-15mm 240cm",
      "class": "Class II",
      "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-2629-2026%22"
-    },
-    {
-     "src": "openFDA device",
-     "id": "Z-2580-2026",
-     "date": "2026-07-01",
-     "what": "Intera Oncology INTERA 3000 Hepatic Artery Infusion Pump, AP-0300H, implantable drug deliv",
-     "class": "Class II",
-     "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-2580-2026%22"
-    },
-    {
-     "src": "openFDA device",
-     "id": "Z-1771-2026",
-     "date": "2026-05-06",
-     "what": "Boston Scientific Cardiac Resynchronization Therapy (CRT)labeled as:    1. VALITUDE CRT-P ",
-     "class": "Class I",
-     "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-1771-2026%22"
     }
    ],
-   "source_url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-3081-2026%22"
+   "source_url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0509-2027%22"
   },
   "LLY": {
    "match_key": "ELI LILLY",
@@ -544,9 +544,9 @@
   },
   "TSLA": {
    "match_key": "TESLA",
-   "n": 27,
+   "n": 26,
    "by_source": {
-    "NHTSA": 27
+    "NHTSA": 26
    },
    "latest": "2026-09-01",
    "items": [
@@ -890,9 +890,9 @@
   },
   "SYK": {
    "match_key": "STRYKER",
-   "n": 42,
+   "n": 43,
    "by_source": {
-    "openFDA device": 42
+    "openFDA device": 43
    },
    "latest": "2026-08-12",
    "items": [
@@ -911,6 +911,14 @@
      "what": "STRYKER AHTO TUBE SET PACKAGING, Catalog Number 0250070600",
      "class": "Class II",
      "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-2862-2026%22"
+    },
+    {
+     "src": "openFDA device",
+     "id": "Z-2865-2026",
+     "date": "2026-08-12",
+     "what": "STRYKER PKG., SINGLE SPIKE TUBE SET, Catalog Number 0250070530",
+     "class": "Class II",
+     "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-2865-2026%22"
     },
     {
      "src": "openFDA device",
@@ -983,26 +991,26 @@
      "what": "Otopore Square outer ear wound dressing, Firm Catalog Number 5400-020-100 and Forte Catalo",
      "class": "Class II",
      "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-1475-2025%22"
-    },
-    {
-     "src": "openFDA device",
-     "id": "Z-1477-2025",
-     "date": "2025-04-09",
-     "what": "Hemopore 8cm nasal/sinus temporary wound dressing, Catalog Numbers 5400-020-208 and 5400-0",
-     "class": "Class II",
-     "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-1477-2025%22"
     }
    ],
    "source_url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-2864-2026%22"
   },
   "MDT": {
    "match_key": "MEDTRONIC",
-   "n": 25,
+   "n": 22,
    "by_source": {
-    "openFDA device": 25
+    "openFDA device": 22
    },
-   "latest": "2026-11-04",
+   "latest": "2026-11-18",
    "items": [
+    {
+     "src": "openFDA device",
+     "id": "Z-0362-2027",
+     "date": "2026-11-18",
+     "what": "PROGRAMMER 24970A, provides the analyzer and ECG hardware during device  implant, invasive",
+     "class": "Class II",
+     "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0362-2027%22"
+    },
     {
      "src": "openFDA device",
      "id": "Z-0285-2027",
@@ -1090,17 +1098,9 @@
      "what": "EVERA MRI S VR SureScan, Model Number DVMC3D4, Implantable Cardioverter Defibrillator",
      "class": "Class II",
      "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-2197-2024%22"
-    },
-    {
-     "src": "openFDA device",
-     "id": "Z-2206-2024",
-     "date": "2024-07-03",
-     "what": "COBALT DR MRI SureScan, Model Number DDPB3D1, Implantable Cardioverter Defibrillator",
-     "class": "Class II",
-     "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-2206-2024%22"
     }
    ],
-   "source_url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0285-2027%22"
+   "source_url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0362-2027%22"
   },
   "PFE": {
    "match_key": "PFIZER",
