@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T03:13Z",
+ "generated_at": "2026-12-16T18:24Z",
  "site": "https://91cleaner.github.io/money-tracker/cards.html",
  "scoring": "score = base(0-100) * freshness; see scripts/build_briefing.py",
  "top": [
@@ -43,20 +43,20 @@
      "url": "https://www.sec.gov/Archives/edgar/data/1327811/000093807126000073/0000938071-26-000073-index.htm"
     },
     {
+     "label_ko": "Robinhood Markets, Inc. · 이사",
+     "label_en": "Robinhood Markets, Inc. · director",
+     "value_ko": "~$4.9M",
+     "value_en": "~$4.9M",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1783879/000187091426000033/0001870914-26-000033-index.htm"
+    },
+    {
      "label_ko": "STERIS plc · 사장",
      "label_en": "STERIS plc · SVP and President",
      "value_ko": "~$4.2M",
      "value_en": "~$4.2M",
      "tone": "white",
      "url": "https://www.sec.gov/Archives/edgar/data/1757898/000162828026078433/0001628280-26-078433-index.htm"
-    },
-    {
-     "label_ko": "Abbott Laboratories · 사장",
-     "label_en": "Abbott Laboratories · EVP AND GROUP PRESIDENT",
-     "value_ko": "~$4.1M",
-     "value_en": "~$4.1M",
-     "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/1800/000162056426000012/0001620564-26-000012-index.htm"
     }
    ],
    "note_ko": "일부는 미리 예약해둔 판매 (10b5-1)예요. 판 이유는 알 수 없어요. 투자 조언 아님.",
@@ -64,8 +64,8 @@
    "source_ko": "출처: 미 증권위원회(SEC) 임원 거래 기록 (Form 4)",
    "source_en": "Source: SEC insider-trade records (Form 4)",
    "source_url": "https://www.sec.gov/edgar/search/",
-   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $504.5M어치 팔았다는 기록 · 머니트래커",
-   "share_en": "5 company insiders' own-stock sales this week add up to about $504.5M on record · Money Tracker"
+   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $505.2M어치 팔았다는 기록 · 머니트래커",
+   "share_en": "5 company insiders' own-stock sales this week add up to about $505.2M on record · Money Tracker"
   },
   {
    "id": "movers",
@@ -73,51 +73,51 @@
    "icon": "●",
    "score": 100.0,
    "layout": "list",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "badge_ko": "큰 움직임",
    "badge_en": "BIG MOVERS",
    "title_ko": "어제 가장 크게 움직인 회사들",
    "title_en": "Companies that moved most at the last close",
-   "sub_ko": "2026-12-11 → 2026-12-14 마감 가격 비교 (우리가 지켜보는 회사 중)",
-   "sub_en": "Closing price 2026-12-11 → 2026-12-14 (among companies we track)",
+   "sub_ko": "2026-12-14 → 2026-12-15 마감 가격 비교 (우리가 지켜보는 회사 중)",
+   "sub_en": "Closing price 2026-12-14 → 2026-12-15 (among companies we track)",
    "rows": [
     {
-     "label_ko": "Genprex, Inc.",
-     "label_en": "Genprex, Inc.",
-     "value_ko": "-11.5%",
-     "value_en": "-11.5%",
+     "label_ko": "Glass House Brands Inc.",
+     "label_en": "Glass House Brands Inc.",
+     "value_ko": "-14.3%",
+     "value_en": "-14.3%",
      "tone": "red",
      "mark": "▼"
     },
     {
-     "label_ko": "Under Armour, Inc.",
-     "label_en": "Under Armour, Inc.",
-     "value_ko": "-11.1%",
-     "value_en": "-11.1%",
+     "label_ko": "Cloudflare, Inc.",
+     "label_en": "Cloudflare, Inc.",
+     "value_ko": "+10.3%",
+     "value_en": "+10.3%",
+     "tone": "green",
+     "mark": "▲"
+    },
+    {
+     "label_ko": "Oracle Corp",
+     "label_en": "Oracle Corp",
+     "value_ko": "+9.9%",
+     "value_en": "+9.9%",
+     "tone": "green",
+     "mark": "▲"
+    },
+    {
+     "label_ko": "ImmunityBio, Inc.",
+     "label_en": "ImmunityBio, Inc.",
+     "value_ko": "-9.8%",
+     "value_en": "-9.8%",
      "tone": "red",
      "mark": "▼"
     },
     {
-     "label_ko": "Voyager Technologies, Inc.",
-     "label_en": "Voyager Technologies, Inc.",
-     "value_ko": "-10.9%",
-     "value_en": "-10.9%",
-     "tone": "red",
-     "mark": "▼"
-    },
-    {
-     "label_ko": "Rh",
-     "label_en": "Rh",
-     "value_ko": "-9.9%",
-     "value_en": "-9.9%",
-     "tone": "red",
-     "mark": "▼"
-    },
-    {
-     "label_ko": "Take Two Interactive Software Inc",
-     "label_en": "Take Two Interactive Software Inc",
-     "value_ko": "-9.4%",
-     "value_en": "-9.4%",
+     "label_ko": "Perella Weinberg Partners",
+     "label_en": "Perella Weinberg Partners",
+     "value_ko": "-7.7%",
+     "value_en": "-7.7%",
      "tone": "red",
      "mark": "▼"
     }
@@ -127,23 +127,31 @@
    "source_ko": "출처: 일별 마감 가격 기록",
    "source_en": "Source: daily closing prices",
    "source_url": "https://91cleaner.github.io/money-tracker/us.html",
-   "share_ko": "2026-12-14 마감 기준 가장 크게 움직인 회사: Genprex, Inc. -11.5% · 머니트래커",
-   "share_en": "Biggest mover at the 2026-12-14 close: Genprex, Inc. -11.5% · Money Tracker"
+   "share_ko": "2026-12-15 마감 기준 가장 크게 움직인 회사: Glass House Brands Inc. -14.3% · 머니트래커",
+   "share_en": "Biggest mover at the 2026-12-15 close: Glass House Brands Inc. -14.3% · Money Tracker"
   },
   {
    "id": "filings",
    "kind": "filings",
    "icon": "●",
-   "score": 56.0,
+   "score": 76.0,
    "layout": "list",
    "date": "2026-12-15",
    "badge_ko": "새 공시",
    "badge_en": "NEW FILINGS",
-   "title_ko": "2026-12-15 회사들이 낸 '큰 소식' 신고서 4건",
-   "title_en": "4 'big news' notices companies filed on 2026-12-15",
+   "title_ko": "2026-12-15 회사들이 낸 '큰 소식' 신고서 9건",
+   "title_en": "9 'big news' notices companies filed on 2026-12-15",
    "sub_ko": "큰 일이 생기면 바로 내는 서류 (8-K) 중 일부 · 우리가 지켜보는 회사",
    "sub_en": "Some of the notices companies file right after big events (8-K) · companies we track",
    "rows": [
+    {
+     "label_ko": "Alkami Technology, Inc.",
+     "label_en": "Alkami Technology, Inc.",
+     "value_ko": "임원·이사가 바뀜",
+     "value_en": "officer / director change",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1529274/000152927426000065/alk-20261214.htm"
+    },
     {
      "label_ko": "Encompass Health Corp",
      "label_en": "Encompass Health Corp",
@@ -161,20 +169,20 @@
      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526496757/d172624d8k.htm"
     },
     {
+     "label_ko": "Lowes Companies Inc",
+     "label_en": "Lowes Companies Inc",
+     "value_ko": "임원·이사가 바뀜",
+     "value_en": "officer / director change",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000143/low-20261211.htm"
+    },
+    {
      "label_ko": "Slb Limited",
      "label_en": "Slb Limited",
      "value_ko": "임원·이사가 바뀜",
      "value_en": "officer / director change",
      "tone": "white",
      "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526496712/d195738d8k.htm"
-    },
-    {
-     "label_ko": "Ford Motor Co",
-     "label_en": "Ford Motor Co",
-     "value_ko": "큰 계약을 맺음",
-     "value_en": "material agreement",
-     "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000222/f-20261215.htm"
     }
    ],
    "note_ko": "낸 목록 그대로예요. 해석은 없어요. 투자 조언 아님.",
@@ -182,8 +190,58 @@
    "source_ko": "출처: 미 증권위원회(SEC) 8-K(회사 중요 사건 공시) 신고서",
    "source_en": "Source: SEC 8-K notices (EDGAR)",
    "source_url": "https://www.sec.gov/edgar/search/",
-   "share_ko": "2026-12-15 회사들이 낸 '큰 소식' 신고서 4건 · 머니트래커",
-   "share_en": "4 'big news' notices companies filed on 2026-12-15 · Money Tracker"
+   "share_ko": "2026-12-15 회사들이 낸 '큰 소식' 신고서 9건 · 머니트래커",
+   "share_en": "9 'big news' notices companies filed on 2026-12-15 · Money Tracker"
+  },
+  {
+   "id": "late",
+   "kind": "late",
+   "icon": "●",
+   "score": 67.2,
+   "layout": "list",
+   "date": "2026-12-14",
+   "badge_ko": "늦은 신고 클럽",
+   "badge_en": "LATE CLUB",
+   "title_ko": "미국 국회의원 주식 숙제 늦게 낸 사람들",
+   "title_en": "US lawmakers who handed in their stock homework late",
+   "sub_ko": "주식 숙제 제출 기한 (45일) · 우리는 월세 하루만 늦어도 연락 오는데 ",
+   "sub_en": "Stock-homework deadline (45 days) · We get a call if rent is 1 day late ",
+   "rows": [
+    {
+     "mark": "1.",
+     "label_ko": "Jonathan Jackson 의원 · 엔비디아",
+     "label_en": "Rep. Jonathan Jackson · Nvidia Corp",
+     "value_ko": "42일 걸림",
+     "value_en": "42 days",
+     "tone": "amber",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+    },
+    {
+     "mark": "2.",
+     "label_ko": "Jonathan Jackson 의원 · Datadog, Inc.",
+     "label_en": "Rep. Jonathan Jackson · Datadog, Inc.",
+     "value_ko": "27일 걸림",
+     "value_en": "27 days",
+     "tone": "yellow",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+    },
+    {
+     "mark": "3.",
+     "label_ko": "Jonathan Jackson 의원 · Guardant Health, Inc.",
+     "label_en": "Rep. Jonathan Jackson · Guardant Health, Inc.",
+     "value_ko": "27일 걸림",
+     "value_en": "27 days",
+     "tone": "yellow",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+    }
+   ],
+   "note_ko": "기록일 뿐 잘못의 증거가 아니에요. 투자 조언 아님.",
+   "note_en": "A record, not proof of wrongdoing. Not investment advice.",
+   "source_ko": "출처: 미 하원 사무처 주식 거래 신고서 (PTR) · 거래일→제출일",
+   "source_en": "Source: House Clerk stock-trade reports (PTR) · trade → filing",
+   "source_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+   "share_ko": "미국 국회의원 주식 숙제 늦게 낸 1위: Jonathan Jackson 의원 42일 / 우리는 월세 하루만 늦어도 연락 오는데  · 머니트래커",
+   "share_en": "US lawmaker stock homework, latest hand-in #1: Rep. Jonathan Jackson, 42 days / we get a call if rent is 1 day late  · Money Tracker"
   },
   {
    "id": "president-2026-24499",
@@ -247,9 +305,9 @@
    "id": "late",
    "kind": "late",
    "icon": "●",
-   "score": 10.6,
+   "score": 67.2,
    "layout": "list",
-   "date": "2026-12-08",
+   "date": "2026-12-14",
    "badge_ko": "늦은 신고 클럽",
    "badge_en": "LATE CLUB",
    "title_ko": "미국 국회의원 주식 숙제 늦게 낸 사람들",
@@ -259,30 +317,30 @@
    "rows": [
     {
      "mark": "1.",
-     "label_ko": "Maria Elvira Salazar 의원 · 3M Co",
-     "label_en": "Rep. Maria Elvira Salazar · 3M Co",
-     "value_ko": "33일 걸림",
-     "value_en": "33 days",
+     "label_ko": "Jonathan Jackson 의원 · 엔비디아",
+     "label_en": "Rep. Jonathan Jackson · Nvidia Corp",
+     "value_ko": "42일 걸림",
+     "value_en": "42 days",
      "tone": "amber",
-     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
     },
     {
      "mark": "2.",
-     "label_ko": "Maria Elvira Salazar 의원 · 아마존",
-     "label_en": "Rep. Maria Elvira Salazar · Amazon Com Inc",
-     "value_ko": "33일 걸림",
-     "value_en": "33 days",
-     "tone": "amber",
-     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+     "label_ko": "Jonathan Jackson 의원 · Datadog, Inc.",
+     "label_en": "Rep. Jonathan Jackson · Datadog, Inc.",
+     "value_ko": "27일 걸림",
+     "value_en": "27 days",
+     "tone": "yellow",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
     },
     {
      "mark": "3.",
-     "label_ko": "Maria Elvira Salazar 의원 · 애플",
-     "label_en": "Rep. Maria Elvira Salazar · Apple Inc.",
-     "value_ko": "33일 걸림",
-     "value_en": "33 days",
-     "tone": "amber",
-     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+     "label_ko": "Jonathan Jackson 의원 · Guardant Health, Inc.",
+     "label_en": "Rep. Jonathan Jackson · Guardant Health, Inc.",
+     "value_ko": "27일 걸림",
+     "value_en": "27 days",
+     "tone": "yellow",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
     }
    ],
    "note_ko": "기록일 뿐 잘못의 증거가 아니에요. 투자 조언 아님.",
@@ -290,8 +348,8 @@
    "source_ko": "출처: 미 하원 사무처 주식 거래 신고서 (PTR) · 거래일→제출일",
    "source_en": "Source: House Clerk stock-trade reports (PTR) · trade → filing",
    "source_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
-   "share_ko": "미국 국회의원 주식 숙제 늦게 낸 1위: Maria Elvira Salazar 의원 33일 / 우리는 월세 하루만 늦어도 연락 오는데  · 머니트래커",
-   "share_en": "US lawmaker stock homework, latest hand-in #1: Rep. Maria Elvira Salazar, 33 days / we get a call if rent is 1 day late  · Money Tracker"
+   "share_ko": "미국 국회의원 주식 숙제 늦게 낸 1위: Jonathan Jackson 의원 42일 / 우리는 월세 하루만 늦어도 연락 오는데  · 머니트래커",
+   "share_en": "US lawmaker stock homework, latest hand-in #1: Rep. Jonathan Jackson, 42 days / we get a call if rent is 1 day late  · Money Tracker"
   },
   "president": {
    "id": "president-2026-24499",
@@ -388,20 +446,20 @@
      "url": "https://www.sec.gov/Archives/edgar/data/1327811/000093807126000073/0000938071-26-000073-index.htm"
     },
     {
+     "label_ko": "Robinhood Markets, Inc. · 이사",
+     "label_en": "Robinhood Markets, Inc. · director",
+     "value_ko": "~$4.9M",
+     "value_en": "~$4.9M",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1783879/000187091426000033/0001870914-26-000033-index.htm"
+    },
+    {
      "label_ko": "STERIS plc · 사장",
      "label_en": "STERIS plc · SVP and President",
      "value_ko": "~$4.2M",
      "value_en": "~$4.2M",
      "tone": "white",
      "url": "https://www.sec.gov/Archives/edgar/data/1757898/000162828026078433/0001628280-26-078433-index.htm"
-    },
-    {
-     "label_ko": "Abbott Laboratories · 사장",
-     "label_en": "Abbott Laboratories · EVP AND GROUP PRESIDENT",
-     "value_ko": "~$4.1M",
-     "value_en": "~$4.1M",
-     "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/1800/000162056426000012/0001620564-26-000012-index.htm"
     }
    ],
    "note_ko": "일부는 미리 예약해둔 판매 (10b5-1)예요. 판 이유는 알 수 없어요. 투자 조언 아님.",
@@ -409,8 +467,8 @@
    "source_ko": "출처: 미 증권위원회(SEC) 임원 거래 기록 (Form 4)",
    "source_en": "Source: SEC insider-trade records (Form 4)",
    "source_url": "https://www.sec.gov/edgar/search/",
-   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $504.5M어치 팔았다는 기록 · 머니트래커",
-   "share_en": "5 company insiders' own-stock sales this week add up to about $504.5M on record · Money Tracker"
+   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $505.2M어치 팔았다는 기록 · 머니트래커",
+   "share_en": "5 company insiders' own-stock sales this week add up to about $505.2M on record · Money Tracker"
   },
   "debt": {
    "id": "debt",
