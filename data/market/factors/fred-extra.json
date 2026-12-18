@@ -1,16 +1,12 @@
 {
  "source": "Federal Reserve Bank of St. Louis · FRED",
  "source_url": "https://fred.stlouisfed.org/",
- "collected_at": "2026-12-16T10:12:06.953Z",
+ "collected_at": "2026-12-18T02:14:39.411Z",
  "series": {
   "HOUST": {
    "label": "US housing starts (thousands, SAAR)",
    "url": "https://fred.stlouisfed.org/series/HOUST",
    "points": [
-    {
-     "date": "2006-11-01",
-     "value": 1570
-    },
     {
      "date": "2006-12-01",
      "value": 1649
@@ -961,26 +957,26 @@
     },
     {
      "date": "2026-09-01",
-     "value": 1191
+     "value": 1197
     },
     {
      "date": "2026-10-01",
-     "value": 1309
+     "value": 1282
+    },
+    {
+     "date": "2026-11-01",
+     "value": 1191
     }
    ],
    "latest": {
-    "date": "2026-10-01",
-    "value": 1309
+    "date": "2026-11-01",
+    "value": 1191
    }
   },
   "PCOPPUSDM": {
    "label": "Global copper price (USD per metric ton)",
    "url": "https://fred.stlouisfed.org/series/PCOPPUSDM",
    "points": [
-    {
-     "date": "2006-11-01",
-     "value": 7029.295454545455
-    },
     {
      "date": "2006-12-01",
      "value": 6680.973684210526
@@ -1936,11 +1932,15 @@
     {
      "date": "2026-10-01",
      "value": 14507.9736363636
+    },
+    {
+     "date": "2026-11-01",
+     "value": 13108.5580952381
     }
    ],
    "latest": {
-    "date": "2026-10-01",
-    "value": 14507.9736363636
+    "date": "2026-11-01",
+    "value": 13108.5580952381
    }
   },
   "XTEXVA01KRM667S": {

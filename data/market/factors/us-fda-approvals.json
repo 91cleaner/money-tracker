@@ -2,9 +2,9 @@
  "source": "U.S. FDA · openFDA Drugs@FDA API",
  "source_url": "https://open.fda.gov/apis/drug/drugsfda/",
  "note": "최근 약 13개월 신규 허가(ORIG·AP). novel=true는 신규 분자(제출 분류 TYPE 1). 기업·주가 영향은 단정하지 않음. openFDA는 FDA 공식 웹사이트와 지연·차이가 있을 수 있음.",
- "collected_at": "2026-12-17T03:14:45.349Z",
- "since": "2025-11-12",
- "count": 240,
+ "collected_at": "2026-12-18T02:15:18.526Z",
+ "since": "2025-11-13",
+ "count": 242,
  "novel_count": 15,
  "items": [
   {
@@ -1188,6 +1188,20 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214306"
   },
   {
+   "application": "ANDA214311",
+   "sponsor": "SANDOZ",
+   "brand": [
+    "SUGAMMADEX SODIUM"
+   ],
+   "ingredients": [
+    "SUGAMMADEX SODIUM"
+   ],
+   "date": "2026-07-28",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214311"
+  },
+  {
    "application": "ANDA218814",
    "sponsor": "STERISCIENCE",
    "brand": [
@@ -1853,6 +1867,20 @@
    "novel": false,
    "class_code": "TYPE 8",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220736"
+  },
+  {
+   "application": "ANDA216370",
+   "sponsor": "ALEMBIC",
+   "brand": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "ingredients": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "date": "2026-05-20",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216370"
   },
   {
    "application": "ANDA210329",
