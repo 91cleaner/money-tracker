@@ -1,0 +1,403 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T14:26Z",
+ "site": "https://91cleaner.github.io/money-tracker/cards.html",
+ "scoring": "score = base(0-100) * freshness; see scripts/build_briefing.py",
+ "top": [
+  {
+   "id": "insider",
+   "kind": "insider",
+   "icon": "●",
+   "score": 100.0,
+   "layout": "list",
+   "date": "2026-12-17",
+   "badge_ko": "내부자 워치",
+   "badge_en": "INSIDER WATCH",
+   "title_ko": "회사 높은 사람들이 이번 주 판 자기 회사 주식, 큰 순서로 5개",
+   "title_en": "Company bigwigs' own-stock sales this week: top 5 ",
+   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-17까지 7일",
+   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-17",
+   "rows": [
+    {
+     "label_ko": "StandardAero, Inc. · 큰 주주",
+     "label_en": "StandardAero, Inc. · 10% owner",
+     "value_ko": "~$452.5M",
+     "value_en": "~$452.5M",
+     "tone": "red",
+     "url": "https://www.sec.gov/Archives/edgar/data/2025410/000149315226056429/0001493152-26-056429-index.htm"
+    },
+    {
+     "label_ko": "Broadcom Inc. · 이사",
+     "label_en": "Broadcom Inc. · director",
+     "value_ko": "~$250.0M",
+     "value_en": "~$250.0M",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm"
+    },
+    {
+     "label_ko": "Arista Networks, Inc. · 큰 주주",
+     "label_en": "Arista Networks, Inc. · 10% owner",
+     "value_ko": "~$57.4M",
+     "value_en": "~$57.4M",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000334/0001596532-26-000334-index.htm"
+    },
+    {
+     "label_ko": "Workday, Inc. · 큰 주주",
+     "label_en": "Workday, Inc. · 10% owner",
+     "value_ko": "~$36.0M",
+     "value_en": "~$36.0M",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1327811/000093807126000075/0000938071-26-000075-index.htm"
+    },
+    {
+     "label_ko": "Palo Alto Networks Inc · 이사",
+     "label_en": "Palo Alto Networks Inc · director",
+     "value_ko": "~$20.7M",
+     "value_en": "~$20.7M",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/0001493152-26-057221-index.htm"
+    }
+   ],
+   "note_ko": "일부는 미리 예약해둔 판매 (10b5-1)예요. 판 이유는 알 수 없어요. 투자 조언 아님.",
+   "note_en": "Some are pre-scheduled sales (10b5-1). The reason for a sale is unknown. Not investment advice.",
+   "source_ko": "출처: 미 증권위원회(SEC) 임원 거래 기록 (Form 4)",
+   "source_en": "Source: SEC insider-trade records (Form 4)",
+   "source_url": "https://www.sec.gov/edgar/search/",
+   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $816.6M어치 팔았다는 기록 · 머니트래커",
+   "share_en": "5 company insiders' own-stock sales this week add up to about $816.6M on record · Money Tracker"
+  },
+  {
+   "id": "movers",
+   "kind": "movers",
+   "icon": "●",
+   "score": 100.0,
+   "layout": "list",
+   "date": "2026-12-17",
+   "badge_ko": "큰 움직임",
+   "badge_en": "BIG MOVERS",
+   "title_ko": "어제 가장 크게 움직인 회사들",
+   "title_en": "Companies that moved most at the last close",
+   "sub_ko": "2026-12-16 → 2026-12-17 마감 가격 비교 (우리가 지켜보는 회사 중)",
+   "sub_en": "Closing price 2026-12-16 → 2026-12-17 (among companies we track)",
+   "rows": [
+    {
+     "label_ko": "Credo Technology Group Holding Ltd",
+     "label_en": "Credo Technology Group Holding Ltd",
+     "value_ko": "+15.7%",
+     "value_en": "+15.7%",
+     "tone": "green",
+     "mark": "▲"
+    },
+    {
+     "label_ko": "Carmax Inc",
+     "label_en": "Carmax Inc",
+     "value_ko": "+13.9%",
+     "value_en": "+13.9%",
+     "tone": "green",
+     "mark": "▲"
+    },
+    {
+     "label_ko": "Allegro Microsystems, Inc.",
+     "label_en": "Allegro Microsystems, Inc.",
+     "value_ko": "+13.3%",
+     "value_en": "+13.3%",
+     "tone": "green",
+     "mark": "▲"
+    },
+    {
+     "label_ko": "Arm Holdings Plc",
+     "label_en": "Arm Holdings Plc",
+     "value_ko": "+12.8%",
+     "value_en": "+12.8%",
+     "tone": "green",
+     "mark": "▲"
+    },
+    {
+     "label_ko": "Robinhood Markets, Inc.",
+     "label_en": "Robinhood Markets, Inc.",
+     "value_ko": "+12.1%",
+     "value_en": "+12.1%",
+     "tone": "green",
+     "mark": "▲"
+    }
+   ],
+   "note_ko": "무슨 일이 있었는지만 보여줘요. 이유는 말하지 않아요. 투자 조언 아님.",
+   "note_en": "Shows what moved, not why. Not investment advice.",
+   "source_ko": "출처: 일별 마감 가격 기록",
+   "source_en": "Source: daily closing prices",
+   "source_url": "https://91cleaner.github.io/money-tracker/us.html",
+   "share_ko": "2026-12-17 마감 기준 가장 크게 움직인 회사: Credo Technology Group Holding Ltd +15.7% · 머니트래커",
+   "share_en": "Biggest mover at the 2026-12-17 close: Credo Technology Group Holding Ltd +15.7% · Money Tracker"
+  },
+  {
+   "id": "filings",
+   "kind": "filings",
+   "icon": "●",
+   "score": 56.0,
+   "layout": "list",
+   "date": "2026-12-17",
+   "badge_ko": "새 공시",
+   "badge_en": "NEW FILINGS",
+   "title_ko": "2026-12-17 회사들이 낸 '큰 소식' 신고서 4건",
+   "title_en": "4 'big news' notices companies filed on 2026-12-17",
+   "sub_ko": "큰 일이 생기면 바로 내는 서류 (8-K) 중 일부 · 우리가 지켜보는 회사",
+   "sub_en": "Some of the notices companies file right after big events (8-K) · companies we track",
+   "rows": [
+    {
+     "label_ko": "W.W. Grainger, Inc.",
+     "label_en": "W.W. Grainger, Inc.",
+     "value_ko": "임원·이사가 바뀜",
+     "value_en": "officer / director change",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000100/gww-20261215.htm"
+    },
+    {
+     "label_ko": "Hubspot Inc",
+     "label_en": "Hubspot Inc",
+     "value_ko": "임원·이사가 바뀜",
+     "value_en": "officer / director change",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526500224/hubs-20261112.htm"
+    },
+    {
+     "label_ko": "Vertex Pharmaceuticals Inc / Ma",
+     "label_en": "Vertex Pharmaceuticals Inc / Ma",
+     "value_ko": "임원·이사가 바뀜",
+     "value_en": "officer / director change",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000319/vrtx-20261215.htm"
+    },
+    {
+     "label_ko": "Essential Utilities, Inc.",
+     "label_en": "Essential Utilities, Inc.",
+     "value_ko": "큰 계약을 맺음",
+     "value_en": "material agreement",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/78128/000155278126000576/e26467_wtrg-8k.htm"
+    }
+   ],
+   "note_ko": "낸 목록 그대로예요. 해석은 없어요. 투자 조언 아님.",
+   "note_en": "Filing list as submitted. No interpretation. Not investment advice.",
+   "source_ko": "출처: 미 증권위원회(SEC) 8-K(회사 중요 사건 공시) 신고서",
+   "source_en": "Source: SEC 8-K notices (EDGAR)",
+   "source_url": "https://www.sec.gov/edgar/search/",
+   "share_ko": "2026-12-17 회사들이 낸 '큰 소식' 신고서 4건 · 머니트래커",
+   "share_en": "4 'big news' notices companies filed on 2026-12-17 · Money Tracker"
+  },
+  {
+   "id": "late",
+   "kind": "late",
+   "icon": "●",
+   "score": 34.0,
+   "layout": "list",
+   "date": "2026-12-15",
+   "badge_ko": "늦은 신고 클럽",
+   "badge_en": "LATE CLUB",
+   "title_ko": "미국 국회의원 주식 숙제 늦게 낸 사람들",
+   "title_en": "US lawmakers who handed in their stock homework late",
+   "sub_ko": "주식 숙제 제출 기한 (45일) · 우리는 월세 하루만 늦어도 연락 오는데 ",
+   "sub_en": "Stock-homework deadline (45 days) · We get a call if rent is 1 day late ",
+   "rows": [
+    {
+     "mark": "1.",
+     "label_ko": "Gilbert Cisneros 의원 · Accenture plc",
+     "label_en": "Rep. Gilbert Cisneros · Accenture plc",
+     "value_ko": "25일 걸림",
+     "value_en": "25 days",
+     "tone": "yellow",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
+    {
+     "mark": "2.",
+     "label_ko": "Gilbert Cisneros 의원 · Advanced Micro Devices Inc",
+     "label_en": "Rep. Gilbert Cisneros · Advanced Micro Devices Inc",
+     "value_ko": "25일 걸림",
+     "value_en": "25 days",
+     "tone": "yellow",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
+    {
+     "mark": "3.",
+     "label_ko": "Gilbert Cisneros 의원 · Alexandria Real Estate Equities, Inc.",
+     "label_en": "Rep. Gilbert Cisneros · Alexandria Real Estate Equities, Inc.",
+     "value_ko": "25일 걸림",
+     "value_en": "25 days",
+     "tone": "yellow",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    }
+   ],
+   "note_ko": "기록일 뿐 잘못의 증거가 아니에요. 투자 조언 아님.",
+   "note_en": "A record, not proof of wrongdoing. Not investment advice.",
+   "source_ko": "출처: 미 하원 사무처 주식 거래 신고서 (PTR) · 거래일→제출일",
+   "source_en": "Source: House Clerk stock-trade reports (PTR) · trade → filing",
+   "source_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+   "share_ko": "미국 국회의원 주식 숙제 늦게 낸 1위: Gilbert Cisneros 의원 25일 / 우리는 월세 하루만 늦어도 연락 오는데  · 머니트래커",
+   "share_en": "US lawmaker stock homework, latest hand-in #1: Rep. Gilbert Cisneros, 25 days / we get a call if rent is 1 day late  · Money Tracker"
+  }
+ ],
+ "cards": {
+  "late": {
+   "id": "late",
+   "kind": "late",
+   "icon": "●",
+   "score": 34.0,
+   "layout": "list",
+   "date": "2026-12-15",
+   "badge_ko": "늦은 신고 클럽",
+   "badge_en": "LATE CLUB",
+   "title_ko": "미국 국회의원 주식 숙제 늦게 낸 사람들",
+   "title_en": "US lawmakers who handed in their stock homework late",
+   "sub_ko": "주식 숙제 제출 기한 (45일) · 우리는 월세 하루만 늦어도 연락 오는데 ",
+   "sub_en": "Stock-homework deadline (45 days) · We get a call if rent is 1 day late ",
+   "rows": [
+    {
+     "mark": "1.",
+     "label_ko": "Gilbert Cisneros 의원 · Accenture plc",
+     "label_en": "Rep. Gilbert Cisneros · Accenture plc",
+     "value_ko": "25일 걸림",
+     "value_en": "25 days",
+     "tone": "yellow",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
+    {
+     "mark": "2.",
+     "label_ko": "Gilbert Cisneros 의원 · Advanced Micro Devices Inc",
+     "label_en": "Rep. Gilbert Cisneros · Advanced Micro Devices Inc",
+     "value_ko": "25일 걸림",
+     "value_en": "25 days",
+     "tone": "yellow",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
+    {
+     "mark": "3.",
+     "label_ko": "Gilbert Cisneros 의원 · Alexandria Real Estate Equities, Inc.",
+     "label_en": "Rep. Gilbert Cisneros · Alexandria Real Estate Equities, Inc.",
+     "value_ko": "25일 걸림",
+     "value_en": "25 days",
+     "tone": "yellow",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    }
+   ],
+   "note_ko": "기록일 뿐 잘못의 증거가 아니에요. 투자 조언 아님.",
+   "note_en": "A record, not proof of wrongdoing. Not investment advice.",
+   "source_ko": "출처: 미 하원 사무처 주식 거래 신고서 (PTR) · 거래일→제출일",
+   "source_en": "Source: House Clerk stock-trade reports (PTR) · trade → filing",
+   "source_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+   "share_ko": "미국 국회의원 주식 숙제 늦게 낸 1위: Gilbert Cisneros 의원 25일 / 우리는 월세 하루만 늦어도 연락 오는데  · 머니트래커",
+   "share_en": "US lawmaker stock homework, latest hand-in #1: Rep. Gilbert Cisneros, 25 days / we get a call if rent is 1 day late  · Money Tracker"
+  },
+  "insider": {
+   "id": "insider",
+   "kind": "insider",
+   "icon": "●",
+   "score": 100.0,
+   "layout": "list",
+   "date": "2026-12-17",
+   "badge_ko": "내부자 워치",
+   "badge_en": "INSIDER WATCH",
+   "title_ko": "회사 높은 사람들이 이번 주 판 자기 회사 주식, 큰 순서로 5개",
+   "title_en": "Company bigwigs' own-stock sales this week: top 5 ",
+   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-17까지 7일",
+   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-17",
+   "rows": [
+    {
+     "label_ko": "StandardAero, Inc. · 큰 주주",
+     "label_en": "StandardAero, Inc. · 10% owner",
+     "value_ko": "~$452.5M",
+     "value_en": "~$452.5M",
+     "tone": "red",
+     "url": "https://www.sec.gov/Archives/edgar/data/2025410/000149315226056429/0001493152-26-056429-index.htm"
+    },
+    {
+     "label_ko": "Broadcom Inc. · 이사",
+     "label_en": "Broadcom Inc. · director",
+     "value_ko": "~$250.0M",
+     "value_en": "~$250.0M",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm"
+    },
+    {
+     "label_ko": "Arista Networks, Inc. · 큰 주주",
+     "label_en": "Arista Networks, Inc. · 10% owner",
+     "value_ko": "~$57.4M",
+     "value_en": "~$57.4M",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000334/0001596532-26-000334-index.htm"
+    },
+    {
+     "label_ko": "Workday, Inc. · 큰 주주",
+     "label_en": "Workday, Inc. · 10% owner",
+     "value_ko": "~$36.0M",
+     "value_en": "~$36.0M",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1327811/000093807126000075/0000938071-26-000075-index.htm"
+    },
+    {
+     "label_ko": "Palo Alto Networks Inc · 이사",
+     "label_en": "Palo Alto Networks Inc · director",
+     "value_ko": "~$20.7M",
+     "value_en": "~$20.7M",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/0001493152-26-057221-index.htm"
+    }
+   ],
+   "note_ko": "일부는 미리 예약해둔 판매 (10b5-1)예요. 판 이유는 알 수 없어요. 투자 조언 아님.",
+   "note_en": "Some are pre-scheduled sales (10b5-1). The reason for a sale is unknown. Not investment advice.",
+   "source_ko": "출처: 미 증권위원회(SEC) 임원 거래 기록 (Form 4)",
+   "source_en": "Source: SEC insider-trade records (Form 4)",
+   "source_url": "https://www.sec.gov/edgar/search/",
+   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $816.6M어치 팔았다는 기록 · 머니트래커",
+   "share_en": "5 company insiders' own-stock sales this week add up to about $816.6M on record · Money Tracker"
+  },
+  "debt": {
+   "id": "debt",
+   "kind": "debt",
+   "icon": "●",
+   "score": 30.0,
+   "layout": "big",
+   "date": "2026-12-16",
+   "badge_ko": "국가 채무",
+   "badge_en": "NATIONAL DEBT",
+   "title_ko": "미국 정부가 지금까지 진 빚 (총 채무)",
+   "title_en": "How much the US government owes (total public debt)",
+   "big": {
+    "value": "$40,863,725,428,295",
+    "short_ko": "$40.86조",
+    "short_en": "$40.86 trillion"
+   },
+   "sub_ko": "2026-12-16 기준",
+   "sub_en": "As of 2026-12-16",
+   "rows": [
+    {
+     "label_ko": "1년 전 같은 날엔",
+     "label_en": "Same day last year",
+     "value_ko": "$38.40조",
+     "value_en": "$38.40 T",
+     "tone": "white"
+    },
+    {
+     "label_ko": "1년 사이 불어난 빚",
+     "label_en": "Debt added in one year",
+     "value_ko": "+$2.47조",
+     "value_en": "+$2.47 T",
+     "tone": "red"
+    },
+    {
+     "label_ko": "1초마다 늘어난 빚 (최근 30일 평균)",
+     "label_en": "Added every second (30-day avg)",
+     "value_ko": "+$77,665",
+     "value_en": "+$77,665",
+     "tone": "amber"
+    }
+   ],
+   "note_ko": "공식 집계 숫자예요. 앞으로 얼마가 될지는 말하지 않아요. 투자 조언 아님.",
+   "note_en": "Official reported figure. No forecast. Not investment advice.",
+   "source_ko": "출처: 미 재무부 재정 데이터 (FiscalData)",
+   "source_en": "Source: U.S. Treasury FiscalData",
+   "source_url": "https://fiscaldata.treasury.gov/",
+   "share_ko": "미국 정부가 지금까지 진 빚 $40.86조 (2026-12-16 기준) · 머니트래커",
+   "share_en": "How much the US government owes: $40.86 trillion (as of 2026-12-16) · Money Tracker"
+  }
+ }
+}
