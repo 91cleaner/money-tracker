@@ -2,11 +2,22 @@
  "source": "Federal Register API (BIS, USTR)",
  "source_url": "https://www.federalregister.gov/developers/documentation/api/v1",
  "note": "공식 고시 제목·날짜·원문 링크만 저장. china/entity_list/tariff 표시는 제목·요약의 단어로 자동 분류한 것이라 원문 확인 필요.",
- "collected_at": "2026-12-16T10:12:47.167Z",
+ "collected_at": "2026-12-20T01:54:25.859Z",
  "count": 400,
- "china_count": 67,
- "entity_list_count": 14,
+ "china_count": 66,
+ "entity_list_count": 13,
  "documents": [
+  {
+   "id": "2026-25903",
+   "date": "2026-12-21",
+   "type": "Rule",
+   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
+   "title": "Export Administration Regulations: Combined Space Reform (CSR)",
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+   "china": false,
+   "entity_list": false,
+   "tariff": false
+  },
   {
    "id": "2026-25552",
    "date": "2026-12-16",
@@ -3405,17 +3416,6 @@
    "china": false,
    "entity_list": false,
    "tariff": true
-  },
-  {
-   "id": "2024-29136",
-   "date": "2024-12-11",
-   "type": "Rule",
-   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
-   "title": "Additions to the Entity List",
-   "url": "https://www.federalregister.gov/documents/2024/12/11/2024-29136/additions-to-the-entity-list",
-   "china": true,
-   "entity_list": true,
-   "tariff": false
   },
   {
    "id": "2024-28559",
