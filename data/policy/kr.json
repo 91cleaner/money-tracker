@@ -1,10 +1,30 @@
 {
-"updated": "2026-12-20",
+"updated": "2026-12-21",
 "country": "kr",
 "source": "열린국회정보 open.assembly.go.kr 국회의원 발의법률안(22대) + 과학기술정보통신부 보도자료(공공데이터포털)",
 "source_url": "https://open.assembly.go.kr/portal/data/service/selectAPIServicePage.do/OOWY4R001216HX11439",
 "note": "항목별 src에 출처 표시. kind 없음=법안, kind=press=보도자료. 법안명·발의일·소관위원회·원문 링크만. 섹터 태그는 법안명 키워드 기준, 영향 단정 아님. 투자 조언 아님.",
 "items": [
+{
+"id": "msit:63fe0b3d22ac",
+"kind": "press",
+"t": "국가연구소, 미래연구센터, 기초연구실 등 미래에 도전하는 기초 연구거점을 강화한다",
+"d": "2026-12-21",
+"dept": "기초연구진흥과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188125",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": []
+},
+{
+"id": "msit:3c108185aba0",
+"kind": "press",
+"t": "피지컬 AI 얼라이언스, 민관 협력의 결실을 넘어 산업 현장 혁신 본격화",
+"d": "2026-12-21",
+"dept": "정보통신산업정책과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188123",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": []
+},
 {
 "id": "msit:c3d1d8cf1cfa",
 "kind": "press",
@@ -6048,30 +6068,6 @@
 "cmte": "정무위원회",
 "res": null,
 "u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_69853DFDEA824AA781E912BBD53A02&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_T2U6S0S8R1Z9Z1Y2Z0X9V1W5E2E6C9",
-"no": "2223586",
-"t": "지역 산업위기 대응 및 지역경제 회복을 위한 특별법 일부개정법률안",
-"d": "2026-12-04",
-"by": "김대식의원 등 10인",
-"cmte": "산업통상자원중소벤처기업위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_T2U6S0S8R1Z9Z1Y2Z0X9V1W5E2E6C9&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_527E45B0CB9B42BDBB5D2EFE00CFB0",
-"no": "2223585",
-"t": "지방재정법 일부개정법률안",
-"d": "2026-12-04",
-"by": "김영진의원 등 10인",
-"cmte": "행정안전위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_527E45B0CB9B42BDBB5D2EFE00CFB0&ageFrom=22&ageTo=22",
 "src": "국회 의안(열린국회정보)",
 "tags": []
 }
