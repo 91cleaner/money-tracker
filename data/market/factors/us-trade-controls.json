@@ -2,11 +2,33 @@
  "source": "Federal Register API (BIS, USTR)",
  "source_url": "https://www.federalregister.gov/developers/documentation/api/v1",
  "note": "공식 고시 제목·날짜·원문 링크만 저장. china/entity_list/tariff 표시는 제목·요약의 단어로 자동 분류한 것이라 원문 확인 필요.",
- "collected_at": "2026-12-20T01:54:25.859Z",
+ "collected_at": "2026-12-23T03:18:31.664Z",
  "count": 400,
- "china_count": 66,
- "entity_list_count": 13,
+ "china_count": 67,
+ "entity_list_count": 14,
  "documents": [
+  {
+   "id": "2026-26009",
+   "date": "2026-12-22",
+   "type": "Rule",
+   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
+   "title": "Additions and Revisions to the Entity List",
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+   "china": true,
+   "entity_list": true,
+   "tariff": false
+  },
+  {
+   "id": "2026-26073",
+   "date": "2026-12-22",
+   "type": "Rule",
+   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
+   "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+   "china": false,
+   "entity_list": false,
+   "tariff": false
+  },
   {
    "id": "2026-25903",
    "date": "2026-12-21",
@@ -3361,28 +3383,6 @@
    "china": true,
    "entity_list": false,
    "tariff": true
-  },
-  {
-   "id": "2024-29186",
-   "date": "2024-12-13",
-   "type": "Notice",
-   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
-   "title": "Order Renewing Temporary Denial of Export Privileges; Nordwind Airlines, Leningradskaya Str., Building 25, Office 27. 28, Moscow Region, Khimki City, 141402, Russia",
-   "url": "https://www.federalregister.gov/documents/2024/12/13/2024-29186/order-renewing-temporary-denial-of-export-privileges-nordwind-airlines-leningradskaya-str-building",
-   "china": false,
-   "entity_list": false,
-   "tariff": false
-  },
-  {
-   "id": "2024-29187",
-   "date": "2024-12-13",
-   "type": "Notice",
-   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
-   "title": "Order Renewing Temporary Denial of Export Privileges: Siberian Airlinesd/b/a S7 Airlines",
-   "url": "https://www.federalregister.gov/documents/2024/12/13/2024-29187/order-renewing-temporary-denial-of-export-privileges-siberian-airlinesdba-s7-airlines",
-   "china": false,
-   "entity_list": false,
-   "tariff": false
   },
   {
    "id": "2024-29422",
