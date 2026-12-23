@@ -1,6 +1,6 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T15:19Z",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T15:14Z",
  "site": "https://91cleaner.github.io/money-tracker/cards.html",
  "scoring": "score = base(0-100) * freshness; see scripts/build_briefing.py",
  "top": [
@@ -10,13 +10,13 @@
    "icon": "●",
    "score": 100.0,
    "layout": "list",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "badge_ko": "내부자 워치",
    "badge_en": "INSIDER WATCH",
    "title_ko": "회사 높은 사람들이 이번 주 판 자기 회사 주식, 큰 순서로 5개",
    "title_en": "Company bigwigs' own-stock sales this week: top 5 ",
-   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-21까지 7일",
-   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-21",
+   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-22까지 7일",
+   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-22",
    "rows": [
     {
      "label_ko": "Broadcom Inc. · 이사",
@@ -73,51 +73,51 @@
    "icon": "●",
    "score": 100.0,
    "layout": "list",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "badge_ko": "큰 움직임",
    "badge_en": "BIG MOVERS",
    "title_ko": "어제 가장 크게 움직인 회사들",
    "title_en": "Companies that moved most at the last close",
-   "sub_ko": "2026-12-18 → 2026-12-21 마감 가격 비교 (우리가 지켜보는 회사 중)",
-   "sub_en": "Closing price 2026-12-18 → 2026-12-21 (among companies we track)",
+   "sub_ko": "2026-12-21 → 2026-12-22 마감 가격 비교 (우리가 지켜보는 회사 중)",
+   "sub_en": "Closing price 2026-12-21 → 2026-12-22 (among companies we track)",
    "rows": [
     {
-     "label_ko": "Vuzix Corp",
-     "label_en": "Vuzix Corp",
-     "value_ko": "+18.9%",
-     "value_en": "+18.9%",
-     "tone": "green",
-     "mark": "▲"
-    },
-    {
-     "label_ko": "Genprex, Inc.",
-     "label_en": "Genprex, Inc.",
-     "value_ko": "-16.5%",
-     "value_en": "-16.5%",
+     "label_ko": "Cadence Design Systems Inc",
+     "label_en": "Cadence Design Systems Inc",
+     "value_ko": "-13.9%",
+     "value_en": "-13.9%",
      "tone": "red",
      "mark": "▼"
     },
     {
-     "label_ko": "Full House Resorts Inc",
-     "label_en": "Full House Resorts Inc",
-     "value_ko": "-13.6%",
-     "value_en": "-13.6%",
+     "label_ko": "Coherent Corp.",
+     "label_en": "Coherent Corp.",
+     "value_ko": "-12.6%",
+     "value_en": "-12.6%",
      "tone": "red",
      "mark": "▼"
     },
     {
-     "label_ko": "Vita Coco Company, Inc.",
-     "label_en": "Vita Coco Company, Inc.",
+     "label_ko": "Fmc Corp",
+     "label_en": "Fmc Corp",
      "value_ko": "-12.3%",
      "value_en": "-12.3%",
      "tone": "red",
      "mark": "▼"
     },
     {
-     "label_ko": "e.l.f. Beauty, Inc.",
-     "label_en": "e.l.f. Beauty, Inc.",
-     "value_ko": "-9.4%",
-     "value_en": "-9.4%",
+     "label_ko": "Synopsys Inc",
+     "label_en": "Synopsys Inc",
+     "value_ko": "-10.7%",
+     "value_en": "-10.7%",
+     "tone": "red",
+     "mark": "▼"
+    },
+    {
+     "label_ko": "Glass House Brands Inc.",
+     "label_en": "Glass House Brands Inc.",
+     "value_ko": "-10.3%",
+     "value_en": "-10.3%",
      "tone": "red",
      "mark": "▼"
     }
@@ -127,62 +127,112 @@
    "source_ko": "출처: 일별 마감 가격 기록",
    "source_en": "Source: daily closing prices",
    "source_url": "https://91cleaner.github.io/money-tracker/us.html",
-   "share_ko": "2026-12-21 마감 기준 가장 크게 움직인 회사: Vuzix Corp +18.9% · 머니트래커",
-   "share_en": "Biggest mover at the 2026-12-21 close: Vuzix Corp +18.9% · Money Tracker"
+   "share_ko": "2026-12-22 마감 기준 가장 크게 움직인 회사: Cadence Design Systems Inc -13.9% · 머니트래커",
+   "share_en": "Biggest mover at the 2026-12-22 close: Cadence Design Systems Inc -13.9% · Money Tracker"
+  },
+  {
+   "id": "late",
+   "kind": "late",
+   "icon": "●",
+   "score": 72.0,
+   "layout": "list",
+   "date": "2026-12-21",
+   "badge_ko": "늦은 신고 클럽",
+   "badge_en": "LATE CLUB",
+   "title_ko": "미국 국회의원 주식 숙제 늦게 낸 사람들",
+   "title_en": "US lawmakers who handed in their stock homework late",
+   "sub_ko": "주식 숙제 제출 기한 (45일) · 우리는 월세 하루만 늦어도 연락 오는데 ",
+   "sub_en": "Stock-homework deadline (45 days) · We get a call if rent is 1 day late ",
+   "rows": [
+    {
+     "mark": "1.",
+     "label_ko": "Jared Moskowitz 의원 · Alphabet Inc.",
+     "label_en": "Rep. Jared Moskowitz · Alphabet Inc.",
+     "value_ko": "45일 걸림",
+     "value_en": "45 days",
+     "tone": "amber",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf"
+    },
+    {
+     "mark": "2.",
+     "label_ko": "Jared Moskowitz 의원 · Applied Materials Inc",
+     "label_en": "Rep. Jared Moskowitz · Applied Materials Inc",
+     "value_ko": "31일 걸림",
+     "value_en": "31 days",
+     "tone": "amber",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf"
+    },
+    {
+     "mark": "3.",
+     "label_ko": "Jared Moskowitz 의원 · Caseys General Stores Inc",
+     "label_en": "Rep. Jared Moskowitz · Caseys General Stores Inc",
+     "value_ko": "31일 걸림",
+     "value_en": "31 days",
+     "tone": "amber",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf"
+    }
+   ],
+   "note_ko": "기록일 뿐 잘못의 증거가 아니에요. 투자 조언 아님.",
+   "note_en": "A record, not proof of wrongdoing. Not investment advice.",
+   "source_ko": "출처: 미 하원 사무처 주식 거래 신고서 (PTR) · 거래일→제출일",
+   "source_en": "Source: House Clerk stock-trade reports (PTR) · trade → filing",
+   "source_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+   "share_ko": "미국 국회의원 주식 숙제 늦게 낸 1위: Jared Moskowitz 의원 45일 / 우리는 월세 하루만 늦어도 연락 오는데  · 머니트래커",
+   "share_en": "US lawmaker stock homework, latest hand-in #1: Rep. Jared Moskowitz, 45 days / we get a call if rent is 1 day late  · Money Tracker"
   },
   {
    "id": "filings",
    "kind": "filings",
    "icon": "●",
-   "score": 80.0,
+   "score": 72.0,
    "layout": "list",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "badge_ko": "새 공시",
    "badge_en": "NEW FILINGS",
-   "title_ko": "2026-12-21 회사들이 낸 '큰 소식' 신고서 11건",
-   "title_en": "11 'big news' notices companies filed on 2026-12-21",
+   "title_ko": "2026-12-22 회사들이 낸 '큰 소식' 신고서 8건",
+   "title_en": "8 'big news' notices companies filed on 2026-12-22",
    "sub_ko": "큰 일이 생기면 바로 내는 서류 (8-K) 중 일부 · 우리가 지켜보는 회사",
    "sub_en": "Some of the notices companies file right after big events (8-K) · companies we track",
    "rows": [
     {
-     "label_ko": "Alkermes plc.",
-     "label_en": "Alkermes plc.",
+     "label_ko": "Alliancebernstein Holding L.P.",
+     "label_en": "Alliancebernstein Holding L.P.",
      "value_ko": "임원·이사가 바뀜",
      "value_en": "officer / director change",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526505294/alks-20261215.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/825313/000082531326000093/ab-20261217.htm"
     },
     {
-     "label_ko": "Corpay, Inc.",
-     "label_en": "Corpay, Inc.",
+     "label_ko": "Fortune Brands Innovations, Inc.",
+     "label_en": "Fortune Brands Innovations, Inc.",
      "value_ko": "임원·이사가 바뀜",
      "value_en": "officer / director change",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/1175454/000117545426000071/flt-20261221.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1519751/000119312526506225/fbin-20261221.htm"
     },
     {
-     "label_ko": "Fidelity National Information Services, Inc.",
-     "label_en": "Fidelity National Information Services, Inc.",
+     "label_ko": "Mastec Inc",
+     "label_en": "Mastec Inc",
      "value_ko": "임원·이사가 바뀜",
      "value_en": "officer / director change",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/1136893/000113689326000066/fis-20261217.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/15615/000119312526507024/d156616d8k.htm"
     },
     {
-     "label_ko": "International Flavors & Fragrances Inc",
-     "label_en": "International Flavors & Fragrances Inc",
+     "label_ko": "Neogenomics Inc",
+     "label_en": "Neogenomics Inc",
      "value_ko": "임원·이사가 바뀜",
      "value_en": "officer / director change",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/51253/000114036126049057/ef20088301_8k.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1077183/000162828026080873/neo-20261221.htm"
     },
     {
-     "label_ko": "United Airlines Holdings, Inc.",
-     "label_en": "United Airlines Holdings, Inc.",
+     "label_ko": "Option Care Health, Inc.",
+     "label_en": "Option Care Health, Inc.",
      "value_ko": "임원·이사가 바뀜",
      "value_en": "officer / director change",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/100517/000110465926139611/tm2632237d1_8k.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1014739/000110465926140090/tm2632557d1_8k.htm"
     }
    ],
    "note_ko": "낸 목록 그대로예요. 해석은 없어요. 투자 조언 아님.",
@@ -190,8 +240,8 @@
    "source_ko": "출처: 미 증권위원회(SEC) 8-K(회사 중요 사건 공시) 신고서",
    "source_en": "Source: SEC 8-K notices (EDGAR)",
    "source_url": "https://www.sec.gov/edgar/search/",
-   "share_ko": "2026-12-21 회사들이 낸 '큰 소식' 신고서 11건 · 머니트래커",
-   "share_en": "11 'big news' notices companies filed on 2026-12-21 · Money Tracker"
+   "share_ko": "2026-12-22 회사들이 낸 '큰 소식' 신고서 8건 · 머니트래커",
+   "share_en": "8 'big news' notices companies filed on 2026-12-22 · Money Tracker"
   },
   {
    "id": "president-adjusting-imports-of-anthracite-coal-int",
@@ -255,9 +305,9 @@
    "id": "late",
    "kind": "late",
    "icon": "●",
-   "score": 7.8,
+   "score": 72.0,
    "layout": "list",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "badge_ko": "늦은 신고 클럽",
    "badge_en": "LATE CLUB",
    "title_ko": "미국 국회의원 주식 숙제 늦게 낸 사람들",
@@ -267,30 +317,30 @@
    "rows": [
     {
      "mark": "1.",
-     "label_ko": "Dan Newhouse 의원 · Accenture plc",
-     "label_en": "Rep. Dan Newhouse · Accenture plc",
-     "value_ko": "7일 걸림",
-     "value_en": "7 days",
-     "tone": "yellow",
-     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+     "label_ko": "Jared Moskowitz 의원 · Alphabet Inc.",
+     "label_en": "Rep. Jared Moskowitz · Alphabet Inc.",
+     "value_ko": "45일 걸림",
+     "value_en": "45 days",
+     "tone": "amber",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf"
     },
     {
      "mark": "2.",
-     "label_ko": "Dan Newhouse 의원 · Advanced Energy Industries Inc",
-     "label_en": "Rep. Dan Newhouse · Advanced Energy Industries Inc",
-     "value_ko": "7일 걸림",
-     "value_en": "7 days",
-     "tone": "yellow",
-     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+     "label_ko": "Jared Moskowitz 의원 · Applied Materials Inc",
+     "label_en": "Rep. Jared Moskowitz · Applied Materials Inc",
+     "value_ko": "31일 걸림",
+     "value_en": "31 days",
+     "tone": "amber",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf"
     },
     {
      "mark": "3.",
-     "label_ko": "Dan Newhouse 의원 · Advanced Micro Devices Inc",
-     "label_en": "Rep. Dan Newhouse · Advanced Micro Devices Inc",
-     "value_ko": "7일 걸림",
-     "value_en": "7 days",
-     "tone": "yellow",
-     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+     "label_ko": "Jared Moskowitz 의원 · Caseys General Stores Inc",
+     "label_en": "Rep. Jared Moskowitz · Caseys General Stores Inc",
+     "value_ko": "31일 걸림",
+     "value_en": "31 days",
+     "tone": "amber",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf"
     }
    ],
    "note_ko": "기록일 뿐 잘못의 증거가 아니에요. 투자 조언 아님.",
@@ -298,8 +348,8 @@
    "source_ko": "출처: 미 하원 사무처 주식 거래 신고서 (PTR) · 거래일→제출일",
    "source_en": "Source: House Clerk stock-trade reports (PTR) · trade → filing",
    "source_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
-   "share_ko": "미국 국회의원 주식 숙제 늦게 낸 1위: Dan Newhouse 의원 7일 / 우리는 월세 하루만 늦어도 연락 오는데  · 머니트래커",
-   "share_en": "US lawmaker stock homework, latest hand-in #1: Rep. Dan Newhouse, 7 days / we get a call if rent is 1 day late  · Money Tracker"
+   "share_ko": "미국 국회의원 주식 숙제 늦게 낸 1위: Jared Moskowitz 의원 45일 / 우리는 월세 하루만 늦어도 연락 오는데  · 머니트래커",
+   "share_en": "US lawmaker stock homework, latest hand-in #1: Rep. Jared Moskowitz, 45 days / we get a call if rent is 1 day late  · Money Tracker"
   },
   "president": {
    "id": "president-adjusting-imports-of-anthracite-coal-int",
@@ -363,13 +413,13 @@
    "icon": "●",
    "score": 100.0,
    "layout": "list",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "badge_ko": "내부자 워치",
    "badge_en": "INSIDER WATCH",
    "title_ko": "회사 높은 사람들이 이번 주 판 자기 회사 주식, 큰 순서로 5개",
    "title_en": "Company bigwigs' own-stock sales this week: top 5 ",
-   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-21까지 7일",
-   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-21",
+   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-22까지 7일",
+   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-22",
    "rows": [
     {
      "label_ko": "Broadcom Inc. · 이사",
@@ -424,20 +474,20 @@
    "id": "debt",
    "kind": "debt",
    "icon": "●",
-   "score": 21.0,
+   "score": 30.0,
    "layout": "big",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "badge_ko": "국가 채무",
    "badge_en": "NATIONAL DEBT",
    "title_ko": "미국 정부가 지금까지 진 빚 (총 채무)",
    "title_en": "How much the US government owes (total public debt)",
    "big": {
-    "value": "$40,858,694,366,824",
-    "short_ko": "$40.86조",
-    "short_en": "$40.86 trillion"
+    "value": "$40,866,811,799,353",
+    "short_ko": "$40.87조",
+    "short_en": "$40.87 trillion"
    },
-   "sub_ko": "2026-12-18 기준",
-   "sub_en": "As of 2026-12-18",
+   "sub_ko": "2026-12-21 기준",
+   "sub_en": "As of 2026-12-21",
    "rows": [
     {
      "label_ko": "1년 전 같은 날엔",
@@ -449,15 +499,15 @@
     {
      "label_ko": "1년 사이 불어난 빚",
      "label_en": "Debt added in one year",
-     "value_ko": "+$2.48조",
-     "value_en": "+$2.48 T",
+     "value_ko": "+$2.49조",
+     "value_en": "+$2.49 T",
      "tone": "red"
     },
     {
      "label_ko": "1초마다 늘어난 빚 (최근 30일 평균)",
      "label_en": "Added every second (30-day avg)",
-     "value_ko": "+$64,786",
-     "value_en": "+$64,786",
+     "value_ko": "+$57,646",
+     "value_en": "+$57,646",
      "tone": "amber"
     }
    ],
@@ -466,8 +516,8 @@
    "source_ko": "출처: 미 재무부 재정 데이터 (FiscalData)",
    "source_en": "Source: U.S. Treasury FiscalData",
    "source_url": "https://fiscaldata.treasury.gov/",
-   "share_ko": "미국 정부가 지금까지 진 빚 $40.86조 (2026-12-18 기준) · 머니트래커",
-   "share_en": "How much the US government owes: $40.86 trillion (as of 2026-12-18) · Money Tracker"
+   "share_ko": "미국 정부가 지금까지 진 빚 $40.87조 (2026-12-21 기준) · 머니트래커",
+   "share_en": "How much the US government owes: $40.87 trillion (as of 2026-12-21) · Money Tracker"
   }
  }
 }
