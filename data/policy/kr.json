@@ -1,10 +1,52 @@
 {
-"updated": "2026-12-27",
+"updated": "2026-12-28",
 "country": "kr",
 "source": "열린국회정보 open.assembly.go.kr 국회의원 발의법률안(22대) + 과학기술정보통신부 보도자료(공공데이터포털)",
 "source_url": "https://open.assembly.go.kr/portal/data/service/selectAPIServicePage.do/OOWY4R001216HX11439",
 "note": "항목별 src에 출처 표시. kind 없음=법안, kind=press=보도자료. 법안명·발의일·소관위원회·원문 링크만. 섹터 태그는 법안명 키워드 기준, 영향 단정 아님. 투자 조언 아님.",
 "items": [
+{
+"id": "msit:c4bcea326dc4",
+"kind": "press",
+"t": "｢제16회 원자력 안전 및 진흥의 날｣ 기념행사 개최",
+"d": "2026-12-28",
+"dept": "원자력연구개발과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188154",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": [
+"energy"
+]
+},
+{
+"id": "msit:a990b03a53cc",
+"kind": "press",
+"t": "국립전파연구원 오정택 정보운영과장  제12회 대한민국 공무원상(근정포장) 수상",
+"d": "2026-12-28",
+"dept": "국립전파연구원 지원과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188155",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": []
+},
+{
+"id": "msit:f27a187fd958",
+"kind": "press",
+"t": "모두아이 성장 기록 ①",
+"d": "2026-12-28",
+"dept": "인공지능정책기획과",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188156",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": []
+},
+{
+"id": "msit:56cac5e57419",
+"kind": "press",
+"t": "과학기술원 부설 과학영재학교 지정·전환 대상 4개 학교 최종 선정",
+"d": "2026-12-28",
+"dept": "과학영재지원팀",
+"u": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188157",
+"src": "과학기술정보통신부 보도자료(공공데이터포털)",
+"tags": []
+},
 {
 "id": "msit:b17d26b989df",
 "kind": "press",
@@ -6025,54 +6067,6 @@
 "cmte": "법제사법위원회",
 "res": null,
 "u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_686A57AE67FC496DB64ACAB98C066E&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_43F38158A1764C2B91E77ACF5F3B54",
-"no": "2223932",
-"t": "법원조직법 일부개정법률안",
-"d": "2026-12-14",
-"by": "김형연의원 등 12인",
-"cmte": "법제사법위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_43F38158A1764C2B91E77ACF5F3B54&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_046A6B9CB50F40908C8613185E5763",
-"no": "2223931",
-"t": "지진·지진해일·화산의 관측 및 경보에 관한 법률 일부개정법률안",
-"d": "2026-12-14",
-"by": "안호영의원 등 10인",
-"cmte": "기후에너지환경노동위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_046A6B9CB50F40908C8613185E5763&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_2998F97FCD9D4DD8B5A5D464FE63D0",
-"no": "2223930",
-"t": "지진·화산재해대책법 일부개정법률안",
-"d": "2026-12-14",
-"by": "안호영의원 등 10인",
-"cmte": "행정안전위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_2998F97FCD9D4DD8B5A5D464FE63D0&ageFrom=22&ageTo=22",
-"src": "국회 의안(열린국회정보)",
-"tags": []
-},
-{
-"id": "PRC_D3EEB50A217B4BE4A576602968E314",
-"no": "2223929",
-"t": "형법 일부개정법률안",
-"d": "2026-12-14",
-"by": "서영교의원 등 10인",
-"cmte": "법제사법위원회",
-"res": null,
-"u": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D3EEB50A217B4BE4A576602968E314&ageFrom=22&ageTo=22",
 "src": "국회 의안(열린국회정보)",
 "tags": []
 }
