@@ -651,11 +651,11 @@
      "trade_date": "2026-04-09",
      "filed": "2026-05-08",
      "trade_url": "https://efdsearch.senate.gov/search/view/ptr/f148dc2e-d440-4759-be4d-f000c1cd6e89/",
-     "event": "8-K: earnings results",
+     "event": "8-K: acquisition or sale completed, executive or director change, item 5.03, Reg FD disclosure",
      "event_kind": "8-K",
-     "event_date": "2026-05-05",
-     "event_url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312526206689/d947371d8k.htm",
-     "days_before": 26
+     "event_date": "2026-05-07",
+     "event_url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312526211971/d799973d8k.htm",
+     "days_before": 28
     }
    ]
   },
@@ -16083,9 +16083,9 @@
      "trade_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
      "event": "8-K: other event",
      "event_kind": "8-K",
-     "event_date": "2026-12-08",
-     "event_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000277/nws-20261207.htm",
-     "days_before": 18
+     "event_date": "2026-12-09",
+     "event_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000278/nws-20261208.htm",
+     "days_before": 19
     }
    ]
   },
@@ -17739,9 +17739,9 @@
    ]
   },
   "WDAY": {
-   "n": 109,
+   "n": 100,
    "n_ptr": 6,
-   "n_form4": 103,
+   "n_form4": 94,
    "matches": [
     {
      "src": "House PTR",
@@ -21976,9 +21976,9 @@
    ]
   },
   "META": {
-   "n": 116,
+   "n": 111,
    "n_ptr": 27,
-   "n_form4": 89,
+   "n_form4": 84,
    "matches": [
     {
      "src": "SEC Form 4",
@@ -51212,26 +51212,10 @@
    ]
   },
   "ORCL": {
-   "n": 12,
+   "n": 11,
    "n_ptr": 10,
-   "n_form4": 2,
+   "n_form4": 1,
    "matches": [
-    {
-     "src": "SEC Form 4",
-     "who": "RUSCKOWSKI STEPHEN H",
-     "role": "director",
-     "side": "buy",
-     "amount": "25,000 shares at $139.35 (about $3,483,800)",
-     "plan": false,
-     "trade_date": "2026-09-29",
-     "filed": "2026-10-01",
-     "trade_url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000099/0001341439-26-000099-index.htm",
-     "event": "8-K: Reg FD disclosure",
-     "event_kind": "8-K",
-     "event_date": "2026-10-28",
-     "event_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm",
-     "days_before": 29
-    },
     {
      "src": "House PTR",
      "who": "Harriet Hageman",
