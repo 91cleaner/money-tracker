@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-29",
  "source": "USAspending.gov API v2 (assistance: grants 02-05, loans 07-08)",
  "source_url": "https://api.usaspending.gov/",
  "period": [
   "2024-10-01",
-  "2026-12-15"
+  "2026-12-29"
  ],
  "note": "Obligations, not payments. Exact recipient-name match after removing legal suffixes; subsidiaries under other names are not included. Loans: obligated amount (subsidy cost) shown; face value kept separately.",
  "checked": 250,
@@ -20,14 +20,14 @@
     "EDHQH5AXXQZ5",
     "U5MRJDKCL1D7"
    ],
-   "grants_usd": 45733422.37,
+   "grants_usd": 47233422.37,
    "loans_usd": 0.0,
    "awards": [
     {
      "type": "grant",
      "id": "80NSSC26M0008",
      "date": "2025-07-01",
-     "usd": 2000000.0,
+     "usd": 3500000.0,
      "loan_face_usd": null,
      "agency": "National Aeronautics and Space Administration",
      "desc": "THE PROPOSED COLLABORATIVE AGREEMENT BETWEEN NASA AND IBM FOCUSES ON ADVANCING ARTIFICIAL INTELLIGENCE (AI) AND COMPUTING PARADIGMS IN SUPPO",
@@ -216,14 +216,14 @@
     "LAJJQWA1PF31",
     "MF2LE5RK6L84"
    ],
-   "grants_usd": 100898169.74,
+   "grants_usd": 101139244.72,
    "loans_usd": 0.0,
    "awards": [
     {
      "type": "grant",
      "id": "W56KGU262A106",
      "date": "2026-09-21",
-     "usd": 282170.43,
+     "usd": 519245.41,
      "loan_face_usd": null,
      "agency": "Department of Defense",
      "desc": "TO SUPPORT DOW OSBP IN THE MENTOR PROTEGE PROGRAM (MPP) TO HELP SMALL BUSINESSES AND NEW ENTRANTS DEVELOP DIVERSE SOLUTIONS TO SOME OF THE G",
@@ -293,7 +293,7 @@
      "type": "grant",
      "id": "80NSSC22M0152",
      "date": "2022-06-01",
-     "usd": 55288250.54,
+     "usd": 55292250.54,
      "loan_face_usd": null,
      "agency": "National Aeronautics and Space Administration",
      "desc": "1. P1.TPC.IMP: THERMOPLASTICS - INTEGRATED MASTER SCHEDULE & PLAN DEVELOPMENT  2. RESIN INFUSION - INTEGRATED MASTER SCHEDULE & PLAN DEVELOP",
