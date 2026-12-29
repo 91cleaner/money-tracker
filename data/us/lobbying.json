@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-29",
  "source": "Lobbying Disclosure Act filings (lda.gov API v1)",
  "source_url": "https://lda.gov/api/",
  "note": "데이터상 의뢰인 이름이 회사명으로 시작하는 공시만 합산. 외부 로비회사 보고는 수입(income), 자체 로비는 지출(expenses). 법안 번호는 활동 설명에서 자동 추출(회기 미표기) — 원문 확인 필요. 로비스트 개인 이름 미저장.",
@@ -9,14 +9,12 @@
  ],
  "checked": 150,
  "matched": 116,
- "errors": [
-  "MSFT"
- ],
+ "errors": [],
  "companies": {
   "MSFT": {
    "query": "MICROSOFT",
-   "filings": 113,
-   "total_usd": 16435000.0,
+   "filings": 148,
+   "total_usd": 23225000.0,
    "by_quarter": {
     "2025-1A": 25000.0,
     "2025-1T": 180000.0,
@@ -28,33 +26,34 @@
     "2025-RR": 0.0,
     "2026-1T": 20000.0,
     "2026-Q1": 3252500.0,
-    "2026-Q2": 220000.0,
+    "2026-Q2": 3650000.0,
+    "2026-Q3": 3360000.0,
     "2026-RR": 0.0
    },
    "top_issues": [
     [
      "Computer Industry",
-     46
+     60
     ],
     [
      "Science/Technology",
-     36
+     47
     ],
     [
      "Telecommunications",
-     35
+     46
     ],
     [
      "Taxation/Internal Revenue Code",
-     24
+     32
     ],
     [
      "Labor Issues/Antitrust/Workplace",
-     21
+     29
     ],
     [
      "Budget/Appropriations",
-     21
+     28
     ]
    ],
    "bills_mentioned": [
@@ -67,44 +66,44 @@
      12
     ],
     [
+     "S 4784",
+     12
+    ],
+    [
+     "S 3982",
+     11
+    ],
+    [
      "HR 3838",
      10
+    ],
+    [
+     "HR 8800",
+     10
+    ],
+    [
+     "HR 1",
+     9
     ],
     [
      "S 2572",
      9
     ],
     [
-     "HR 1",
-     7
+     "S 3663",
+     9
+    ],
+    [
+     "S 1748",
+     8
+    ],
+    [
+     "S 1367",
+     8
     ],
     [
      "S 278",
-     5
-    ],
-    [
-     "HR 33",
-     5
-    ],
-    [
-     "S 199",
-     5
-    ],
-    [
-     "HR 1027",
-     5
-    ],
-    [
-     "HR 866",
-     5
-    ],
-    [
-     "S 244",
-     5
-    ],
-    [
-     "HR 1990",
-     4
+     7
     ]
    ],
    "source_url": "https://lda.gov/filings/public/filing/search/?client=MICROSOFT"
@@ -1571,7 +1570,7 @@
   },
   "NFLX": {
    "query": "NETFLIX",
-   "filings": 57,
+   "filings": 58,
    "total_usd": 8740000.0,
    "by_quarter": {
     "2025-4T": 50000.0,
@@ -1584,6 +1583,7 @@
     "2026-Q1": 2000000.0,
     "2026-Q2": 1430000.0,
     "2026-Q3": 1390000.0,
+    "2026-RA": 0.0,
     "2026-RR": 0.0
    },
    "top_issues": [
@@ -1597,11 +1597,11 @@
     ],
     [
      "Taxation/Internal Revenue Code",
-     16
+     17
     ],
     [
      "Consumer Issues/Safety/Products",
-     16
+     17
     ],
     [
      "Trade (domestic/foreign)",
@@ -1613,6 +1613,10 @@
     ]
    ],
    "bills_mentioned": [
+    [
+     "HR 775",
+     3
+    ],
     [
      "S 2153",
      1
@@ -1627,10 +1631,6 @@
     ],
     [
      "S 5552",
-     1
-    ],
-    [
-     "HR 775",
      1
     ],
     [
@@ -2109,7 +2109,7 @@
   },
   "ETN": {
    "query": "EATON",
-   "filings": 29,
+   "filings": 30,
    "total_usd": 2995000.0,
    "by_quarter": {
     "2025-4T": 40000.0,
@@ -2125,7 +2125,7 @@
    "top_issues": [
     [
      "Budget/Appropriations",
-     25
+     26
     ],
     [
      "Energy/Nuclear",
@@ -2236,8 +2236,8 @@
   },
   "T": {
    "query": "AT&T",
-   "filings": 161,
-   "total_usd": 25432500.0,
+   "filings": 162,
+   "total_usd": 25512500.0,
    "by_quarter": {
     "2025-1@": 0.0,
     "2025-1A": 10000.0,
@@ -2248,6 +2248,7 @@
     "2025-Q4": 3805000.0,
     "2025-RR": 0.0,
     "2026-1T": 10000.0,
+    "2026-4T": 80000.0,
     "2026-Q1": 4107500.0,
     "2026-Q2": 3567500.0,
     "2026-Q3": 3577500.0,
@@ -2256,7 +2257,7 @@
    "top_issues": [
     [
      "Telecommunications",
-     141
+     142
     ],
     [
      "Taxation/Internal Revenue Code",
@@ -2282,7 +2283,7 @@
    "bills_mentioned": [
     [
      "HR 7386",
-     17
+     18
     ],
     [
      "HR 651",
@@ -3236,8 +3237,8 @@
   },
   "VZ": {
    "query": "VERIZON COMMUNICATIONS",
-   "filings": 136,
-   "total_usd": 27625000.0,
+   "filings": 137,
+   "total_usd": 27665000.0,
    "by_quarter": {
     "2025-1T": 0.0,
     "2025-4T": 30000.0,
@@ -3247,6 +3248,7 @@
     "2025-Q4": 4255000.0,
     "2025-RR": 0.0,
     "2026-2T": 0.0,
+    "2026-4T": 40000.0,
     "2026-Q1": 4355000.0,
     "2026-Q2": 3855000.0,
     "2026-Q3": 3645000.0,
@@ -3255,7 +3257,7 @@
    "top_issues": [
     [
      "Telecommunications",
-     120
+     121
     ],
     [
      "Taxation/Internal Revenue Code",
@@ -4217,8 +4219,8 @@
   },
   "AMGN": {
    "query": "AMGEN",
-   "filings": 198,
-   "total_usd": 32845000.0,
+   "filings": 199,
+   "total_usd": 32895000.0,
    "by_quarter": {
     "2025-2A": 2580000.0,
     "2025-Q1": 4766500.0,
@@ -4228,6 +4230,7 @@
     "2025-RR": 0.0,
     "2026-1T": 0.0,
     "2026-2T": 5000.0,
+    "2026-4T": 50000.0,
     "2026-Q1": 3924000.0,
     "2026-Q2": 3654000.0,
     "2026-Q3": 4390000.0,
@@ -4240,11 +4243,11 @@
     ],
     [
      "Medicare/Medicaid",
-     96
+     97
     ],
     [
      "Taxation/Internal Revenue Code",
-     60
+     61
     ],
     [
      "Copyright/Patent/Trademark",
