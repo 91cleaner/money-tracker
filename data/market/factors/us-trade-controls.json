@@ -2,11 +2,22 @@
  "source": "Federal Register API (BIS, USTR)",
  "source_url": "https://www.federalregister.gov/developers/documentation/api/v1",
  "note": "공식 고시 제목·날짜·원문 링크만 저장. china/entity_list/tariff 표시는 제목·요약의 단어로 자동 분류한 것이라 원문 확인 필요.",
- "collected_at": "2026-12-25T03:03:18.334Z",
+ "collected_at": "2026-12-30T03:29:54.462Z",
  "count": 400,
  "china_count": 67,
  "entity_list_count": 14,
  "documents": [
+  {
+   "id": "2026-26454",
+   "date": "2026-12-29",
+   "type": "Notice",
+   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
+   "title": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives, Extension of Comment Period",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26454/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of",
+   "china": false,
+   "entity_list": false,
+   "tariff": false
+  },
   {
    "id": "2026-26229",
    "date": "2026-12-28",
@@ -3361,17 +3372,6 @@
    "china": false,
    "entity_list": false,
    "tariff": true
-  },
-  {
-   "id": "2024-30425",
-   "date": "2024-12-23",
-   "type": "Rule",
-   "agency": "Commerce · Bureau of Industry and Security (수출통제)",
-   "title": "Implementation of Certain Australia Group Decisions",
-   "url": "https://www.federalregister.gov/documents/2024/12/23/2024-30425/implementation-of-certain-australia-group-decisions",
-   "china": false,
-   "entity_list": false,
-   "tariff": false
   },
   {
    "id": "2024-30618",
