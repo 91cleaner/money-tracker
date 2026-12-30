@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "generated_at": "2026-12-29T15:58Z",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T15:35Z",
  "site": "https://91cleaner.github.io/money-tracker/cards.html",
  "scoring": "score = base(0-100) * freshness; see scripts/build_briefing.py",
  "top": [
@@ -10,13 +10,13 @@
    "icon": "●",
    "score": 100.0,
    "layout": "list",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "badge_ko": "내부자 워치",
    "badge_en": "INSIDER WATCH",
    "title_ko": "회사 높은 사람들이 이번 주 판 자기 회사 주식, 큰 순서로 5개",
    "title_en": "Company bigwigs' own-stock sales this week: top 5 ",
-   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-28까지 7일",
-   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-28",
+   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-29까지 7일",
+   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-29",
    "rows": [
     {
      "label_ko": "스페이스X · 이사",
@@ -51,12 +51,12 @@
      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/0001596532-26-000341-index.htm"
     },
     {
-     "label_ko": "AppLovin Corp · 이사",
-     "label_en": "AppLovin Corp · director",
-     "value_ko": "~$7.7M",
-     "value_en": "~$7.7M",
+     "label_ko": "Datadog, Inc. · 이사",
+     "label_en": "Datadog, Inc. · director",
+     "value_ko": "~$9.7M",
+     "value_en": "~$9.7M",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/1751008/000120918926000011/0001209189-26-000011-index.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1561550/000178398426000004/0001783984-26-000004-index.htm"
     }
    ],
    "note_ko": "일부는 미리 예약해둔 판매 (10b5-1)예요. 판 이유는 알 수 없어요. 투자 조언 아님.",
@@ -64,62 +64,62 @@
    "source_ko": "출처: 미 증권위원회(SEC) 임원 거래 기록 (Form 4)",
    "source_en": "Source: SEC insider-trade records (Form 4)",
    "source_url": "https://www.sec.gov/edgar/search/",
-   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $71.4M어치 팔았다는 기록 · 머니트래커",
-   "share_en": "5 company insiders' own-stock sales this week add up to about $71.4M on record · Money Tracker"
+   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $73.4M어치 팔았다는 기록 · 머니트래커",
+   "share_en": "5 company insiders' own-stock sales this week add up to about $73.4M on record · Money Tracker"
   },
   {
    "id": "movers",
    "kind": "movers",
    "icon": "●",
-   "score": 83.6,
+   "score": 100.0,
    "layout": "list",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "badge_ko": "큰 움직임",
    "badge_en": "BIG MOVERS",
    "title_ko": "어제 가장 크게 움직인 회사들",
    "title_en": "Companies that moved most at the last close",
-   "sub_ko": "2026-12-24 → 2026-12-28 마감 가격 비교 (우리가 지켜보는 회사 중)",
-   "sub_en": "Closing price 2026-12-24 → 2026-12-28 (among companies we track)",
+   "sub_ko": "2026-12-28 → 2026-12-29 마감 가격 비교 (우리가 지켜보는 회사 중)",
+   "sub_en": "Closing price 2026-12-28 → 2026-12-29 (among companies we track)",
    "rows": [
-    {
-     "label_ko": "Mesabi Trust",
-     "label_en": "Mesabi Trust",
-     "value_ko": "-8.4%",
-     "value_en": "-8.4%",
-     "tone": "red",
-     "mark": "▼"
-    },
     {
      "label_ko": "Full House Resorts Inc",
      "label_en": "Full House Resorts Inc",
-     "value_ko": "+7.9%",
-     "value_en": "+7.9%",
-     "tone": "green",
-     "mark": "▲"
-    },
-    {
-     "label_ko": "Quantinuum Inc.",
-     "label_en": "Quantinuum Inc.",
-     "value_ko": "-7.3%",
-     "value_en": "-7.3%",
+     "value_ko": "-14.7%",
+     "value_en": "-14.7%",
      "tone": "red",
      "mark": "▼"
     },
     {
      "label_ko": "Whirlpool Corp",
      "label_en": "Whirlpool Corp",
-     "value_ko": "+6.9%",
-     "value_en": "+6.9%",
+     "value_ko": "-9.5%",
+     "value_en": "-9.5%",
+     "tone": "red",
+     "mark": "▼"
+    },
+    {
+     "label_ko": "IonQ, Inc.",
+     "label_en": "IonQ, Inc.",
+     "value_ko": "+8.4%",
+     "value_en": "+8.4%",
      "tone": "green",
      "mark": "▲"
     },
     {
-     "label_ko": "Moderna, Inc.",
-     "label_en": "Moderna, Inc.",
-     "value_ko": "-6.4%",
-     "value_en": "-6.4%",
+     "label_ko": "FTAI Infrastructure Inc.",
+     "label_en": "FTAI Infrastructure Inc.",
+     "value_ko": "-7.5%",
+     "value_en": "-7.5%",
      "tone": "red",
      "mark": "▼"
+    },
+    {
+     "label_ko": "Brookfield Renewable Partners L.P.",
+     "label_en": "Brookfield Renewable Partners L.P.",
+     "value_ko": "+6.9%",
+     "value_en": "+6.9%",
+     "tone": "green",
+     "mark": "▲"
     }
    ],
    "note_ko": "무슨 일이 있었는지만 보여줘요. 이유는 말하지 않아요. 투자 조언 아님.",
@@ -127,14 +127,77 @@
    "source_ko": "출처: 일별 마감 가격 기록",
    "source_en": "Source: daily closing prices",
    "source_url": "https://91cleaner.github.io/money-tracker/us.html",
-   "share_ko": "2026-12-28 마감 기준 가장 크게 움직인 회사: Mesabi Trust -8.4% · 머니트래커",
-   "share_en": "Biggest mover at the 2026-12-28 close: Mesabi Trust -8.4% · Money Tracker"
+   "share_ko": "2026-12-29 마감 기준 가장 크게 움직인 회사: Full House Resorts Inc -14.7% · 머니트래커",
+   "share_en": "Biggest mover at the 2026-12-29 close: Full House Resorts Inc -14.7% · Money Tracker"
+  },
+  {
+   "id": "filings",
+   "kind": "filings",
+   "icon": "●",
+   "score": 64.0,
+   "layout": "list",
+   "date": "2026-12-29",
+   "badge_ko": "새 공시",
+   "badge_en": "NEW FILINGS",
+   "title_ko": "2026-12-29 회사들이 낸 '큰 소식' 신고서 6건",
+   "title_en": "6 'big news' notices companies filed on 2026-12-29",
+   "sub_ko": "큰 일이 생기면 바로 내는 서류 (8-K) 중 일부 · 우리가 지켜보는 회사",
+   "sub_en": "Some of the notices companies file right after big events (8-K) · companies we track",
+   "rows": [
+    {
+     "label_ko": "Alphabet Inc.",
+     "label_en": "Alphabet Inc.",
+     "value_ko": "사이버 사고 신고",
+     "value_en": "cybersecurity incident report",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    },
+    {
+     "label_ko": "알파벳(구글)",
+     "label_en": "Alphabet Inc.",
+     "value_ko": "사이버 사고 신고",
+     "value_en": "cybersecurity incident report",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    },
+    {
+     "label_ko": "Alphabet Inc.",
+     "label_en": "Alphabet Inc.",
+     "value_ko": "사이버 사고 신고",
+     "value_en": "cybersecurity incident report",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    },
+    {
+     "label_ko": "Alphabet Inc.",
+     "label_en": "Alphabet Inc.",
+     "value_ko": "사이버 사고 신고",
+     "value_en": "cybersecurity incident report",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    },
+    {
+     "label_ko": "Flex Ltd.",
+     "label_en": "Flex Ltd.",
+     "value_ko": "큰 계약을 맺음",
+     "value_en": "material agreement",
+     "tone": "white",
+     "url": "https://www.sec.gov/Archives/edgar/data/866374/000110465926141180/tm2632564d1_8k.htm"
+    }
+   ],
+   "note_ko": "낸 목록 그대로예요. 해석은 없어요. 투자 조언 아님.",
+   "note_en": "Filing list as submitted. No interpretation. Not investment advice.",
+   "source_ko": "출처: 미 증권위원회(SEC) 8-K(회사 중요 사건 공시) 신고서",
+   "source_en": "Source: SEC 8-K notices (EDGAR)",
+   "source_url": "https://www.sec.gov/edgar/search/",
+   "share_ko": "2026-12-29 회사들이 낸 '큰 소식' 신고서 6건 · 머니트래커",
+   "share_en": "6 'big news' notices companies filed on 2026-12-29 · Money Tracker"
   },
   {
    "id": "latemove",
    "kind": "latemove",
    "icon": "●",
-   "score": 25.0,
+   "score": 20.0,
    "layout": "list",
    "date": "2026-12-22",
    "badge_ko": "늦은 신고 + 큰 변동",
@@ -147,24 +210,24 @@
     {
      "mark": "●",
      "label": "McBath LULU",
-     "value_ko": "368일 · 판 뒤 -52.7%",
-     "value_en": "368d · -52.7% since sale",
+     "value_ko": "368일 · 판 뒤 -53.3%",
+     "value_en": "368d · -53.3% since sale",
      "tone": "red",
      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
      "mark": "●",
      "label": "McBath USFD",
-     "value_ko": "357일 · 판 뒤 +45.5%",
-     "value_en": "357d · +45.5% since sale",
+     "value_ko": "357일 · 판 뒤 +45.9%",
+     "value_en": "357d · +45.9% since sale",
      "tone": "green",
      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
      "mark": "●",
      "label": "McBath LULU",
-     "value_ko": "330일 · 산 뒤 -48.6%",
-     "value_en": "330d · -48.6% since buy",
+     "value_ko": "330일 · 산 뒤 -49.3%",
+     "value_en": "330d · -49.3% since buy",
      "tone": "red",
      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
@@ -174,69 +237,16 @@
    "source_ko": "출처: 하원 PTR(의원 주식 거래 신고) · 일별 수정종가 기준",
    "source_en": "Source: House PTRs · daily adjusted closes",
    "source_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
-   "share_ko": "45일 넘겨 신고된 거래 중 Lucia Kay Ms McBath LULU: 거래일 대비 -52.7% · 머니트래커",
-   "share_en": "Filed past 45 days: Lucia Kay Ms McBath LULU, -52.7% since the trade date · Money Tracker"
+   "share_ko": "45일 넘겨 신고된 거래 중 Lucia Kay Ms McBath LULU: 거래일 대비 -53.3% · 머니트래커",
+   "share_en": "Filed past 45 days: Lucia Kay Ms McBath LULU, -53.3% since the trade date · Money Tracker"
   },
   {
-   "id": "president-continuing-to-promote-pro-science-pro-fa",
-   "kind": "president",
-   "icon": "",
-   "score": 22.0,
-   "layout": "versus",
-   "date": "2026-12-23",
-   "badge_ko": "대통령 조치",
-   "badge_en": "PRESIDENTIAL ACTION",
-   "title_ko": "지난번 비슷한 조치 때 같은 기간엔?",
-   "title_en": "Last similar move: what happened in the same period?",
-   "now": {
-    "tag_ko": "지금",
-    "tag_en": "NOW",
-    "title": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
-    "title_ko": "미국 대통령 조치 · 원래 제목은 원문에서 볼 수 있어요",
-    "date": "2026-12-23",
-    "plain_ko": "대통령이 서명한 공식 문서",
-    "plain_en": "An official document signed by the President",
-    "type_en": "Presidential action",
-    "type_ko": "대통령 조치",
-    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/"
-   },
-   "then": {
-    "tag_ko": "지난번 ",
-    "tag_en": "LAST TIME ",
-    "title": "Further Ensuring Affordable Beef for the American Consumer",
-    "title_ko": "미국 포고문 제11059호 · 원래 제목은 원문에서 볼 수 있어요",
-    "date": "2026-08-31",
-    "plain_ko": "대통령이 서명한 공식 문서",
-    "plain_en": "An official document signed by the President",
-    "moves": [
-     {
-      "name_ko": "아마존",
-      "name_en": "Amazon Com Inc",
-      "pct": -2.0
-     }
-    ],
-    "period": "2026-08-26 → 2026-09-02",
-    "url": "https://www.federalregister.gov/documents/2026/08/31/2026-17842/further-ensuring-affordable-beef-for-the-american-consumer"
-   },
-   "stamp_ko": "같은 기간 ≠ 원인",
-   "stamp_en": "Same period ≠ cause",
-   "note_ko": "같은 기간 일어난 움직임일 뿐 이유를 말하는 게 아니에요. 투자 조언 아님.",
-   "note_en": "Moves shown only as what happened in the same period, not a reason. Not investment advice.",
-   "source_ko": "출처: 미국 관보 · 백악관 · 종가 기록 (2026-09-02)",
-   "source_en": "Source: Federal Register · White House · closing prices (2026-09-02)",
-   "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
-   "share_ko": "지난번 비슷한 조치 때 같은 기간엔 아마존 -2.0% 움직임이 있었어요 (원인 아님) · 머니트래커",
-   "share_en": "Last similar move, same period: Amazon Com Inc -2.0% (not a cause) · Money Tracker"
-  }
- ],
- "cards": {
-  "late": {
    "id": "late",
    "kind": "late",
    "icon": "●",
-   "score": 7.7,
+   "score": 19.2,
    "layout": "list",
-   "date": "2026-12-23",
+   "date": "2026-12-28",
    "badge_ko": "늦은 신고 클럽",
    "badge_en": "LATE CLUB",
    "title_ko": "미국 국회의원 주식 숙제 늦게 낸 사람들",
@@ -255,17 +265,69 @@
     },
     {
      "mark": "2.",
+     "label_ko": "David J. Taylor 의원 · Marathon Petroleum Corp",
+     "label_en": "Rep. David J. Taylor · Marathon Petroleum Corp",
+     "value_ko": "7일 걸림",
+     "value_en": "7 days",
+     "tone": "yellow",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf"
+    },
+    {
+     "mark": "3.",
      "label_ko": "Kevin Hern 의원 · Asml Holding Nv",
      "label_en": "Rep. Kevin Hern · Asml Holding Nv",
      "value_ko": "7일 걸림",
      "value_en": "7 days",
      "tone": "yellow",
      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+    }
+   ],
+   "note_ko": "기록일 뿐 잘못의 증거가 아니에요. 투자 조언 아님.",
+   "note_en": "A record, not proof of wrongdoing. Not investment advice.",
+   "source_ko": "출처: 미 하원 사무처 주식 거래 신고서 (PTR) · 거래일→제출일",
+   "source_en": "Source: House Clerk stock-trade reports (PTR) · trade → filing",
+   "source_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+   "share_ko": "미국 국회의원 주식 숙제 늦게 낸 1위: Dwight Evans 의원 12일 / 우리는 월세 하루만 늦어도 연락 오는데  · 머니트래커",
+   "share_en": "US lawmaker stock homework, latest hand-in #1: Rep. Dwight Evans, 12 days / we get a call if rent is 1 day late  · Money Tracker"
+  }
+ ],
+ "cards": {
+  "late": {
+   "id": "late",
+   "kind": "late",
+   "icon": "●",
+   "score": 19.2,
+   "layout": "list",
+   "date": "2026-12-28",
+   "badge_ko": "늦은 신고 클럽",
+   "badge_en": "LATE CLUB",
+   "title_ko": "미국 국회의원 주식 숙제 늦게 낸 사람들",
+   "title_en": "US lawmakers who handed in their stock homework late",
+   "sub_ko": "주식 숙제 제출 기한 (45일) · 우리는 월세 하루만 늦어도 연락 오는데 ",
+   "sub_en": "Stock-homework deadline (45 days) · We get a call if rent is 1 day late ",
+   "rows": [
+    {
+     "mark": "1.",
+     "label_ko": "Dwight Evans 의원 · 엔비디아",
+     "label_en": "Rep. Dwight Evans · Nvidia Corp",
+     "value_ko": "12일 걸림",
+     "value_en": "12 days",
+     "tone": "yellow",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf"
+    },
+    {
+     "mark": "2.",
+     "label_ko": "David J. Taylor 의원 · Marathon Petroleum Corp",
+     "label_en": "Rep. David J. Taylor · Marathon Petroleum Corp",
+     "value_ko": "7일 걸림",
+     "value_en": "7 days",
+     "tone": "yellow",
+     "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf"
     },
     {
      "mark": "3.",
-     "label_ko": "Kevin Hern 의원 · Chevron Corp",
-     "label_en": "Rep. Kevin Hern · Chevron Corp",
+     "label_ko": "Kevin Hern 의원 · Asml Holding Nv",
+     "label_en": "Rep. Kevin Hern · Asml Holding Nv",
      "value_ko": "7일 걸림",
      "value_en": "7 days",
      "tone": "yellow",
@@ -284,7 +346,7 @@
    "id": "latemove",
    "kind": "latemove",
    "icon": "●",
-   "score": 25.0,
+   "score": 20.0,
    "layout": "list",
    "date": "2026-12-22",
    "badge_ko": "늦은 신고 + 큰 변동",
@@ -297,24 +359,24 @@
     {
      "mark": "●",
      "label": "McBath LULU",
-     "value_ko": "368일 · 판 뒤 -52.7%",
-     "value_en": "368d · -52.7% since sale",
+     "value_ko": "368일 · 판 뒤 -53.3%",
+     "value_en": "368d · -53.3% since sale",
      "tone": "red",
      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
      "mark": "●",
      "label": "McBath USFD",
-     "value_ko": "357일 · 판 뒤 +45.5%",
-     "value_en": "357d · +45.5% since sale",
+     "value_ko": "357일 · 판 뒤 +45.9%",
+     "value_en": "357d · +45.9% since sale",
      "tone": "green",
      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
      "mark": "●",
      "label": "McBath LULU",
-     "value_ko": "330일 · 산 뒤 -48.6%",
-     "value_en": "330d · -48.6% since buy",
+     "value_ko": "330일 · 산 뒤 -49.3%",
+     "value_en": "330d · -49.3% since buy",
      "tone": "red",
      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
@@ -324,14 +386,14 @@
    "source_ko": "출처: 하원 PTR(의원 주식 거래 신고) · 일별 수정종가 기준",
    "source_en": "Source: House PTRs · daily adjusted closes",
    "source_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
-   "share_ko": "45일 넘겨 신고된 거래 중 Lucia Kay Ms McBath LULU: 거래일 대비 -52.7% · 머니트래커",
-   "share_en": "Filed past 45 days: Lucia Kay Ms McBath LULU, -52.7% since the trade date · Money Tracker"
+   "share_ko": "45일 넘겨 신고된 거래 중 Lucia Kay Ms McBath LULU: 거래일 대비 -53.3% · 머니트래커",
+   "share_en": "Filed past 45 days: Lucia Kay Ms McBath LULU, -53.3% since the trade date · Money Tracker"
   },
   "president": {
    "id": "president-continuing-to-promote-pro-science-pro-fa",
    "kind": "president",
    "icon": "",
-   "score": 22.0,
+   "score": 13.8,
    "layout": "versus",
    "date": "2026-12-23",
    "badge_ko": "대통령 조치",
@@ -384,13 +446,13 @@
    "icon": "●",
    "score": 100.0,
    "layout": "list",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "badge_ko": "내부자 워치",
    "badge_en": "INSIDER WATCH",
    "title_ko": "회사 높은 사람들이 이번 주 판 자기 회사 주식, 큰 순서로 5개",
    "title_en": "Company bigwigs' own-stock sales this week: top 5 ",
-   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-28까지 7일",
-   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-28",
+   "sub_ko": "회사 높은 사람이 자기 회사 주식 판 기록 (Form 4) · 2026-12-29까지 7일",
+   "sub_en": "Record of company insiders selling their own stock (Form 4) · 7 days to 2026-12-29",
    "rows": [
     {
      "label_ko": "스페이스X · 이사",
@@ -425,12 +487,12 @@
      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/0001596532-26-000341-index.htm"
     },
     {
-     "label_ko": "AppLovin Corp · 이사",
-     "label_en": "AppLovin Corp · director",
-     "value_ko": "~$7.7M",
-     "value_en": "~$7.7M",
+     "label_ko": "Datadog, Inc. · 이사",
+     "label_en": "Datadog, Inc. · director",
+     "value_ko": "~$9.7M",
+     "value_en": "~$9.7M",
      "tone": "white",
-     "url": "https://www.sec.gov/Archives/edgar/data/1751008/000120918926000011/0001209189-26-000011-index.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1561550/000178398426000004/0001783984-26-000004-index.htm"
     }
    ],
    "note_ko": "일부는 미리 예약해둔 판매 (10b5-1)예요. 판 이유는 알 수 없어요. 투자 조언 아님.",
@@ -438,47 +500,47 @@
    "source_ko": "출처: 미 증권위원회(SEC) 임원 거래 기록 (Form 4)",
    "source_en": "Source: SEC insider-trade records (Form 4)",
    "source_url": "https://www.sec.gov/edgar/search/",
-   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $71.4M어치 팔았다는 기록 · 머니트래커",
-   "share_en": "5 company insiders' own-stock sales this week add up to about $71.4M on record · Money Tracker"
+   "share_ko": "회사 높은 사람 5명이 이번 주 자기 회사 주식을 약 $73.4M어치 팔았다는 기록 · 머니트래커",
+   "share_en": "5 company insiders' own-stock sales this week add up to about $73.4M on record · Money Tracker"
   },
   "debt": {
    "id": "debt",
    "kind": "debt",
    "icon": "●",
-   "score": 16.5,
+   "score": 30.0,
    "layout": "big",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "badge_ko": "국가 채무",
    "badge_en": "NATIONAL DEBT",
    "title_ko": "미국 정부가 지금까지 진 빚 (총 채무)",
    "title_en": "How much the US government owes (total public debt)",
    "big": {
-    "value": "$40,867,328,461,904",
-    "short_ko": "$40.87조",
-    "short_en": "$40.87 trillion"
+    "value": "$40,913,914,962,919",
+    "short_ko": "$40.91조",
+    "short_en": "$40.91 trillion"
    },
-   "sub_ko": "2026-12-24 기준",
-   "sub_en": "As of 2026-12-24",
+   "sub_ko": "2026-12-28 기준",
+   "sub_en": "As of 2026-12-28",
    "rows": [
     {
      "label_ko": "1년 전 같은 날엔",
      "label_en": "Same day last year",
-     "value_ko": "$38.35조",
-     "value_en": "$38.35 T",
+     "value_ko": "$38.39조",
+     "value_en": "$38.39 T",
      "tone": "white"
     },
     {
      "label_ko": "1년 사이 불어난 빚",
      "label_en": "Debt added in one year",
-     "value_ko": "+$2.51조",
-     "value_en": "+$2.51 T",
+     "value_ko": "+$2.53조",
+     "value_en": "+$2.53 T",
      "tone": "red"
     },
     {
      "label_ko": "1초마다 늘어난 빚 (최근 30일 평균)",
      "label_en": "Added every second (30-day avg)",
-     "value_ko": "+$28,558",
-     "value_en": "+$28,558",
+     "value_ko": "+$3,254",
+     "value_en": "+$3,254",
      "tone": "amber"
     }
    ],
@@ -487,8 +549,8 @@
    "source_ko": "출처: 미 재무부 재정 데이터 (FiscalData)",
    "source_en": "Source: U.S. Treasury FiscalData",
    "source_url": "https://fiscaldata.treasury.gov/",
-   "share_ko": "미국 정부가 지금까지 진 빚 $40.87조 (2026-12-24 기준) · 머니트래커",
-   "share_en": "How much the US government owes: $40.87 trillion (as of 2026-12-24) · Money Tracker"
+   "share_ko": "미국 정부가 지금까지 진 빚 $40.91조 (2026-12-28 기준) · 머니트래커",
+   "share_en": "How much the US government owes: $40.91 trillion (as of 2026-12-28) · Money Tracker"
   }
  }
 }
