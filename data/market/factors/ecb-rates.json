@@ -1,16 +1,12 @@
 {
  "source": "European Central Bank · ECB Data Portal",
  "source_url": "https://data.ecb.europa.eu/",
- "collected_at": "2026-12-30T03:29:50.311Z",
+ "collected_at": "2026-12-31T03:41:28.466Z",
  "series": {
   "DFR": {
    "label": "ECB deposit facility rate (%)",
    "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata&lastNObservations=400",
    "points": [
-    {
-     "date": "2025-11-26",
-     "value": 2
-    },
     {
      "date": "2025-11-27",
      "value": 2
@@ -1606,10 +1602,14 @@
     {
      "date": "2026-12-30",
      "value": 2.75
+    },
+    {
+     "date": "2026-12-31",
+     "value": 2.75
     }
    ],
    "latest": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "value": 2.75
    }
   },
@@ -1618,10 +1618,6 @@
    "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.MRR_FR.LEV?format=csvdata&lastNObservations=400",
    "points": [
     {
-     "date": "2025-11-26",
-     "value": 2.15
-    },
-    {
      "date": "2025-11-27",
      "value": 2.15
     },
@@ -3216,10 +3212,14 @@
     {
      "date": "2026-12-30",
      "value": 2.9
+    },
+    {
+     "date": "2026-12-31",
+     "value": 2.9
     }
    ],
    "latest": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "value": 2.9
    }
   }
