@@ -1,14 +1,30 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "source": "SEC EDGAR company_tickers.json + data.sec.gov submissions + 8-K 표지(Trading Symbol)",
  "note": "자동으로 찾은 '확인 필요' 목록. 공시를 사람이 읽고 확인하기 전까지 화면 숫자는 바꾸지 않음.",
  "days": 45,
  "checked": 795,
- "covers_read": 423,
+ "covers_read": 415,
  "confirmed": [
   "SATS"
  ],
  "flags": [
+  {
+   "tk": "BABAF",
+   "cik": 1577552,
+   "name": "Alibaba Group Holding Ltd",
+   "kind": "SEC 티커 목록에서 이 티커의 회사가 바뀜",
+   "sec_ciks": [],
+   "url": "https://www.sec.gov/files/company_tickers.json"
+  },
+  {
+   "tk": "BCLYF",
+   "cik": 312069,
+   "name": "BARCLAYS PLC",
+   "kind": "SEC 티커 목록에서 이 티커의 회사가 바뀜",
+   "sec_ciks": [],
+   "url": "https://www.sec.gov/files/company_tickers.json"
+  },
   {
    "tk": "BEP",
    "cik": 1533232,
@@ -20,9 +36,25 @@
    "url": "https://www.sec.gov/files/company_tickers.json"
   },
   {
+   "tk": "BYDDF",
+   "cik": 1445162,
+   "name": "BYD CO LTD",
+   "kind": "SEC 티커 목록에서 이 티커의 회사가 바뀜",
+   "sec_ciks": [],
+   "url": "https://www.sec.gov/files/company_tickers.json"
+  },
+  {
    "tk": "CBZ",
    "cik": 944148,
    "name": "CBIZ, Inc.",
+   "kind": "SEC 티커 목록에서 이 티커의 회사가 바뀜",
+   "sec_ciks": [],
+   "url": "https://www.sec.gov/files/company_tickers.json"
+  },
+  {
+   "tk": "INPAP",
+   "cik": 51434,
+   "name": "INTERNATIONAL PAPER CO /NEW/",
    "kind": "SEC 티커 목록에서 이 티커의 회사가 바뀜",
    "sec_ciks": [],
    "url": "https://www.sec.gov/files/company_tickers.json"
@@ -44,6 +76,14 @@
    "url": "https://www.sec.gov/files/company_tickers.json"
   },
   {
+   "tk": "MKTX",
+   "cik": 1278021,
+   "name": "MARKETAXESS HOLDINGS INC",
+   "kind": "SEC 티커 목록에서 이 티커의 회사가 바뀜",
+   "sec_ciks": [],
+   "url": "https://www.sec.gov/files/company_tickers.json"
+  },
+  {
    "tk": "NWE",
    "cik": 1993004,
    "name": "NorthWestern Energy Group, Inc.",
@@ -55,6 +95,38 @@
    "tk": "OGN",
    "cik": 1821825,
    "name": "Organon & Co.",
+   "kind": "SEC 티커 목록에서 이 티커의 회사가 바뀜",
+   "sec_ciks": [],
+   "url": "https://www.sec.gov/files/company_tickers.json"
+  },
+  {
+   "tk": "RSNHF",
+   "cik": 1447391,
+   "name": "RESONA HOLDINGS INC",
+   "kind": "SEC 티커 목록에서 이 티커의 회사가 바뀜",
+   "sec_ciks": [],
+   "url": "https://www.sec.gov/files/company_tickers.json"
+  },
+  {
+   "tk": "SFTBF",
+   "cik": 1065521,
+   "name": "SOFTBANK GROUP CORP.",
+   "kind": "SEC 티커 목록에서 이 티커의 회사가 바뀜",
+   "sec_ciks": [],
+   "url": "https://www.sec.gov/files/company_tickers.json"
+  },
+  {
+   "tk": "SMEGF",
+   "cik": 1830056,
+   "name": "Siemens Energy AG/ADR",
+   "kind": "SEC 티커 목록에서 이 티커의 회사가 바뀜",
+   "sec_ciks": [],
+   "url": "https://www.sec.gov/files/company_tickers.json"
+  },
+  {
+   "tk": "SNEJF",
+   "cik": 313838,
+   "name": "Sony Group Corp",
    "kind": "SEC 티커 목록에서 이 티커의 회사가 바뀜",
    "sec_ciks": [],
    "url": "https://www.sec.gov/files/company_tickers.json"
@@ -99,6 +171,14 @@
    "tk": "UTZ",
    "cik": 1739566,
    "name": "Utz Brands, Inc.",
+   "kind": "SEC 티커 목록에서 이 티커의 회사가 바뀜",
+   "sec_ciks": [],
+   "url": "https://www.sec.gov/files/company_tickers.json"
+  },
+  {
+   "tk": "XIACF",
+   "cik": 1748830,
+   "name": "Xiaomi Corporation/ADR",
    "kind": "SEC 티커 목록에서 이 티커의 회사가 바뀜",
    "sec_ciks": [],
    "url": "https://www.sec.gov/files/company_tickers.json"
