@@ -1,0 +1,80 @@
+{
+ "start": "2026-12-26",
+ "end": "2027-01-01",
+ "fallback": false,
+ "generated": "2027-01-01",
+ "trades": 4,
+ "members": 3,
+ "summary": {
+  "R": {
+   "m": 2,
+   "n": 2,
+   "b": 1,
+   "s": 0,
+   "top": [
+    "MPC",
+    "2026 Promissory"
+   ]
+  },
+  "D": {
+   "m": 1,
+   "n": 2,
+   "b": 1,
+   "s": 1,
+   "top": [
+    "Black Belt Energy",
+    "Texas Mun Gas"
+   ]
+  }
+ },
+ "hidden_members": 0,
+ "problems": [],
+ "rows": [
+  {
+   "name": "Suzan DelBene",
+   "party": "D",
+   "district": "WA-1",
+   "trades": [
+    {
+     "a": "Black Belt Energy",
+     "s": "SELL",
+     "amt": "$250K-$500K",
+     "d": "12/14"
+    },
+    {
+     "a": "Texas Mun Gas",
+     "s": "BUY",
+     "amt": "$250K-$500K",
+     "d": "12/14"
+    }
+   ]
+  },
+  {
+   "name": "David Taylor",
+   "party": "R",
+   "district": "OH-2",
+   "trades": [
+    {
+     "a": "MPC",
+     "s": "BUY",
+     "amt": "$1K-$15K",
+     "d": "12/21"
+    }
+   ]
+  },
+  {
+   "name": "Mark Messmer",
+   "party": "R",
+   "district": "IN-8",
+   "trades": [
+    {
+     "a": "2026 Promissory",
+     "s": "EXCHANGE",
+     "amt": "$500K-$1M",
+     "d": "12/15"
+    }
+   ]
+  }
+ ],
+ "image": "congress-trades-2027-01-01.png"
+}
