@@ -2,10 +2,10 @@
  "source": "U.S. FDA · openFDA Drugs@FDA API",
  "source_url": "https://open.fda.gov/apis/drug/drugsfda/",
  "note": "최근 약 13개월 신규 허가(ORIG·AP). novel=true는 신규 분자(제출 분류 TYPE 1). 기업·주가 영향은 단정하지 않음. openFDA는 FDA 공식 웹사이트와 지연·차이가 있을 수 있음.",
- "collected_at": "2027-01-01T03:46:28.718Z",
- "since": "2025-11-27",
- "count": 242,
- "novel_count": 16,
+ "collected_at": "2027-01-02T03:25:05.098Z",
+ "since": "2025-11-28",
+ "count": 231,
+ "novel_count": 12,
  "items": [
   {
    "application": "ANDA217976",
@@ -134,18 +134,19 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218803"
   },
   {
-   "application": "ANDA220813",
-   "sponsor": "FOSUN PHARMA XUZHOU",
+   "application": "ANDA218432",
+   "sponsor": "MSN",
    "brand": [
-    "ARFORMOTEROL TARTRATE"
+    "LOSARTAN POTASSIUM AND HYDROCHLOROTHIAZIDE"
    ],
    "ingredients": [
-    "ARFORMOTEROL TARTRATE"
+    "HYDROCHLOROTHIAZIDE",
+    "LOSARTAN POTASSIUM"
    ],
-   "date": "2026-12-03",
+   "date": "2026-12-07",
    "novel": false,
    "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220813"
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218432"
   },
   {
    "application": "ANDA219929",
@@ -162,18 +163,18 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219929"
   },
   {
-   "application": "NDA208297",
-   "sponsor": "DR REDDYS",
+   "application": "ANDA208186",
+   "sponsor": "ZYDUS PHARMS",
    "brand": [
-    "PEMETREXED"
+    "SITAGLIPTIN PHOSPHATE"
    ],
    "ingredients": [
-    "PEMETREXED DITROMETHAMINE"
+    "SITAGLIPTIN PHOSPHATE"
    ],
-   "date": "2026-11-30",
+   "date": "2026-11-24",
    "novel": false,
-   "class_code": "TYPE 5",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208297"
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208186"
   },
   {
    "application": "ANDA212338",
@@ -208,18 +209,20 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214685"
   },
   {
-   "application": "ANDA214700",
-   "sponsor": "DR REDDYS",
+   "application": "ANDA215411",
+   "sponsor": "INVENTIA",
    "brand": [
-    "SITAGLIPTIN PHOSPHATE"
+    "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE"
    ],
    "ingredients": [
-    "SITAGLIPTIN PHOSPHATE"
+    "METFORMIN HYDROCHLORIDE",
+    "SITAGLIPTIN PHOSPHATE",
+    "SITAGLIPTIN, METFORMIN HYDROCHLORIDE"
    ],
    "date": "2026-11-24",
    "novel": false,
    "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214700"
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215411"
   },
   {
    "application": "ANDA216288",
@@ -236,20 +239,6 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216288"
-  },
-  {
-   "application": "ANDA216337",
-   "sponsor": "SCIEGEN PHARMS",
-   "brand": [
-    "SITAGLIPTIN PHOSPHATE"
-   ],
-   "ingredients": [
-    "SITAGLIPTIN PHOSPHATE"
-   ],
-   "date": "2026-11-24",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216337"
   },
   {
    "application": "ANDA217545",
@@ -311,21 +300,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218441"
   },
   {
-   "application": "ANDA218486",
-   "sponsor": "UMEDICA",
-   "brand": [
-    "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE"
-   ],
-   "ingredients": [
-    "METFORMIN HYDROCHLORIDE",
-    "SITAGLIPTIN PHOSPHATE"
-   ],
-   "date": "2026-11-24",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218486"
-  },
-  {
    "application": "NDA220740",
    "sponsor": "POLYPID",
    "brand": [
@@ -368,46 +342,18 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209693"
   },
   {
-   "application": "ANDA218043",
-   "sponsor": "DEXCEL",
+   "application": "ANDA216270",
+   "sponsor": "NEPHRON",
    "brand": [
-    "ESOMEPRAZOLE MAGNESIUM"
+    "ARFORMOTEROL TARTRATE"
    ],
    "ingredients": [
-    "ESOMEPRAZOLE MAGNESIUM"
+    "ARFORMOTEROL TARTRATE"
    ],
-   "date": "2026-11-18",
+   "date": "2026-11-20",
    "novel": false,
    "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218043"
-  },
-  {
-   "application": "ANDA220792",
-   "sponsor": "RENATA",
-   "brand": [
-    "MIRABEGRON"
-   ],
-   "ingredients": [
-    "MIRABEGRON"
-   ],
-   "date": "2026-11-16",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220792"
-  },
-  {
-   "application": "NDA220791",
-   "sponsor": "GENENTECH INC",
-   "brand": [
-    "WILSERDLY"
-   ],
-   "ingredients": [
-    "GIREDESTRANT TARTRATE"
-   ],
-   "date": "2026-11-16",
-   "novel": true,
-   "class_code": "TYPE 1",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220791"
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216270"
   },
   {
    "application": "ANDA218007",
@@ -422,20 +368,6 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218007"
-  },
-  {
-   "application": "ANDA218029",
-   "sponsor": "TEVA PHARMS INC",
-   "brand": [
-    "AMIFAMPRIDINE PHOSPHATE"
-   ],
-   "ingredients": [
-    "AMIFAMPRIDINE PHOSPHATE"
-   ],
-   "date": "2026-11-12",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218029"
   },
   {
    "application": "ANDA217589",
@@ -467,20 +399,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220619"
   },
   {
-   "application": "ANDA220832",
-   "sponsor": "APPCO",
-   "brand": [
-    "BRIVARACETAM"
-   ],
-   "ingredients": [
-    "BRIVARACETAM"
-   ],
-   "date": "2026-11-06",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220832"
-  },
-  {
    "application": "ANDA218447",
    "sponsor": "ADAPTIS",
    "brand": [
@@ -493,6 +411,20 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218447"
+  },
+  {
+   "application": "ANDA217996",
+   "sponsor": "LUPIN",
+   "brand": [
+    "AMIFAMPRIDINE PHOSPHATE"
+   ],
+   "ingredients": [
+    "AMIFAMPRIDINE PHOSPHATE"
+   ],
+   "date": "2026-10-30",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217996"
   },
   {
    "application": "NDA220748",
@@ -523,20 +455,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216722"
   },
   {
-   "application": "ANDA220602",
-   "sponsor": "NEURORX",
-   "brand": [
-    "KETAMINE HYDROCHLORIDE"
-   ],
-   "ingredients": [
-    "KETAMINE HYDROCHLORIDE"
-   ],
-   "date": "2026-10-28",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220602"
-  },
-  {
    "application": "ANDA220782",
    "sponsor": "RUBICON RESEARCH",
    "brand": [
@@ -551,20 +469,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220782"
   },
   {
-   "application": "BLA761187",
-   "sponsor": "XBRANE BIOPHARMA AB",
-   "brand": [
-    "LUCAMZI"
-   ],
-   "ingredients": [
-    "RANIBIZUMAB-BLRZ"
-   ],
-   "date": "2026-10-27",
-   "novel": false,
-   "class_code": "TYPE 2",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761187"
-  },
-  {
    "application": "ANDA217103",
    "sponsor": "TEVA PHARMS INC",
    "brand": [
@@ -577,20 +481,6 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217103"
-  },
-  {
-   "application": "ANDA218930",
-   "sponsor": "KINDOS",
-   "brand": [
-    "ERIBULIN MESYLATE"
-   ],
-   "ingredients": [
-    "ERIBULIN MESYLATE"
-   ],
-   "date": "2026-10-19",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218930"
   },
   {
    "application": "ANDA220783",
@@ -649,20 +539,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220583"
   },
   {
-   "application": "ANDA218832",
-   "sponsor": "ANNORA PHARMA",
-   "brand": [
-    "PITOLISANT HYDROCHLORIDE"
-   ],
-   "ingredients": [
-    "PITOLISANT HYDROCHLORIDE"
-   ],
-   "date": "2026-10-08",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218832"
-  },
-  {
    "application": "ANDA220492",
    "sponsor": "AUROBINDO PHARMA LTD",
    "brand": [
@@ -705,48 +581,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218361"
   },
   {
-   "application": "ANDA212778",
-   "sponsor": "UPSHER SMITH LABS",
-   "brand": [
-    "PREDNISOLONE ACETATE"
-   ],
-   "ingredients": [
-    "PREDNISOLONE ACETATE"
-   ],
-   "date": "2026-09-28",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212778"
-  },
-  {
-   "application": "ANDA213131",
-   "sponsor": "MEITHEAL",
-   "brand": [
-    "THIAMINE HYDROCHLORIDE"
-   ],
-   "ingredients": [
-    "THIAMINE HYDROCHLORIDE"
-   ],
-   "date": "2026-09-25",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213131"
-  },
-  {
-   "application": "ANDA218485",
-   "sponsor": "AUROBINDO PHARMA LTD",
-   "brand": [
-    "METRONIDAZOLE"
-   ],
-   "ingredients": [
-    "METRONIDAZOLE"
-   ],
-   "date": "2026-09-25",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218485"
-  },
-  {
    "application": "ANDA220590",
    "sponsor": "YICHANG HUMANWELL",
    "brand": [
@@ -787,6 +621,20 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214598"
+  },
+  {
+   "application": "ANDA218355",
+   "sponsor": "SHANDONG",
+   "brand": [
+    "KETOROLAC TROMETHAMINE"
+   ],
+   "ingredients": [
+    "KETOROLAC TROMETHAMINE"
+   ],
+   "date": "2026-09-23",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218355"
   },
   {
    "application": "ANDA212330",
@@ -860,6 +708,34 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220524"
   },
   {
+   "application": "ANDA217891",
+   "sponsor": "CIPLA",
+   "brand": [
+    "CALCIUM GLUCONATE IN SODIUM CHLORIDE"
+   ],
+   "ingredients": [
+    "CALCIUM GLUCONATE"
+   ],
+   "date": "2026-09-17",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217891"
+  },
+  {
+   "application": "ANDA210944",
+   "sponsor": "MACLEODS PHARMS",
+   "brand": [
+    "MILNACIPRAN HYDROCHLORIDE"
+   ],
+   "ingredients": [
+    "MILNACIPRAN HYDROCHLORIDE"
+   ],
+   "date": "2026-09-15",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210944"
+  },
+  {
    "application": "ANDA220657",
    "sponsor": "APOTEX",
    "brand": [
@@ -888,32 +764,32 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219832"
   },
   {
-   "application": "ANDA220865",
-   "sponsor": "MSN",
+   "application": "ANDA220438",
+   "sponsor": "ZYDUS LIFESCIENCES",
    "brand": [
-    "TAPENTADOL HYDROCHLORIDE"
+    "LETROZOLE"
    ],
    "ingredients": [
-    "TAPENTADOL HYDROCHLORIDE"
+    "LETROZOLE"
    ],
-   "date": "2026-09-03",
+   "date": "2026-09-14",
    "novel": false,
    "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220865"
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220438"
   },
   {
-   "application": "NDA220613",
-   "sponsor": "HANDA ONCOL",
+   "application": "ANDA217072",
+   "sponsor": "BAXTER HLTHCARE CORP",
    "brand": [
-    "OMCAZIO"
+    "METOCLOPRAMIDE HYDROCHLORIDE"
    ],
    "ingredients": [
-    "CABOZANTINIB LAURYLSULFATE"
+    "METOCLOPRAMIDE HYDROCHLORIDE"
    ],
-   "date": "2026-09-03",
+   "date": "2026-09-11",
    "novel": false,
-   "class_code": "TYPE 5",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220613"
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217072"
   },
   {
    "application": "ANDA220741",
@@ -930,18 +806,18 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220741"
   },
   {
-   "application": "NDA220605",
-   "sponsor": "TAKEDA PHARMS AM",
+   "application": "ANDA204681",
+   "sponsor": "EPIC PHARMA LLC",
    "brand": [
-    "MIMRYLO"
+    "NITROGLYCERIN"
    ],
    "ingredients": [
-    "RUSFERTIDE ACETATE"
+    "NITROGLYCERIN"
    ],
-   "date": "2026-08-28",
-   "novel": true,
-   "class_code": "TYPE 1",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220605"
+   "date": "2026-08-21",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204681"
   },
   {
    "application": "ANDA218419",
@@ -1084,18 +960,19 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217549"
   },
   {
-   "application": "NDA220860",
-   "sponsor": "TAKEDA PHARMS USA",
+   "application": "ANDA220448",
+   "sponsor": "DR REDDYS",
    "brand": [
-    "ORZEYFUL"
+    "LORATADINE AND PSEUDOEPHEDRINE SULFATE"
    ],
    "ingredients": [
-    "OVEPOREXTON"
+    "LORATADINE",
+    "PSEUDOEPHEDRINE SULFATE"
    ],
-   "date": "2026-08-05",
-   "novel": true,
-   "class_code": "TYPE 1",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220860"
+   "date": "2026-08-06",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220448"
   },
   {
    "application": "ANDA219334",
@@ -1155,18 +1032,18 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220513"
   },
   {
-   "application": "ANDA213915",
-   "sponsor": "MYLAN",
+   "application": "ANDA217505",
+   "sponsor": "LNK INTL INC",
    "brand": [
-    "SUGAMMADEX SODIUM"
+    "POLYETHYLENE GLYCOL 3350"
    ],
    "ingredients": [
-    "SUGAMMADEX SODIUM"
+    "POLYETHYLENE GLYCOL 3350"
    ],
-   "date": "2026-07-28",
+   "date": "2026-07-29",
    "novel": false,
    "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213915"
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217505"
   },
   {
    "application": "ANDA214230",
@@ -1239,20 +1116,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214319"
   },
   {
-   "application": "ANDA214338",
-   "sponsor": "LUPIN",
-   "brand": [
-    "SUGAMMADEX SODIUM"
-   ],
-   "ingredients": [
-    "SUGAMMADEX SODIUM"
-   ],
-   "date": "2026-07-28",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214338"
-  },
-  {
    "application": "ANDA218814",
    "sponsor": "STERISCIENCE",
    "brand": [
@@ -1295,21 +1158,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220579"
   },
   {
-   "application": "NDA219990",
-   "sponsor": "VIATRIS SPECIALTY",
-   "brand": [
-    "GWYN LO"
-   ],
-   "ingredients": [
-    "ETHINYL ESTRADIOL",
-    "NORELGESTROMIN"
-   ],
-   "date": "2026-07-28",
-   "novel": false,
-   "class_code": "TYPE 5",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219990"
-  },
-  {
    "application": "ANDA213087",
    "sponsor": "CIPLA",
    "brand": [
@@ -1325,47 +1173,46 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213087"
   },
   {
-   "application": "NDA219962",
-   "sponsor": "KENVUE BRANDS",
+   "application": "ANDA219234",
+   "sponsor": "ALEMBIC",
    "brand": [
-    "TYLENOL WITH NAPROXEN"
+    "PRUCALOPRIDE SUCCINATE"
    ],
    "ingredients": [
-    "ACETAMINOPHEN",
-    "NAPROXEN SODIUM"
+    "PRUCALOPRIDE SUCCINATE"
    ],
-   "date": "2026-07-24",
-   "novel": false,
-   "class_code": "TYPE 4",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219962"
-  },
-  {
-   "application": "NDA220848",
-   "sponsor": "MSD",
-   "brand": [
-    "LIPFENDRA"
-   ],
-   "ingredients": [
-    "ENLICITIDE DECANOATE"
-   ],
-   "date": "2026-07-15",
-   "novel": true,
-   "class_code": "TYPE 1",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220848"
-  },
-  {
-   "application": "ANDA220857",
-   "sponsor": "ANTHEA PHARMA",
-   "brand": [
-    "PROPOFOL"
-   ],
-   "ingredients": [
-    "PROPOFOL"
-   ],
-   "date": "2026-07-14",
+   "date": "2026-07-27",
    "novel": false,
    "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220857"
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219234"
+  },
+  {
+   "application": "ANDA218349",
+   "sponsor": "ZYDUS PHARMS",
+   "brand": [
+    "EDARAVONE"
+   ],
+   "ingredients": [
+    "EDARAVONE"
+   ],
+   "date": "2026-07-22",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218349"
+  },
+  {
+   "application": "ANDA220447",
+   "sponsor": "ZYDUS PHARMS",
+   "brand": [
+    "FLUVOXAMINE MALEATE"
+   ],
+   "ingredients": [
+    "FLUVOXAMINE MALEATE"
+   ],
+   "date": "2026-07-21",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220447"
   },
   {
    "application": "NDA219908",
@@ -1382,20 +1229,46 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219908"
   },
   {
-   "application": "ANDA218472",
-   "sponsor": "HUMANWELL PURACAP",
+   "application": "ANDA209938",
+   "sponsor": "TEVA PHARMS USA",
    "brand": [
-    "NINTEDANIB ESYLATE",
-    "NINTEDANIB"
+    "ELTROMBOPAG OLAMINE"
    ],
    "ingredients": [
-    "NINTEDANIB ESYLATE",
-    "NINTEDANIB"
+    "ELTROMBOPAG OLAMINE"
    ],
-   "date": "2026-07-09",
+   "date": "2026-07-13",
    "novel": false,
    "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218472"
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209938"
+  },
+  {
+   "application": "ANDA214997",
+   "sponsor": "REGCON HOLDINGS",
+   "brand": [
+    "ILOPROST"
+   ],
+   "ingredients": [
+    "ILOPROST"
+   ],
+   "date": "2026-07-10",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214997"
+  },
+  {
+   "application": "ANDA219788",
+   "sponsor": "LAURUS",
+   "brand": [
+    "RILPIVIRINE HYDROCHLORIDE"
+   ],
+   "ingredients": [
+    "RILPIVIRINE HYDROCHLORIDE"
+   ],
+   "date": "2026-07-10",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219788"
   },
   {
    "application": "NDA220790",
@@ -1412,18 +1285,18 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220790"
   },
   {
-   "application": "ANDA216740",
-   "sponsor": "BAXTER HLTHCARE CORP",
+   "application": "ANDA218335",
+   "sponsor": "MACLEODS PHARMS",
    "brand": [
-    "EPHEDRINE SULFATE"
+    "DAPSONE"
    ],
    "ingredients": [
-    "EPHEDRINE SULFATE"
+    "DAPSONE"
    ],
    "date": "2026-07-08",
    "novel": false,
    "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216740"
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218335"
   },
   {
    "application": "ANDA219820",
@@ -1466,6 +1339,20 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219382"
+  },
+  {
+   "application": "ANDA217896",
+   "sponsor": "BAXTER HLTHCARE CORP",
+   "brand": [
+    "LEVOCARNITINE"
+   ],
+   "ingredients": [
+    "LEVOCARNITINE"
+   ],
+   "date": "2026-07-02",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217896"
   },
   {
    "application": "ANDA217934",
@@ -1539,20 +1426,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219918"
   },
   {
-   "application": "ANDA218035",
-   "sponsor": "DR REDDYS",
-   "brand": [
-    "PREDNISONE"
-   ],
-   "ingredients": [
-    "PREDNISONE"
-   ],
-   "date": "2026-06-26",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218035"
-  },
-  {
    "application": "ANDA213414",
    "sponsor": "ALEMBIC",
    "brand": [
@@ -1565,6 +1438,34 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213414"
+  },
+  {
+   "application": "ANDA217076",
+   "sponsor": "MYLAN",
+   "brand": [
+    "FERRIC CARBOXYMALTOSE"
+   ],
+   "ingredients": [
+    "FERRIC CARBOXYMALTOSE"
+   ],
+   "date": "2026-06-25",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217076"
+  },
+  {
+   "application": "NDA220436",
+   "sponsor": "AVYXA HOLDINGS",
+   "brand": [
+    "NAVITRUX"
+   ],
+   "ingredients": [
+    "FOSAPREPITANT DIMEGLUMINE"
+   ],
+   "date": "2026-06-24",
+   "novel": false,
+   "class_code": "TYPE 5",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220436"
   },
   {
    "application": "ANDA203611",
@@ -1624,20 +1525,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218016"
   },
   {
-   "application": "NDA215960",
-   "sponsor": "GLAXOSMITHKLINE",
-   "brand": [
-    "UTEBZI"
-   ],
-   "ingredients": [
-    "TEBIPENEM PIVOXIL HYDROBROMIDE"
-   ],
-   "date": "2026-06-17",
-   "novel": true,
-   "class_code": "TYPE 1",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215960"
-  },
-  {
    "application": "ANDA218875",
    "sponsor": "PHARMAZONE",
    "brand": [
@@ -1679,6 +1566,34 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209624"
+  },
+  {
+   "application": "ANDA214590",
+   "sponsor": "ALEMBIC",
+   "brand": [
+    "TRETINOIN"
+   ],
+   "ingredients": [
+    "TRETINOIN"
+   ],
+   "date": "2026-06-11",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214590"
+  },
+  {
+   "application": "ANDA216272",
+   "sponsor": "NEPHRON",
+   "brand": [
+    "NOREPINEPHRINE BITARTRATE"
+   ],
+   "ingredients": [
+    "NOREPINEPHRINE BITARTRATE"
+   ],
+   "date": "2026-06-11",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216272"
   },
   {
    "application": "ANDA219287",
@@ -1779,20 +1694,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211000"
   },
   {
-   "application": "ANDA215485",
-   "sponsor": "ADAPTIS",
-   "brand": [
-    "RAMELTEON"
-   ],
-   "ingredients": [
-    "RAMELTEON"
-   ],
-   "date": "2026-06-04",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215485"
-  },
-  {
    "application": "ANDA209633",
    "sponsor": "BRECKENRIDGE",
    "brand": [
@@ -1835,18 +1736,32 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219395"
   },
   {
-   "application": "ANDA213511",
-   "sponsor": "AUROBINDO PHARMA",
+   "application": "ANDA220458",
+   "sponsor": "APOTEX",
    "brand": [
-    "ELUXADOLINE"
+    "TOFACITINIB CITRATE"
    ],
    "ingredients": [
-    "ELUXADOLINE"
+    "TOFACITINIB CITRATE"
    ],
-   "date": "2026-06-02",
+   "date": "2026-06-03",
    "novel": false,
    "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213511"
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220458"
+  },
+  {
+   "application": "ANDA217085",
+   "sponsor": "NATCO",
+   "brand": [
+    "ERIBULIN MESYLATE"
+   ],
+   "ingredients": [
+    "ERIBULIN MESYLATE"
+   ],
+   "date": "2026-06-01",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217085"
   },
   {
    "application": "ANDA219288",
@@ -1875,6 +1790,20 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220562"
+  },
+  {
+   "application": "NDA220442",
+   "sponsor": "SHIONOGI",
+   "brand": [
+    "XOCOVA"
+   ],
+   "ingredients": [
+    "ENSITRELVIR"
+   ],
+   "date": "2026-05-29",
+   "novel": true,
+   "class_code": "TYPE 1",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220442"
   },
   {
    "application": "NDA220482",
@@ -1964,6 +1893,20 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216370"
+  },
+  {
+   "application": "ANDA210329",
+   "sponsor": "JUBILANT GENERICS",
+   "brand": [
+    "TADALAFIL"
+   ],
+   "ingredients": [
+    "TADALAFIL"
+   ],
+   "date": "2026-05-15",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210329"
   },
   {
    "application": "ANDA220673",
@@ -2064,34 +2007,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761147"
   },
   {
-   "application": "ANDA212069",
-   "sponsor": "SANDOZ",
-   "brand": [
-    "VASOPRESSIN"
-   ],
-   "ingredients": [
-    "VASOPRESSIN"
-   ],
-   "date": "2026-05-06",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212069"
-  },
-  {
-   "application": "ANDA218840",
-   "sponsor": "CAPLIN",
-   "brand": [
-    "CALCIUM GLUCONATE"
-   ],
-   "ingredients": [
-    "CALCIUM GLUCONATE"
-   ],
-   "date": "2026-05-04",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218840"
-  },
-  {
    "application": "ANDA220529",
    "sponsor": "YICHANG HUMANWELL",
    "brand": [
@@ -2104,20 +2019,6 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220529"
-  },
-  {
-   "application": "ANDA217239",
-   "sponsor": "MICRO LABS",
-   "brand": [
-    "TORSEMIDE"
-   ],
-   "ingredients": [
-    "TORSEMIDE"
-   ],
-   "date": "2026-05-01",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217239"
   },
   {
    "application": "ANDA219941",
@@ -2162,20 +2063,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219835"
   },
   {
-   "application": "NDA220837",
-   "sponsor": "APOTEX",
-   "brand": [
-    "EVDI"
-   ],
-   "ingredients": [
-    "TRABECTEDIN"
-   ],
-   "date": "2026-05-01",
-   "novel": false,
-   "class_code": "TYPE 5",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220837"
-  },
-  {
    "application": "ANDA219865",
    "sponsor": "HETERO LABS LTD VI",
    "brand": [
@@ -2188,6 +2075,20 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219865"
+  },
+  {
+   "application": "ANDA218341",
+   "sponsor": "UMEDICA LABS PVT",
+   "brand": [
+    "OXCARBAZEPINE"
+   ],
+   "ingredients": [
+    "OXCARBAZEPINE"
+   ],
+   "date": "2026-04-29",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218341"
   },
   {
    "application": "ANDA220660",
@@ -2231,34 +2132,6 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220568"
-  },
-  {
-   "application": "ANDA219409",
-   "sponsor": "CIPLA",
-   "brand": [
-    "ALBUTEROL SULFATE"
-   ],
-   "ingredients": [
-    "ALBUTEROL SULFATE"
-   ],
-   "date": "2026-04-22",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219409"
-  },
-  {
-   "application": "ANDA219973",
-   "sponsor": "SHUANGCHENG",
-   "brand": [
-    "PANTOPRAZOLE SODIUM"
-   ],
-   "ingredients": [
-    "PANTOPRAZOLE SODIUM"
-   ],
-   "date": "2026-04-22",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219973"
   },
   {
    "application": "ANDA220493",
@@ -2306,20 +2179,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218897"
   },
   {
-   "application": "ANDA218417",
-   "sponsor": "AUROBINDO PHARMA LTD",
-   "brand": [
-    "DEXTROMETHORPHAN POLISTIREX"
-   ],
-   "ingredients": [
-    "DEXTROMETHORPHAN POLISTIREX"
-   ],
-   "date": "2026-04-15",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218417"
-  },
-  {
    "application": "ANDA220788",
    "sponsor": "ASPIRO",
    "brand": [
@@ -2332,21 +2191,6 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220788"
-  },
-  {
-   "application": "ANDA206371",
-   "sponsor": "MICRO LABS",
-   "brand": [
-    "OLMESARTAN MEDOXOMIL AND HYDROCHLOROTHIAZIDE"
-   ],
-   "ingredients": [
-    "HYDROCHLOROTHIAZIDE",
-    "OLMESARTAN MEDOXOMIL"
-   ],
-   "date": "2026-04-13",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206371"
   },
   {
    "application": "ANDA219897",
@@ -2409,6 +2253,21 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216363"
+  },
+  {
+   "application": "ANDA214216",
+   "sponsor": "MACLEODS PHARMS",
+   "brand": [
+    "EMTRICITABINE AND TENOFOVIR ALAFENAMIDE FUMARATE"
+   ],
+   "ingredients": [
+    "EMTRICITABINE",
+    "TENOFOVIR ALAFENAMIDE FUMARATE"
+   ],
+   "date": "2026-04-07",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214216"
   },
   {
    "application": "ANDA211312",
@@ -2509,6 +2368,20 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220641"
   },
   {
+   "application": "ANDA220675",
+   "sponsor": "ASCENT PHARMS INC",
+   "brand": [
+    "GUANFACINE HYDROCHLORIDE"
+   ],
+   "ingredients": [
+    "GUANFACINE HYDROCHLORIDE"
+   ],
+   "date": "2026-03-24",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220675"
+  },
+  {
    "application": "ANDA217607",
    "sponsor": "AUROBINDO PHARMA LTD",
    "brand": [
@@ -2521,20 +2394,6 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217607"
-  },
-  {
-   "application": "ANDA219987",
-   "sponsor": "MACLEODS PHARMS",
-   "brand": [
-    "MEXILETINE HYDROCHLORIDE"
-   ],
-   "ingredients": [
-    "MEXILETINE HYDROCHLORIDE"
-   ],
-   "date": "2026-03-23",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219987"
   },
   {
    "application": "ANDA208959",
@@ -2551,20 +2410,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208959"
   },
   {
-   "application": "ANDA218838",
-   "sponsor": "MICRO LABS",
-   "brand": [
-    "VALGANCICLOVIR HYDROCHLORIDE"
-   ],
-   "ingredients": [
-    "VALGANCICLOVIR HYDROCHLORIDE"
-   ],
-   "date": "2026-03-19",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218838"
-  },
-  {
    "application": "ANDA216298",
    "sponsor": "ORBICULAR",
    "brand": [
@@ -2579,20 +2424,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216298"
   },
   {
-   "application": "ANDA219985",
-   "sponsor": "AUROBINDO PHARMA LTD",
-   "brand": [
-    "CITALOPRAM HYDROBROMIDE"
-   ],
-   "ingredients": [
-    "CITALOPRAM HYDROBROMIDE"
-   ],
-   "date": "2026-03-13",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219985"
-  },
-  {
    "application": "ANDA220460",
    "sponsor": "YICHANG HUMANWELL",
    "brand": [
@@ -2605,20 +2436,6 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220460"
-  },
-  {
-   "application": "ANDA216808",
-   "sponsor": "E5 PHARMA",
-   "brand": [
-    "IVERMECTIN"
-   ],
-   "ingredients": [
-    "IVERMECTIN"
-   ],
-   "date": "2026-03-09",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216808"
   },
   {
    "application": "ANDA218459",
@@ -2663,20 +2480,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218851"
   },
   {
-   "application": "ANDA219318",
-   "sponsor": "MICRO LABS",
-   "brand": [
-    "CHOLESTYRAMINE"
-   ],
-   "ingredients": [
-    "CHOLESTYRAMINE"
-   ],
-   "date": "2026-03-05",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219318"
-  },
-  {
    "application": "ANDA219954",
    "sponsor": "ANNORA PHARMA",
    "brand": [
@@ -2719,18 +2522,32 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218427"
   },
   {
-   "application": "ANDA219981",
-   "sponsor": "CAPLIN",
+   "application": "ANDA219796",
+   "sponsor": "HUMANWELL PURACAP",
    "brand": [
-    "DESMOPRESSIN ACETATE"
+    "CALCITRIOL"
    ],
    "ingredients": [
-    "DESMOPRESSIN ACETATE"
+    "CALCITRIOL"
    ],
    "date": "2026-02-27",
    "novel": false,
    "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219981"
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219796"
+  },
+  {
+   "application": "ANDA220454",
+   "sponsor": "NOVAX",
+   "brand": [
+    "PHYTONADIONE"
+   ],
+   "ingredients": [
+    "PHYTONADIONE"
+   ],
+   "date": "2026-02-26",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220454"
   },
   {
    "application": "NDA219873",
@@ -2745,20 +2562,6 @@
    "novel": false,
    "class_code": "TYPE 3",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219873"
-  },
-  {
-   "application": "ANDA217234",
-   "sponsor": "ORBICULAR",
-   "brand": [
-    "LIRAGLUTIDE"
-   ],
-   "ingredients": [
-    "LIRAGLUTIDE"
-   ],
-   "date": "2026-02-24",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217234"
   },
   {
    "application": "ANDA212027",
@@ -2803,6 +2606,21 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220470"
   },
   {
+   "application": "ANDA220683",
+   "sponsor": "CAPLIN",
+   "brand": [
+    "SODIUM PHOSPHATES"
+   ],
+   "ingredients": [
+    "SODIUM PHOSPHATE, DIBASIC, HEPTAHYDRATE",
+    "SODIUM PHOSPHATE, MONOBASIC, MONOHYDRATE"
+   ],
+   "date": "2026-02-23",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220683"
+  },
+  {
    "application": "BLA761211",
    "sponsor": "IMMEDICA PHARMA AB",
    "brand": [
@@ -2817,18 +2635,18 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761211"
   },
   {
-   "application": "ANDA203276",
-   "sponsor": "AVET LIFESCIENCES",
+   "application": "ANDA218768",
+   "sponsor": "INVAGEN PHARMS",
    "brand": [
-    "DOXYCYCLINE HYCLATE"
+    "RIVAROXABAN"
    ],
    "ingredients": [
-    "DOXYCYCLINE HYCLATE"
+    "RIVAROXABAN"
    ],
-   "date": "2026-02-19",
+   "date": "2026-02-20",
    "novel": false,
    "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203276"
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218768"
   },
   {
    "application": "ANDA210633",
@@ -2915,20 +2733,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219856"
   },
   {
-   "application": "ANDA219984",
-   "sponsor": "GLAND",
-   "brand": [
-    "ZOLEDRONIC ACID"
-   ],
-   "ingredients": [
-    "ZOLEDRONIC ACID"
-   ],
-   "date": "2026-02-05",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219984"
-  },
-  {
    "application": "ANDA219881",
    "sponsor": "QILU PHARM HAINAN",
    "brand": [
@@ -2987,6 +2791,20 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218798"
   },
   {
+   "application": "ANDA216663",
+   "sponsor": "MANKIND PHARMA",
+   "brand": [
+    "PROPRANOLOL HYDROCHLORIDE"
+   ],
+   "ingredients": [
+    "PROPRANOLOL HYDROCHLORIDE"
+   ],
+   "date": "2026-01-27",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216663"
+  },
+  {
    "application": "ANDA219930",
    "sponsor": "SUN PHARM INDS INC",
    "brand": [
@@ -3015,18 +2833,32 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220518"
   },
   {
-   "application": "ANDA203279",
-   "sponsor": "APOTEX",
+   "application": "ANDA213774",
+   "sponsor": "ALEMBIC",
    "brand": [
-    "PALIPERIDONE"
+    "DIFLUPREDNATE"
    ],
    "ingredients": [
-    "PALIPERIDONE"
+    "DIFLUPREDNATE"
    ],
    "date": "2026-01-26",
    "novel": false,
    "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203279"
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213774"
+  },
+  {
+   "application": "ANDA219348",
+   "sponsor": "AUROBINDO PHARMA LTD",
+   "brand": [
+    "BETAMETHASONE DIPROPIONATE"
+   ],
+   "ingredients": [
+    "BETAMETHASONE DIPROPIONATE"
+   ],
+   "date": "2026-01-26",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219348"
   },
   {
    "application": "ANDA220556",
@@ -3043,20 +2875,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220556"
   },
   {
-   "application": "NDA216395",
-   "sponsor": "SOLUBIOMIX",
-   "brand": [
-    "QUIOFIC"
-   ],
-   "ingredients": [
-    "FOLIC ACID"
-   ],
-   "date": "2026-01-26",
-   "novel": false,
-   "class_code": "TYPE 3",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216395"
-  },
-  {
    "application": "ANDA213437",
    "sponsor": "UPSHER SMITH LABS",
    "brand": [
@@ -3069,20 +2887,6 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213437"
-  },
-  {
-   "application": "ANDA210379",
-   "sponsor": "MACLEODS PHARMS",
-   "brand": [
-    "FENOFIBRATE"
-   ],
-   "ingredients": [
-    "FENOFIBRATE"
-   ],
-   "date": "2026-01-21",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210379"
   },
   {
    "application": "ANDA217922",
@@ -3115,6 +2919,20 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219850"
   },
   {
+   "application": "ANDA218342",
+   "sponsor": "UMEDICA",
+   "brand": [
+    "SERTRALINE HYDROCHLORIDE"
+   ],
+   "ingredients": [
+    "SERTRALINE HYDROCHLORIDE"
+   ],
+   "date": "2026-01-20",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218342"
+  },
+  {
    "application": "ANDA219323",
    "sponsor": "ALKEM LABS LTD",
    "brand": [
@@ -3127,21 +2945,6 @@
    "novel": false,
    "class_code": "UNKNOWN",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219323"
-  },
-  {
-   "application": "ANDA219983",
-   "sponsor": "SOMERSET THERAPS LLC",
-   "brand": [
-    "SACUBITRIL AND VALSARTAN"
-   ],
-   "ingredients": [
-    "SACUBITRIL",
-    "VALSARTAN"
-   ],
-   "date": "2026-01-20",
-   "novel": false,
-   "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219983"
   },
   {
    "application": "ANDA216281",
@@ -3270,6 +3073,20 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218854"
   },
   {
+   "application": "ANDA219237",
+   "sponsor": "GLAND",
+   "brand": [
+    "EPOPROSTENOL SODIUM"
+   ],
+   "ingredients": [
+    "EPOPROSTENOL SODIUM"
+   ],
+   "date": "2025-12-29",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219237"
+  },
+  {
    "application": "BLA761152",
    "sponsor": "OMEROS CORP",
    "brand": [
@@ -3282,6 +3099,34 @@
    "novel": true,
    "class_code": "TYPE 1",
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761152"
+  },
+  {
+   "application": "NDA220449",
+   "sponsor": "BOEHRINGER INGELHEIM",
+   "brand": [
+    "JASCAYD"
+   ],
+   "ingredients": [
+    "NERANDOMILAST"
+   ],
+   "date": "2025-12-19",
+   "novel": false,
+   "class_code": "TYPE 9",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220449"
+  },
+  {
+   "application": "ANDA218756",
+   "sponsor": "AMVIKA",
+   "brand": [
+    "NITROGLYCERIN"
+   ],
+   "ingredients": [
+    "NITROGLYCERIN"
+   ],
+   "date": "2025-12-18",
+   "novel": false,
+   "class_code": "UNKNOWN",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218756"
   },
   {
    "application": "ANDA219401",
@@ -3355,18 +3200,18 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214696"
   },
   {
-   "application": "NDA219884",
-   "sponsor": "ACADIA PHARMS INC",
+   "application": "NDA219776",
+   "sponsor": "BIOCRYST",
    "brand": [
-    "DAYBUE STIX"
+    "ORLADEYO"
    ],
    "ingredients": [
-    "TROFINETIDE"
+    "BEROTRALSTAT DIHYDROCHLORIDE"
    ],
    "date": "2025-12-11",
    "novel": false,
    "class_code": "TYPE 3",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219884"
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219776"
   },
   {
    "application": "ANDA217597",
@@ -3384,18 +3229,18 @@
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217597"
   },
   {
-   "application": "ANDA218473",
-   "sponsor": "SPECGX LLC",
+   "application": "ANDA211026",
+   "sponsor": "LEPU PHARM",
    "brand": [
-    "BUPRENORPHINE HYDROCHLORIDE"
+    "MACITENTAN"
    ],
    "ingredients": [
-    "BUPRENORPHINE HYDROCHLORIDE"
+    "MACITENTAN"
    ],
-   "date": "2025-12-10",
+   "date": "2025-12-03",
    "novel": false,
    "class_code": "UNKNOWN",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218473"
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211026"
   },
   {
    "application": "ANDA215465",
